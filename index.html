@@ -732,7 +732,7 @@ footer a{min-height:44px;overflow-wrap:break-word}
 .chat-fab svg{flex:none}
 body.consent-open .chat-fab{bottom:calc(var(--consent-space) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .chat-panel{position:fixed;left:max(12px,env(safe-area-inset-left,0px));
-  bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   z-index:115;width:min(384px,calc(100vw - 24px));height:min(580px,calc(100dvh - 112px));
   display:none;flex-direction:column;overflow:hidden;border-radius:22px;
   background:var(--glass-strong);border:1px solid var(--glass-border);
@@ -800,6 +800,80 @@ body.consent-open .chat-panel{bottom:calc(var(--consent-space) + 76px + max(env(
   .chat-avatar{width:36px;height:36px}
 }
 @media print{.chat-fab,.chat-panel{display:none!important}}
+
+/* ===== Shield bot character (original inline SVG + CSS animation) ===== */
+.shield-bot{display:block;width:100%;height:100%;overflow:visible}
+.bot-shadow{fill:rgba(127,29,29,.20);transform-box:fill-box;transform-origin:center;animation:botShadow 3.2s ease-in-out infinite}
+.bot-bob{transform-box:view-box;transform-origin:32px 34px;animation:botBob 3.2s ease-in-out infinite}
+.bot-eye{transform-box:fill-box;transform-origin:center;animation:botBlink 4.6s ease-in-out infinite}
+.bot-arm{transform-box:view-box;transform-origin:49px 39px;animation:botWave 3.8s ease-in-out infinite}
+.bot-antenna-ball{transform-box:fill-box;transform-origin:center;animation:botAntenna 2.2s ease-in-out infinite}
+.bot-mouth{transform-box:fill-box;transform-origin:center}
+@keyframes botBob{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-2.4px) rotate(1.2deg)}}
+@keyframes botShadow{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.84);opacity:.6}}
+@keyframes botBlink{0%,91%,98%,100%{transform:scaleY(1)}94.5%{transform:scaleY(.08)}}
+@keyframes botWave{0%,54%,100%{transform:rotate(0)}62%{transform:rotate(-20deg)}70%{transform:rotate(15deg)}78%{transform:rotate(-18deg)}86%{transform:rotate(9deg)}93%{transform:rotate(0)}}
+@keyframes botAntenna{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
+@keyframes botWaveFast{from{transform:rotate(-22deg)}to{transform:rotate(18deg)}}
+@keyframes botJump{0%{transform:translateY(0) scale(1)}35%{transform:translateY(-7px) scale(1.06) rotate(-3deg)}65%{transform:translateY(1px) scale(.97)}100%{transform:translateY(0) scale(1)}}
+@keyframes botSpeak{from{transform:translateY(0) rotate(-1.6deg)}to{transform:translateY(-2.8px) rotate(1.6deg)}}
+@keyframes botMouth{from{transform:scaleY(.55)}to{transform:scaleY(1.35)}}
+@keyframes botThink{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-1.6px) rotate(3deg)}}
+@keyframes botPulseDot{0%{box-shadow:0 0 0 0 rgba(22,163,74,.45)}70%{box-shadow:0 0 0 6px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+/* floating Ask Shield button: bot in a white badge so the red bot pops */
+.chat-fab{gap:10px;min-height:60px;padding:8px 19px 8px 8px}
+.chat-fab-bot{position:relative;flex:none;width:42px;height:42px;border-radius:50%;
+  background:linear-gradient(160deg,#ffffff,#ffe9e2);border:1.5px solid rgba(255,255,255,.85);
+  box-shadow:inset 0 -3px 7px rgba(217,35,35,.14),0 3px 9px rgba(127,29,29,.28);padding:3px}
+.chat-fab-bot::after{content:"";position:absolute;right:0;bottom:1px;width:10px;height:10px;border-radius:50%;
+  background:#16a34a;border:2px solid #fff;animation:botPulseDot 2.4s ease-out infinite}
+/* chat header avatar */
+.chat-avatar{position:relative;width:52px;height:52px;border-radius:17px;padding:4px;
+  background:linear-gradient(160deg,#ffffff,#ffe3da);border:1.5px solid #f3b8b3;
+  box-shadow:0 8px 20px rgba(217,35,35,.20),inset 0 1px 0 #fff}
+.chat-avatar::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;
+  background:#16a34a;border:2.5px solid #fff;animation:botPulseDot 2.4s ease-out infinite}
+.chat-head-text span{display:flex;align-items:center;gap:6px}
+.chat-status-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#16a34a}
+/* bot message rows + avatars */
+.chat-row{display:flex;gap:8px;align-items:flex-end;align-self:flex-start;max-width:97%}
+.chat-row .chat-msg{max-width:calc(100% - 40px)}
+.chat-bot-avatar{flex:none;width:32px;height:32px;border-radius:50%;padding:2.5px;
+  background:linear-gradient(160deg,#ffffff,#ffe9e2);border:1.5px solid #f3b8b3;
+  box-shadow:0 4px 11px rgba(185,28,28,.14)}
+.chat-row .chat-typing{align-self:auto}
+/* hover / focus: bot gets excited and waves faster */
+.chat-fab:hover .bot-bob,.chat-fab:focus-visible .bot-bob,
+.chat-head:hover .chat-avatar .bot-bob{animation-duration:1.05s}
+.chat-fab:hover .bot-arm,.chat-fab:focus-visible .bot-arm,
+.chat-head:hover .chat-avatar .bot-arm{animation:botWaveFast .42s ease-in-out infinite alternate}
+.chat-fab:hover .shield-bot,.chat-fab:focus-visible .shield-bot{transform:scale(1.07)}
+.shield-bot{transition:transform .18s ease}
+/* click reaction: happy jump */
+.bot-react .shield-bot{animation:botJump .55s ease}
+.bot-react .bot-arm{animation:botWaveFast .3s ease-in-out 3 alternate}
+.bot-react .bot-cheek{fill:#ff8f7d}
+/* speaking: bounce + mouth moves + waves */
+.speaking .bot-bob{animation:botSpeak .36s ease-in-out infinite alternate}
+.speaking .bot-mouth{animation:botMouth .26s ease-in-out infinite alternate}
+.speaking .bot-arm{animation:botWaveFast .5s ease-in-out infinite alternate}
+/* thinking while typing dots show */
+.thinking .bot-bob{animation:botThink 1.15s ease-in-out infinite}
+.thinking .bot-antenna-ball{animation-duration:.45s}
+.thinking .bot-arm{animation:none;transform:rotate(-8deg)}
+@media(max-width:639px){
+  .chat-fab{padding:7px 16px 7px 7px;min-height:56px}
+  .chat-fab-bot{width:39px;height:39px}
+  .chat-row{max-width:99%}
+  .chat-row .chat-msg{max-width:calc(100% - 40px)}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .chat-avatar{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+  .shield-bot,.shield-bot *,.chat-fab-bot::after,.chat-avatar::after{animation:none!important;transition:none!important}
+}
+
 
 /* ===== Premium refresh: bolder type, smoother glass, roomier rhythm ===== */
 :root{--radius:20px}
@@ -1150,8 +1224,8 @@ footer a{color:#b91c1c}
   box-shadow:0 28px 66px rgba(150,45,35,.28),inset 0 1px 0 rgba(255,255,255,.95)}
 .chat-head{background:linear-gradient(135deg,rgba(255,240,234,.96),rgba(255,255,255,.9));
   border-bottom:1px solid var(--glass-border)}
-.chat-avatar{background:linear-gradient(145deg,#ec3428,#b91c1c);
-  box-shadow:0 8px 20px rgba(217,35,35,.32)}
+.chat-avatar{background:linear-gradient(160deg,#ffffff,#ffe3da);
+  box-shadow:0 8px 20px rgba(217,35,35,.20),inset 0 1px 0 #fff}
 .chat-head-btn{background:#ffffff;border:1.5px solid #eccfc7;color:#b91c1c}
 .chat-head-btn:hover{border-color:#d92323;background:#fdecec}
 .chat-log{scrollbar-color:#e8b4ab transparent}
@@ -3389,15 +3463,15 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
 
 <!-- SHIELD ASSISTANT CHATBOT (bottom-left; Quick Menu is bottom-right) -->
 <button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel" aria-label="Open Shield Assistant chat to find a tool">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+  <span class="chat-fab-bot" aria-hidden="true"><svg class="shield-bot" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse class="bot-shadow" cx="32" cy="61" rx="12" ry="2.2"/><g class="bot-bob"><path d="M32 13V7" stroke="#a81616" stroke-width="3" stroke-linecap="round"/><circle class="bot-antenna-ball" cx="32" cy="5" r="3.4" fill="#ffb020" stroke="#d97706" stroke-width="1.2"/><rect x="6.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><rect x="52.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><path d="M15 41q-6 1-6.5 7" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="8.5" cy="49" r="3.2" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><g class="bot-arm"><path d="M49 39q7-3 8-11" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="57.5" cy="26" r="3.6" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><path d="M55 22.5l-1.6-2.6M58 22.2l.4-3M60.6 23.4l2-2.2" stroke="#a81616" stroke-width="1.7" stroke-linecap="round"/></g><path d="M32 12l18 6v16c0 12-8 20-18 24C22 54 14 46 14 34V18l18-6Z" fill="#e0261c" stroke="#a81616" stroke-width="2" stroke-linejoin="round"/><ellipse cx="21.5" cy="21" rx="4.6" ry="2.4" fill="#fff" opacity=".38" transform="rotate(-28 21.5 21)"/><path d="M32 18.5l12.5 4V34c0 8.5-5.5 14.5-12.5 17.5C25 48.5 19.5 42.5 19.5 34V22.5l12.5-4Z" fill="#fff8f3"/><path d="M23.4 27.6q3-2.1 6.2-.2M34.4 27.4q3.2-1.9 6.2.2" fill="none" stroke="#c2410c" stroke-width="1.7" stroke-linecap="round"/><g class="bot-eye"><ellipse cx="26.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="27.4" cy="31.5" r="1" fill="#fff"/></g><g class="bot-eye"><ellipse cx="37.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="38.4" cy="31.5" r="1" fill="#fff"/></g><circle class="bot-cheek" cx="23.2" cy="38.6" r="2.6" fill="#ffb3a7"/><circle class="bot-cheek" cx="40.8" cy="38.6" r="2.6" fill="#ffb3a7"/><path class="bot-mouth" d="M28 40.4q4 3.6 8 0" fill="none" stroke="#2b1714" stroke-width="2.2" stroke-linecap="round"/><path d="M29.4 46.8l1.9 1.9 3.4-3.8" fill="none" stroke="#e0261c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
   <span>Ask Shield</span>
 </button>
 <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Shield Assistant — help finding a tool">
   <div class="chat-head">
-    <span class="chat-avatar" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 20 5.5v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6L12 2.5Z" fill="#fff"/><path d="m8.6 12.1 2.3 2.3 4.5-4.7" stroke="#d92323" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="chat-avatar" id="chatAvatar" aria-hidden="true"><svg class="shield-bot" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse class="bot-shadow" cx="32" cy="61" rx="12" ry="2.2"/><g class="bot-bob"><path d="M32 13V7" stroke="#a81616" stroke-width="3" stroke-linecap="round"/><circle class="bot-antenna-ball" cx="32" cy="5" r="3.4" fill="#ffb020" stroke="#d97706" stroke-width="1.2"/><rect x="6.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><rect x="52.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><path d="M15 41q-6 1-6.5 7" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="8.5" cy="49" r="3.2" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><g class="bot-arm"><path d="M49 39q7-3 8-11" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="57.5" cy="26" r="3.6" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><path d="M55 22.5l-1.6-2.6M58 22.2l.4-3M60.6 23.4l2-2.2" stroke="#a81616" stroke-width="1.7" stroke-linecap="round"/></g><path d="M32 12l18 6v16c0 12-8 20-18 24C22 54 14 46 14 34V18l18-6Z" fill="#e0261c" stroke="#a81616" stroke-width="2" stroke-linejoin="round"/><ellipse cx="21.5" cy="21" rx="4.6" ry="2.4" fill="#fff" opacity=".38" transform="rotate(-28 21.5 21)"/><path d="M32 18.5l12.5 4V34c0 8.5-5.5 14.5-12.5 17.5C25 48.5 19.5 42.5 19.5 34V22.5l12.5-4Z" fill="#fff8f3"/><path d="M23.4 27.6q3-2.1 6.2-.2M34.4 27.4q3.2-1.9 6.2.2" fill="none" stroke="#c2410c" stroke-width="1.7" stroke-linecap="round"/><g class="bot-eye"><ellipse cx="26.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="27.4" cy="31.5" r="1" fill="#fff"/></g><g class="bot-eye"><ellipse cx="37.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="38.4" cy="31.5" r="1" fill="#fff"/></g><circle class="bot-cheek" cx="23.2" cy="38.6" r="2.6" fill="#ffb3a7"/><circle class="bot-cheek" cx="40.8" cy="38.6" r="2.6" fill="#ffb3a7"/><path class="bot-mouth" d="M28 40.4q4 3.6 8 0" fill="none" stroke="#2b1714" stroke-width="2.2" stroke-linecap="round"/><path d="M29.4 46.8l1.9 1.9 3.4-3.8" fill="none" stroke="#e0261c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
     <div class="chat-head-text">
       <b>Shield Assistant</b>
-      <span>Finds the right tool for you · private, in your browser</span>
+      <span><i class="chat-status-dot" aria-hidden="true"></i><span id="chatStatus">Online · finds the right tool for you</span></span>
     </div>
     <button class="chat-head-btn chat-clear" id="chatClear" type="button" aria-label="Clear chat history">Clear</button>
     <button class="chat-head-btn" id="chatClose" type="button" aria-label="Close chat">×</button>
@@ -3414,7 +3488,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
   </div>
   <form class="chat-form" id="chatForm">
     <label class="chat-sr" for="chatInput">Type what you need, for example: merge pdf</label>
-    <input type="text" id="chatInput" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" maxlength="300" placeholder="What do you need? e.g. merge pdf">
+    <input type="text" id="chatInput" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" maxlength="300" placeholder="What do you need?">
     <button class="chat-send" type="submit" aria-label="Send message">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
     </button>
@@ -7097,7 +7171,8 @@ if("MutationObserver" in window){
 var fab=document.getElementById("chatFab"),panel=document.getElementById("chatPanel"),
     log=document.getElementById("chatLog"),form=document.getElementById("chatForm"),
     input=document.getElementById("chatInput"),closeBtn=document.getElementById("chatClose"),
-    clearBtn=document.getElementById("chatClear"),chips=document.getElementById("chatChips");
+    clearBtn=document.getElementById("chatClear"),chips=document.getElementById("chatChips"),
+    headAvatar=document.getElementById("chatAvatar"),statusEl=document.getElementById("chatStatus");
 if(!fab||!panel||!log||!form||!input)return;
 var reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
 var greeted=false,busy=false;
@@ -7306,8 +7381,30 @@ function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=c
 function addUser(text){
   var m=el("div","chat-msg user");m.appendChild(el("p",null,text));log.appendChild(m);scrollLog();
 }
+var BOT_SVG='<svg class="shield-bot" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse class="bot-shadow" cx="32" cy="61" rx="12" ry="2.2"/><g class="bot-bob"><path d="M32 13V7" stroke="#a81616" stroke-width="3" stroke-linecap="round"/><circle class="bot-antenna-ball" cx="32" cy="5" r="3.4" fill="#ffb020" stroke="#d97706" stroke-width="1.2"/><rect x="6.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><rect x="52.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><path d="M15 41q-6 1-6.5 7" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="8.5" cy="49" r="3.2" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><g class="bot-arm"><path d="M49 39q7-3 8-11" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="57.5" cy="26" r="3.6" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><path d="M55 22.5l-1.6-2.6M58 22.2l.4-3M60.6 23.4l2-2.2" stroke="#a81616" stroke-width="1.7" stroke-linecap="round"/></g><path d="M32 12l18 6v16c0 12-8 20-18 24C22 54 14 46 14 34V18l18-6Z" fill="#e0261c" stroke="#a81616" stroke-width="2" stroke-linejoin="round"/><ellipse cx="21.5" cy="21" rx="4.6" ry="2.4" fill="#fff" opacity=".38" transform="rotate(-28 21.5 21)"/><path d="M32 18.5l12.5 4V34c0 8.5-5.5 14.5-12.5 17.5C25 48.5 19.5 42.5 19.5 34V22.5l12.5-4Z" fill="#fff8f3"/><path d="M23.4 27.6q3-2.1 6.2-.2M34.4 27.4q3.2-1.9 6.2.2" fill="none" stroke="#c2410c" stroke-width="1.7" stroke-linecap="round"/><g class="bot-eye"><ellipse cx="26.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="27.4" cy="31.5" r="1" fill="#fff"/></g><g class="bot-eye"><ellipse cx="37.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="38.4" cy="31.5" r="1" fill="#fff"/></g><circle class="bot-cheek" cx="23.2" cy="38.6" r="2.6" fill="#ffb3a7"/><circle class="bot-cheek" cx="40.8" cy="38.6" r="2.6" fill="#ffb3a7"/><path class="bot-mouth" d="M28 40.4q4 3.6 8 0" fill="none" stroke="#2b1714" stroke-width="2.2" stroke-linecap="round"/><path d="M29.4 46.8l1.9 1.9 3.4-3.8" fill="none" stroke="#e0261c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>';
+function botAvatar(){
+  var a=el("span","chat-bot-avatar");a.setAttribute("aria-hidden","true");a.innerHTML=BOT_SVG;return a;
+}
+var speakTimer=null;
+function setSpeaking(on){
+  if(headAvatar)headAvatar.classList.toggle("speaking",on);
+  if(statusEl)statusEl.textContent=on?"Here you go!":"Online · finds the right tool for you";
+}
 function addBot(build){
-  var m=el("div","chat-msg bot");build(m);log.appendChild(m);scrollLog();return m;
+  var row=el("div","chat-row");
+  var avatar=botAvatar();
+  var m=el("div","chat-msg bot");build(m);
+  row.appendChild(avatar);row.appendChild(m);log.appendChild(row);scrollLog();
+  /* speaking bounce on this message's bot + the header bot */
+  avatar.classList.add("speaking");setSpeaking(true);
+  clearTimeout(speakTimer);
+  speakTimer=setTimeout(function(){avatar.classList.remove("speaking");setSpeaking(false);},1700);
+  return m;
+}
+function react(elm){
+  if(!elm)return;
+  elm.classList.remove("bot-react");void elm.offsetWidth;elm.classList.add("bot-react");
+  setTimeout(function(){elm.classList.remove("bot-react");},600);
 }
 function para(parent,text){parent.appendChild(el("p",null,text));}
 function richPara(parent,parts){ /* parts: strings or [label,href] */
@@ -7349,8 +7446,7 @@ function openPanel(){
   panel.classList.add("open");
   fab.setAttribute("aria-expanded","true");
   fab.setAttribute("aria-label","Close Shield Assistant chat");
-  if(!greeted){greeted=true;greet();}
-  scrollLog();
+  if(!greeted){greeted=true;greet();}else{scrollLog();}
   if(window.matchMedia("(min-width: 640px)").matches)input.focus();
 }
 function goToTool(id){
@@ -7383,6 +7479,7 @@ function greet(){
     para(m,"Hi! Tell me what you need, I will find the right tool for you.");
     para(m,"For example: “merge pdf”, “password leaked”, “emi calculator”, “make a meme” or “gst calculate”.");
   });
+  log.scrollTop=0;
 }
 
 /* ---- matching ---- */
@@ -7523,21 +7620,30 @@ function ask(text){
   if(!clean||busy)return;
   addUser(clean);
   busy=true;
+  var row=el("div","chat-row");
+  var avatar=botAvatar();avatar.classList.add("thinking");
   var typing=el("div","chat-typing");
   typing.setAttribute("aria-label","Shield Assistant is typing");
   typing.appendChild(el("i"));typing.appendChild(el("i"));typing.appendChild(el("i"));
-  log.appendChild(typing);scrollLog();
+  row.appendChild(avatar);row.appendChild(typing);
+  log.appendChild(row);scrollLog();
+  if(headAvatar)headAvatar.classList.add("thinking");
+  if(statusEl)statusEl.textContent="Thinking…";
   setTimeout(function(){
-    typing.remove();busy=false;answer(clean);
-  },reduced.matches?60:520);
+    row.remove();busy=false;
+    if(headAvatar)headAvatar.classList.remove("thinking");
+    answer(clean);
+  },reduced.matches?60:720);
 }
 
 fab.addEventListener("click",function(){
-  if(panel.classList.contains("open"))closePanel(true);else openPanel();
+  react(fab);
+  if(panel.classList.contains("open"))closePanel(true);
+  else{openPanel();react(headAvatar);}
 });
 closeBtn.addEventListener("click",function(){closePanel(true);});
 clearBtn.addEventListener("click",function(){
-  log.innerHTML="";greeted=true;greet();input.focus();
+  log.innerHTML="";greeted=true;react(headAvatar);greet();input.focus();
 });
 form.addEventListener("submit",function(e){
   e.preventDefault();
