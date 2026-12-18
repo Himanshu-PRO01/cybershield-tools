@@ -1,0 +1,4 @@
+Contact: mailto:rexterdev010@gmail.com
+Expires: 2027-12-18T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://cybershield-tools.pages.dev/.well-known/security.txt
