@@ -6,7 +6,10 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="CyberShield Tools — 178 free tools: scam link and phishing checker, password breach checker, EMI and SIP calculators, image and PDF tools, meme and hashtag generators, JSON, GST, invoice, QR generator, plus 15 file converters. Your files are never uploaded and your password never leaves your browser.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#fff7f2">
+<meta name="theme-color" content="#f9e3ea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CyberShield Tools">
@@ -23,7 +26,7 @@
 <meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.png">
 <meta name="twitter:description" content="Suspicious link or message? Check it first. 178 free tools including a password breach checker and file converters, no signup, and your files and passwords never leave your browser.">
 <link rel="canonical" href="https://cybershield-tools.pages.dev/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5 20 5.5v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6L12 2.5Z' fill='%23d92323'/%3E%3Cpath d='m8.6 12.1 2.3 2.3 4.5-4.7' stroke='%23fff' stroke-width='2.1' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5 20 5.5v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6L12 2.5Z' fill='%236d0020'/%3E%3Cpath d='m8.6 12.1 2.3 2.3 4.5-4.7' stroke='%23fff' stroke-width='2.1' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>CyberShield Tools — Free Scam Link Checker &amp; 178 Online Tools</title>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"CyberShield Tools","url":"https://cybershield-tools.pages.dev/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","description":"178 free tools: scam link and phishing checkers, password strength and password breach checkers, UPI safety tools, JSON, cron, GST, invoice and QR tools, plus 15 file converters (image, PDF, ZIP, audio, Base64, checksum). Files are processed in the browser and never uploaded; the breach checker sends only the first 5 characters of a scrambled password hash to Have I Been Pwned.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"featureList":["Malicious website check","Scam link checker","Phishing message checker","Password strength checker and generator","Password breach checker (Have I Been Pwned)","QR/UPI fraud checker","JSON formatter","Regex tester","Cron explainer","GST calculator","Invoice generator","QR code generator","Image converter","Images to PDF","PDF merge","PDF split","Text to PDF","File to Base64","File checksum","JSON to XML","JSON to YAML","Markdown to HTML","SRT to VTT","Audio to WAV","ZIP creator and extractor","Image metadata remover","EMI and SIP calculators","Percentage, age and BMI calculators","Pomodoro timer","Image cropper, watermark and meme generator","PDF to images and page numbers","Fancy text and hashtag generators","Passphrase and PIN generators","Encrypt/decrypt text (AES-GCM)","Profit margin and receipt generator","Compound interest, salary, income tax, FD, RD and PPF calculators","CGPA, marks, attendance, citation and resume tools","Text, design and image filter tools","PDF metadata and text extraction","YouTube thumbnail maker, thread splitter and business calculators","Countdown, stopwatch, world clock and time zone converter","Random string, secret key, token inspector and text redactor"]}
@@ -1368,6 +1371,451 @@ body.tool-page-open .hero,body.tool-page-open #malicious-check,body.tool-page-op
 /* toast stays a readable card, never a screen-filling pill */
 .toast{border-radius:18px;text-align:center;font-size:.95rem;line-height:1.45;max-width:min(92vw,480px)}
 input[aria-invalid="true"]{border-color:#d92323;box-shadow:0 0 0 4px rgba(217,35,35,.14)}
+
+/* ============================================================
+   White + burgundy dashboard interface
+   (applied from the approved interface preview; all 178 tools,
+   per-tool pages and the floatable Ask Shield are unchanged)
+   ============================================================ */
+:root{
+  --burg:#6d0020; --burg2:#7a0026; --burg-deep:#4d0016; --burg-bright:#a4133c;
+  --pink-bg:#f9e3ea; --pink-soft:#fdf0f3; --pink-tile:#fbe7ed; --pink-line:#f3d3dd;
+  --bg:#f9e3ea; --surface:#ffffff; --surface2:#fdf0f3;
+  --ink:#2b0a14; --muted:#7d4a5a; --line:#f3d3dd;
+  --teal:#6d0020; --teal-ink:#6d0020; --teal-soft:#fbe7ed;
+  --radius:28px;
+  --shadow:0 10px 30px rgba(190,60,95,.10);
+  --glass:rgba(255,255,255,.94); --glass-strong:#ffffff;
+  --glass-tint:rgba(253,240,243,.94); --glass-border:#f3d3dd;
+  --glass-shadow:0 10px 30px rgba(190,60,95,.10);
+  --shell-x:14px; --sidebar-w:0px;
+  color-scheme:light;
+}
+body{
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(900px 520px at 110% -10%,#f3c3d2 0%,transparent 60%),
+    radial-gradient(700px 500px at -10% 110%,#f6cfda 0%,transparent 55%),
+    var(--pink-bg);
+  color:var(--ink);
+  padding:14px 12px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+}
+body::before{display:none}
+h1,h2,h3,.brand,.big-num,.pomo-clock,.score-num,.breach-count,.batch-clock{
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em}
+::selection{background:#f8d7e1;color:var(--burg-deep)}
+:focus-visible{outline:3px solid rgba(190,24,74,.5);outline-offset:2px;border-radius:12px}
+a{color:var(--burg)}
+html{scrollbar-color:#e79db2 var(--pink-soft)}
+[id]{scroll-margin-top:18px}
+html{scroll-padding-top:18px}
+
+/* ---------- burgundy sidebar / header ---------- */
+.nav{
+  position:relative;top:auto;z-index:80;
+  background:linear-gradient(178deg,var(--burg2) 0%,var(--burg) 45%,var(--burg-deep) 100%);
+  color:#fff;border:0;border-radius:30px 30px 0 0;overflow:hidden;
+  box-shadow:0 24px 60px rgba(109,0,32,.16);
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+}
+.nav::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);
+  top:-150px;right:-150px;pointer-events:none}
+.nav.scrolled{box-shadow:0 24px 60px rgba(109,0,32,.16)}
+.nav-in{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+  width:100%;max-width:none;min-height:0;padding:22px 18px 18px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-height:48px}
+.brand:hover{color:#fff}
+.logo-mark{width:46px;height:46px;border-radius:15px;background:#fff;display:grid;place-items:center;flex:none;
+  box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.logo-mark svg{width:26px;height:26px}
+.brand>span:last-child{font-size:1.16rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.brand small{display:block;font-size:.68rem;font-weight:700;color:#f0b9c9;letter-spacing:.08em;margin-top:2px}
+.nav-label{display:none}
+.nav-links{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0;width:100%;overflow:visible;padding:0;
+  -webkit-mask-image:none;mask-image:none}
+.nav-links a.nav-item{
+  display:inline-flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;
+  padding:11px 15px;min-height:46px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fbdce5;
+  border:0;background:transparent;transition:background .22s,color .22s,transform .22s}
+.nav-links a.nav-item svg{width:20px;height:20px;flex:none}
+.nav-links a.nav-item:hover{background:rgba(255,255,255,.13);color:#fff}
+.nav-links a.nav-item.active{background:#fff;color:var(--burg);box-shadow:0 12px 24px rgba(0,0,0,.20)}
+.nav-badge{margin-left:2px;background:rgba(255,255,255,.18);color:#fff;font-size:.68rem;font-weight:800;
+  padding:3px 9px;border-radius:999px}
+.nav-links a.active .nav-badge{background:var(--pink-tile);color:var(--burg)}
+.nav-profile{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;text-decoration:none;color:#fff;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:14px 16px}
+.nav-profile:hover{background:rgba(255,255,255,.15);color:#fff}
+.nav-avatar{width:46px;height:46px;border-radius:50%;background:#fff;color:var(--burg);
+  display:grid;place-items:center;font-weight:800;font-size:1.02rem;flex:none}
+.nav-profile-text b{display:block;font-size:.92rem;line-height:1.2}
+.nav-profile-text span{display:block;font-size:.76rem;color:#f0b9c9;font-weight:600}
+.nav-chev{margin-left:auto;width:20px;height:20px;color:#f0b9c9;flex:none}
+
+/* ---------- white dashboard panel ---------- */
+.hero,main.wrap,footer{background:linear-gradient(180deg,#fff 0%,#fffafb 100%);border:0}
+.hero{position:relative;overflow:hidden;border-radius:0;padding:26px 0 8px;box-shadow:none}
+.hero::before{content:"";position:absolute;top:-190px;right:-120px;width:min(560px,78%);height:300px;
+  background:linear-gradient(140deg,var(--burg2),var(--burg-deep));
+  border-radius:0 0 0 100%;opacity:.96;pointer-events:none}
+.hero::after{content:"";position:absolute;top:-210px;right:-90px;width:min(500px,70%);height:270px;
+  background:rgba(255,255,255,.10);border-radius:0 0 0 100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+main.wrap{width:100%;max-width:none;margin:0;padding:0 18px 10px}
+footer{margin:0;border-radius:0 0 30px 30px;padding:34px 0 30px;color:var(--muted);
+  box-shadow:0 24px 60px rgba(109,0,32,.14)}
+.hero .wrap,footer .wrap{width:100%;max-width:none;padding-left:18px;padding-right:18px}
+
+/* dashboard topbar: greeting + search + avatar */
+.dash-topbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.dash-greeting{flex:1;min-width:220px}
+.dash-hello{font-size:clamp(1.4rem,3.4vw,2.05rem);font-weight:800;letter-spacing:-.03em;line-height:1.12}
+.dash-hello em{font-style:normal;color:var(--burg)}
+.dash-hello-sub{color:var(--muted);font-weight:600;font-size:.94rem;margin-top:5px}
+.dash-search{display:flex;align-items:center;gap:9px;background:#fff;border:1.5px solid var(--pink-line);
+  border-radius:999px;padding:0 8px 0 16px;height:50px;box-shadow:var(--shadow);
+  transition:border-color .2s,box-shadow .2s;margin-left:auto}
+.dash-search:focus-within{border-color:#d94f78;box-shadow:0 10px 26px rgba(190,60,95,.18)}
+.dash-search svg{width:18px;height:18px;color:var(--muted);flex:none}
+.dash-search input{border:0;outline:0;box-shadow:none;font:inherit;font-weight:600;font-size:.92rem;
+  width:158px;min-height:44px;background:transparent;color:var(--ink);padding:0}
+.dash-search input:focus{border:0;box-shadow:none}
+.dash-search input::placeholder{color:#b98a97}
+.dash-search kbd{background:var(--pink-soft);border:1px solid var(--pink-line);border-bottom-width:2px;
+  border-radius:7px;font:inherit;font-size:.68rem;font-weight:800;color:var(--muted);padding:2px 7px}
+.dash-avatar{width:50px;height:50px;border-radius:50%;flex:none;text-decoration:none;
+  background:linear-gradient(140deg,var(--burg2),var(--burg-deep));color:#fff;font-weight:800;
+  display:grid;place-items:center;box-shadow:0 12px 24px rgba(109,0,32,.30);transition:transform .2s}
+.dash-avatar:hover{color:#fff;transform:translateY(-2px)}
+.dash-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* hero copy */
+.hero .kicker{background:var(--pink-soft);color:var(--burg);border:1px solid var(--pink-line);
+  font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:999px}
+.hero h1{font-size:clamp(1.9rem,5.2vw,3rem);font-weight:800;letter-spacing:-.03em;max-width:17ch}
+.hero h1 .hl{color:var(--burg)}
+.hero h1 .hl::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 14' preserveAspectRatio='none'%3E%3Cpath d='M3 10 C 40 4, 78 12, 116 7 S 190 5, 217 8' fill='none' stroke='%23d94f78' stroke-width='5' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.hero .sub{color:var(--muted);font-weight:600;max-width:62ch}
+.trust-row{color:var(--muted)}
+.trust-row span{background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:999px;
+  padding:8px 14px;box-shadow:none;font-weight:700}
+.trust-row b{color:var(--burg)}
+
+/* KPI cards (from the preview) */
+.dash-kpis{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:26px}
+.dash-kpi{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #f7e2e9;
+  border-radius:28px;padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);
+  transition:transform .25s,box-shadow .25s}
+.dash-kpi:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(190,60,95,.18);color:var(--ink)}
+.dash-tile{width:50px;height:50px;border-radius:17px;background:var(--pink-tile);color:var(--burg);
+  display:grid;place-items:center;margin-bottom:8px}
+.dash-tile svg{width:24px;height:24px}
+.dash-value{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--burg)}
+.dash-kpi h2{font-size:.99rem;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.dash-kpi p{color:var(--muted);font-size:.83rem;font-weight:600;line-height:1.45;flex:1}
+.dash-cta{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:10px;
+  background:var(--burg);color:#fff;font-weight:800;font-size:.82rem;padding:10px 17px;border-radius:999px;
+  box-shadow:0 10px 20px rgba(109,0,32,.26)}
+.dash-cta svg{width:15px;height:15px}
+@media(min-width:560px){.dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- sections & cards ---------- */
+.section-tag,.check-tag,.cat-head .cat-tag,.tp-cat{
+  background:var(--pink-tile);color:var(--burg);border:0;font-weight:800;
+  padding:6px 13px;border-radius:999px}
+.check-head h2 span,.all-tools-head h2 span{color:var(--burg)}
+.check-band{background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:28px;box-shadow:none}
+.all-tools{background:transparent;border:0;border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+.section-divider{color:var(--burg)}
+.section-divider::before,.section-divider::after{border-top:2px dashed var(--pink-line)}
+.card,.tool-link,details{background:#fff;border:1px solid #f7e2e9;border-radius:28px;box-shadow:var(--shadow);
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+.tool-link{transition:transform .25s,box-shadow .25s,border-color .25s}
+.tool-link:hover{border-color:#e79db2;background:#fff;transform:translateY(-4px);
+  box-shadow:0 18px 34px rgba(190,60,95,.16)}
+.tool-link .ic,#toolGrid .tool-wrap .ic{width:50px;height:50px;border-radius:17px;background:var(--pink-tile);
+  color:var(--burg);display:flex;align-items:center;justify-content:center}
+.tool-link p{color:var(--muted);font-weight:600}
+.fav-btn{background:#fff;border:1.5px solid var(--pink-line);color:#d9a7b6}
+.fav-btn[aria-pressed=true]{color:var(--burg);border-color:#e79db2;background:var(--pink-tile)}
+.sec-head p,.guide p,.guide li,.prose{color:var(--muted)}
+.check-card .when b,.guide b{color:var(--burg)}
+
+/* quick actions + toolbar */
+.tools-toolbar{top:12px;background:rgba(255,255,255,.96);border:1px solid var(--pink-line);
+  border-radius:24px;box-shadow:var(--shadow)}
+.quick-row{background:var(--pink-soft);border:1px solid #f7e2e9;border-radius:24px}
+.quick-chip{background:#fff;border:1px solid #f7e2e9;border-radius:999px;color:var(--ink);font-weight:750;
+  box-shadow:0 6px 16px rgba(190,60,95,.08);transition:transform .2s,border-color .2s}
+.quick-chip:hover{border-color:#e79db2;transform:translateY(-2px)}
+.quick-chip .qic{background:var(--pink-tile);color:var(--burg)}
+.filter-btn{background:#fff;border:1.5px solid var(--pink-line);color:var(--muted);border-radius:999px;font-weight:800}
+.filter-btn:hover{border-color:#e79db2;color:var(--burg)}
+.filter-btn[aria-pressed=true]{background:var(--burg);border-color:var(--burg);color:#fff;
+  box-shadow:0 10px 20px rgba(109,0,32,.26)}
+.search-kbd kbd{background:var(--pink-soft);border:1px solid var(--pink-line);color:var(--muted)}
+
+/* ---------- buttons & inputs ---------- */
+.btn{background:var(--burg);color:#fff;border:0;border-radius:999px;font-weight:800;
+  box-shadow:0 10px 20px rgba(109,0,32,.26);transition:transform .2s,background .2s}
+.btn:hover{background:var(--burg2);filter:none;transform:translateY(-2px)}
+.btn.ghost{background:var(--pink-tile);color:var(--burg);border:0;box-shadow:none}
+.btn.ghost:hover{background:#f8d7e1;color:var(--burg);filter:none}
+.mini-btn,.pw-toggle{background:var(--pink-soft);border:1.5px solid var(--pink-line);color:var(--burg);border-radius:999px}
+.mini-btn:hover,.pw-toggle:hover{background:var(--pink-tile)}
+.tgl{background:#fff;border:1.5px solid var(--pink-line);border-radius:999px;color:var(--muted)}
+.tgl[aria-pressed=true]{background:var(--pink-tile);border-color:#e79db2;color:var(--burg)}
+input[type=text],input[type=search],input[type=password],input[type=email],input[type=url],
+input[type=tel],input[type=number],input[type=date],input[type=datetime-local],
+input[type=file],textarea,select{
+  background:#fffafb;border:1.5px solid var(--pink-line);border-radius:18px;color:var(--ink);box-shadow:none}
+input[type=search]{border-radius:999px}
+input::placeholder,textarea::placeholder{color:#b98a97}
+input:focus,textarea:focus,select:focus{border-color:#d94f78;background:#fff;outline:none;
+  box-shadow:0 0 0 4px rgba(217,79,120,.16)}
+input[aria-invalid="true"]{border-color:#c81e1e;box-shadow:0 0 0 4px rgba(200,30,30,.14)}
+input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--burg)}
+input[type=file]::file-selector-button{border:1.5px solid var(--pink-line);background:var(--pink-tile);
+  color:var(--burg);border-radius:999px}
+mark{background:#f8d7e1;color:var(--burg-deep)}
+
+/* ---------- results (danger stays red, good stays green) ---------- */
+.result{background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:24px}
+.result .advice{background:#fff;border:1px solid var(--pink-line);border-radius:18px}
+.meter{background:var(--pink-line)}
+.error{background:#fdecec;color:#991b1b;border:1.5px solid #f3b8b3;border-radius:18px}
+.badge.danger{background:#c81e1e;border-color:#c81e1e}
+.badge.safe{background:#fff;color:var(--burg);border:2px solid var(--burg)}
+.badge.risky{background:#fdf0dc;color:#92400e;border:1.5px dashed #d97706}
+.dot.bad{background:#c81e1e}.dot.warn{background:#fdf0dc;color:#92400e;border:1px dashed #d97706}
+.dot.good{background:#fff;color:var(--burg);border:1.5px solid var(--burg)}
+.big-num,.pomo-clock,.batch-clock,.batch-dice{color:var(--burg)}
+.pomo-bar{background:var(--pink-line)}
+pre.out{background:#fff;color:var(--ink);border:1px solid var(--pink-line);border-radius:18px}
+.kv div{border-bottom:1px dashed var(--pink-line)}
+.drop{border:2px dashed #e79db2;background:var(--pink-soft);border-radius:24px}
+.drop.drag{border-color:var(--burg);background:var(--pink-tile)}
+.file-item,.md-preview,.batch-resume,.receipt-paper,.qr-box{background:#fff;border:1px solid var(--pink-line);border-radius:18px}
+.batch-preview{border:1.5px solid var(--pink-line);border-radius:18px}
+.progress-note{color:var(--burg)}
+.chmod-group{background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:18px}
+.crop-stage{background:var(--pink-soft);border:1px solid var(--pink-line);border-radius:18px}
+.crop-box{border-color:var(--burg)}
+.palette-chip{border:1.5px solid var(--pink-line);border-radius:18px}
+.ad{background:var(--pink-soft);border:1.5px dashed var(--pink-line);border-radius:24px}
+.ad .ad-tag{color:#b98a97}
+.emergency-card{background:linear-gradient(160deg,var(--pink-soft),#fff);border:1.5px solid #e79db2;border-radius:28px}
+.safety-list .tick{background:#fff;border:2px solid var(--burg);color:var(--burg)}
+.updated{color:var(--burg)}
+.legal-links a{background:#fff;border:1.5px solid var(--pink-line);color:var(--burg);border-radius:999px}
+.legal-links a:hover{border-color:#e79db2;background:var(--pink-soft)}
+.maker-note{background:var(--pink-soft);border:1.5px dashed #e79db2;border-radius:24px}
+.maker-note .maker-mark{background:var(--burg)}
+.maker-sign,.foot-maker b{color:var(--burg)}
+.noscript-box{background:#fdecec;border:1.5px solid #c81e1e;border-radius:18px}
+.skip-link{background:var(--burg-deep);color:#fff}
+
+/* ---------- per-tool pages ---------- */
+.tp-head .ic{background:var(--pink-tile);color:var(--burg);border:1px solid var(--pink-line);border-radius:20px}
+.tp-crumbs a:hover{color:var(--burg)}
+.tp-crumbs .sep{color:#d9a7b6}
+.tp-crumbs [aria-current]{color:var(--burg)}
+.tp-chips span{background:var(--pink-soft);border:1px solid var(--pink-line);color:var(--muted)}
+.tp-chips b{color:var(--burg)}
+.tp-pn{background:#fff;border:1px solid #f7e2e9;border-radius:24px;box-shadow:var(--shadow)}
+.tp-pn:hover{border-color:#e79db2;background:var(--pink-soft)}
+.dir-links a{border-bottom:1px dashed var(--pink-line)}
+.dir-links a:hover{color:var(--burg)}
+
+/* ---------- footer ---------- */
+footer h3{color:var(--burg)}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--burg)}
+.foot-note{border-top:1px solid var(--pink-line)}
+
+/* ---------- Quick Menu (bottom-right toggle at every width) ---------- */
+.side-menu{position:fixed;right:max(12px,env(safe-area-inset-right,0px));top:auto;
+  bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:none;display:block;z-index:95}
+body.consent-open .side-menu{bottom:calc(var(--consent-space) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.side-toggle{display:flex;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--pink-line);
+  background:#fff;color:var(--burg);box-shadow:0 14px 36px rgba(109,0,32,.22);
+  flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:800;font-size:.72rem}
+.side-toggle .bars{display:grid;gap:3px}
+.side-toggle .bars i{display:block;width:18px;height:2.5px;border-radius:99px;background:var(--burg)}
+.side-toggle[aria-expanded=true]{background:var(--burg);color:#fff;border-color:var(--burg)}
+.side-toggle[aria-expanded=true] .bars i{background:#fff}
+.side-panel{display:none;position:absolute;right:0;bottom:calc(100% + 12px);
+  width:min(292px,calc(100vw - 24px));padding:14px;background:#fff;border:1px solid var(--pink-line);
+  border-radius:24px;box-shadow:0 24px 60px rgba(109,0,32,.22);
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+.side-menu.open .side-panel{display:block}
+.side-head span{color:var(--burg);font-weight:800}
+.side-close{display:inline-flex;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pink-line);
+  background:var(--pink-soft);color:var(--burg);align-items:center;justify-content:center;font-weight:800}
+.side-list{max-height:min(62dvh,520px);scrollbar-color:#e79db2 transparent}
+.side-list a{border-radius:999px;color:var(--ink);min-height:46px;padding:11px 14px}
+.side-list a::before{background:#e79db2}
+.side-list a:hover{background:var(--pink-soft);color:var(--burg)}
+.side-list a.active{background:var(--burg);color:#fff;box-shadow:0 10px 20px rgba(109,0,32,.26)}
+.side-list a.active::before{background:#fff}
+.side-list a.side-top-link{border-top:1px dashed var(--pink-line)}
+
+/* ---------- Ask Shield (floatable pill + card) ---------- */
+.chat-fab{background:linear-gradient(140deg,var(--burg2),var(--burg-deep));color:#fff;
+  border:1.5px solid rgba(255,255,255,.65);border-radius:999px;
+  box-shadow:0 16px 38px rgba(77,0,22,.38)}
+.chat-fab:hover{background:linear-gradient(140deg,var(--burg),var(--burg-deep))}
+.chat-fab.dragging{box-shadow:0 20px 44px rgba(77,0,22,.45)}
+.chat-panel{background:#fff;border:1px solid var(--pink-line);border-radius:28px;
+  box-shadow:0 30px 70px rgba(77,0,22,.32);
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+.chat-panel.dragging{box-shadow:0 34px 78px rgba(77,0,22,.4)}
+.chat-head{background:linear-gradient(140deg,var(--burg2),var(--burg-deep));color:#fff;
+  border-bottom:0;padding:16px}
+.chat-head:focus-visible{outline:3px solid rgba(190,24,74,.55);outline-offset:-3px}
+.chat-avatar{background:#fff;border-radius:17px;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.chat-head-text span{color:#f0b9c9}
+.chat-head-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:999px}
+.chat-head-btn:hover{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.35)}
+.chat-head .drag-grip{background-image:radial-gradient(circle,rgba(255,255,255,.75) 1.7px,transparent 1.8px)}
+.chat-log{scrollbar-color:#e79db2 transparent;background:linear-gradient(180deg,#fff,#fffafb)}
+.chat-msg{border-radius:18px}
+.chat-msg.bot{background:var(--pink-soft);border:1px solid var(--pink-line);box-shadow:none}
+.chat-msg.user{background:var(--burg);color:#fff;box-shadow:0 10px 20px rgba(109,0,32,.24)}
+.chat-msg a{color:var(--burg)}
+.chat-msg.user a{color:#fff}
+.chat-tool{background:#fff;border:1px solid var(--pink-line);border-radius:18px}
+.chat-tool b{color:var(--burg)}
+.chat-open-btn{background:var(--burg);color:#fff;border-radius:999px;box-shadow:0 10px 20px rgba(109,0,32,.26)}
+.chat-open-btn:hover{background:var(--burg2)}
+.chat-cat-btn,.chat-chip{border:1.5px solid var(--pink-line);background:#fff;color:var(--burg);border-radius:999px}
+.chat-cat-btn:hover,.chat-chip:hover{border-color:#e79db2;background:var(--pink-soft)}
+.chat-typing{background:var(--pink-soft);border:1px solid var(--pink-line)}
+.chat-typing i{background:var(--burg)}
+.chat-send{background:var(--burg);color:#fff;border-radius:999px;box-shadow:0 10px 20px rgba(109,0,32,.26)}
+.chat-send:hover{background:var(--burg2)}
+.chat-target-highlight{outline:3px solid var(--burg)!important}
+
+/* ---------- cookie banner + toast ---------- */
+.cookie-banner{background:#fff;border:1px solid var(--pink-line);border-radius:28px;
+  box-shadow:0 24px 60px rgba(109,0,32,.24);
+  left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+.toast{background:var(--burg-deep);color:#fff;border-radius:18px;
+  box-shadow:0 20px 44px rgba(77,0,22,.4)}
+
+/* ---------- small phones ---------- */
+@media(max-width:639px){
+  .dash-search{order:3;width:100%;margin-left:0}
+  .dash-search input{flex:1;width:auto}
+  .hero::before{width:72%;height:230px;top:-150px;right:-110px}
+  .hero-actions{max-width:100%}
+  .btn-row,.emergency-actions{max-width:100%}
+  .nav-links a.nav-item{padding:10px 13px;font-size:.86rem}
+  .nav-badge{display:none}
+}
+@media(max-width:400px){
+  .dash-kpi{padding:19px}
+  .brand>span:last-child{font-size:1.05rem}
+}
+
+/* ---------- desktop: fixed burgundy sidebar + white panel ---------- */
+@media(min-width:900px){
+  :root{--shell-x:max(20px,calc((100vw - 1440px)/2));--sidebar-w:240px}
+  body{padding:0}
+  body.consent-open{padding-bottom:calc(230px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .nav{position:fixed;left:var(--shell-x);top:24px;bottom:24px;width:var(--sidebar-w);
+    border-radius:36px 0 0 36px;box-shadow:0 24px 60px rgba(109,0,32,.16)}
+  .nav-in{flex-direction:column;flex-wrap:nowrap;align-items:stretch;height:100%;
+    padding:30px 22px 24px;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+  .nav-in::-webkit-scrollbar{display:none}
+  .brand{padding:2px 6px 20px}
+  .nav-label{display:block;font-size:.68rem;font-weight:800;letter-spacing:.16em;color:#e79db2;padding:6px 14px 4px}
+  .nav-links{flex-direction:column;flex-wrap:nowrap;margin:0;width:auto;gap:5px}
+  .nav-links a.nav-item{width:100%;padding:12px 16px;font-size:.93rem}
+  .nav-links a.nav-item:hover{transform:translateX(3px)}
+  .nav-badge{margin-left:auto}
+  .nav-profile{margin-top:auto}
+  .hero,main.wrap,footer{
+    margin-left:calc(var(--shell-x) + var(--sidebar-w));margin-right:var(--shell-x);width:auto}
+  .hero{margin-top:24px;border-radius:0 36px 0 0;padding:34px 0 10px;
+    box-shadow:24px 0 60px rgba(109,0,32,.10)}
+  main.wrap{padding:0 clamp(24px,3.5vw,44px) 12px;box-shadow:24px 0 60px rgba(109,0,32,.10)}
+  footer{margin-bottom:24px;border-radius:0 0 36px 0;
+    box-shadow:24px 24px 60px rgba(109,0,32,.14)}
+  .hero .wrap,footer .wrap{padding-left:clamp(24px,3.5vw,44px);padding-right:clamp(24px,3.5vw,44px)}
+  body.tool-page-open main.wrap{margin-top:24px;border-radius:0 36px 0 0;padding-top:14px}
+  .dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chat-fab{left:calc(var(--shell-x) + var(--sidebar-w) + 20px)}
+  .chat-panel{left:calc(var(--shell-x) + var(--sidebar-w) + 20px)}
+  .side-menu{right:calc(var(--shell-x) + 18px)}
+  .cookie-banner{left:calc(var(--shell-x) + var(--sidebar-w) + 20px);
+    right:calc(var(--shell-x) + 20px);width:auto;max-width:680px}
+  .toast{left:calc(50% + var(--sidebar-w)/2)}
+  .tools-toolbar{top:14px}
+}
+@media(min-width:1200px){
+  :root{--shell-x:max(28px,calc((100vw - 1440px)/2));--sidebar-w:264px}
+  .nav{top:28px;bottom:28px}
+  .hero{margin-top:28px}
+  body.tool-page-open main.wrap{margin-top:28px}
+  footer{margin-bottom:28px}
+  .dash-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:900px) and (max-height:640px){
+  .nav-in{padding:20px 18px 16px}
+  .brand{padding-bottom:10px}
+  .nav-links a.nav-item{padding:9px 14px;min-height:42px}
+  .nav-profile{padding:10px 12px}
+  .nav-avatar{width:38px;height:38px}
+}
+
+/* ---------- motion + print ---------- */
+@keyframes dashRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero .dash-topbar,.hero .dash-kpis{animation:dashRise .65s cubic-bezier(.22,.9,.3,1) both}
+.hero .dash-kpis{animation-delay:.1s}
+@media(prefers-reduced-motion:reduce){
+  .hero .dash-topbar,.hero .dash-kpis{animation:none}
+  .dash-kpi,.tool-link,.btn,.nav-links a.nav-item{transition:none}
+  .dash-kpi:hover,.tool-link:hover,.btn:hover,.nav-links a.nav-item:hover{transform:none}
+}
+/* dashboard fixes: brand visible on phones, burgundy hero accent, single-pill search */
+.brand>.logo-mark{display:grid}
+.brand>span:last-child{display:block}
+.brand small{display:block}
+.hero h1 .hl{background:linear-gradient(92deg,var(--burg2),var(--burg-deep) 75%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--burg)}
+.dash-search input[type=search]{border:0;background:transparent;border-radius:0;box-shadow:none;padding:0}
+.dash-search input[type=search]:focus{border:0;background:transparent;box-shadow:none}
+.nav-profile-text{min-width:0}
+.nav-profile-text b{white-space:nowrap}
+@media(max-width:639px){
+  .nav-in{padding:18px 16px 16px}
+  .nav-links{margin-top:12px;gap:4px}
+  .nav-links a.nav-item{padding:9px 12px;min-height:44px}
+  .nav-profile{margin-top:10px;padding:12px 14px}
+  /* Safety & FAQ stay in the Quick Menu and footer on phones, as before */
+  .nav-links a.nav-item[href="#safety"],.nav-links a.nav-item[href="#faq"]{display:none}
+  .nav-avatar{width:40px;height:40px}
+  .hero{padding-top:22px}
+}
+@media(min-width:900px){
+  .nav-profile{padding:12px;gap:10px}
+  .nav-avatar{width:40px;height:40px;font-size:.92rem}
+  .nav-profile-text b{font-size:.88rem}
+  .nav-profile-text span{font-size:.70rem;white-space:nowrap}
+  .nav-chev{width:16px;height:16px}
+}
+
+@media print{
+  body{background:#fff;padding:0}
+  .nav,.side-menu,.chat-fab,.chat-panel,.cookie-banner,.toast,.dash-search,.dash-avatar{display:none!important}
+  .hero,main.wrap,footer{margin:0;width:100%;box-shadow:none;border-radius:0;background:#fff}
+  .hero::before,.hero::after{display:none}
+  main.wrap{padding:0}
+}
 </style>
 </head>
 <body>
@@ -1377,26 +1825,77 @@ input[aria-invalid="true"]{border-color:#d92323;box-shadow:0 0 0 4px rgba(217,35
 <nav class="nav" aria-label="Main">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="CyberShield Tools — back to top">
-      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 20 5.5v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6L12 2.5Z" fill="#d92323"/><path d="m8.6 12.1 2.3 2.3 4.5-4.7" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>CyberShield<small>TOOLS · ALL FREE</small></span>
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#6d0020" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <span>CyberShield<small>FREE SECURITY TOOLS</small></span>
     </a>
+    <p class="nav-label" aria-hidden="true">MENU</p>
     <div class="nav-links">
-      <a class="nav-primary" href="#malicious-check">Malicious Website Check</a>
-      <a class="nav-secondary" href="#all-tools">All Tools</a>
-      <a href="#safety">Safety &amp; Trust</a>
-      <a href="#faq">FAQ</a>
+      <a class="nav-item active" href="#top" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
+      <a class="nav-item" href="#link-checker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span>Scam Checker</span></a>
+      <a class="nav-item" href="#password"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Password Tools</span></a>
+      <a class="nav-item" href="#malicious-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>Website Check</span></a>
+      <a class="nav-item" href="#all-tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>All Tools</span><span class="nav-badge">178</span></a>
+      <a class="nav-item" href="#safety"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Safety &amp; Trust</span></a>
+      <a class="nav-item" href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span>FAQ</span></a>
     </div>
+    <a class="nav-profile" href="#all-tools" aria-label="CyberShield Free — all 178 tools unlocked. Go to all tools">
+      <span class="nav-avatar" aria-hidden="true">CS</span>
+      <span class="nav-profile-text"><b>CyberShield Free</b><span>All 178 tools unlocked</span></span>
+      <svg class="nav-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
+    <div class="dash-topbar">
+      <div class="dash-greeting">
+        <p class="dash-hello" id="dashGreeting">Welcome to <em>CyberShield</em></p>
+        <p class="dash-hello-sub">Your security toolkit — every tool free, right in your browser.</p>
+      </div>
+      <form class="dash-search" id="dashSearchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <label class="dash-sr" for="dashSearch">Search tools</label>
+        <input id="dashSearch" type="search" placeholder="Search tools…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+      <a class="dash-avatar" href="#safety" aria-label="CyberShield Free — safety and trust">CS</a>
+    </div>
     <span class="kicker">178 free tools · No signup · Made in India</span>
     <h1>Before you click a scam link, <span class="hl">check it first.</span></h1>
     <p class="sub">That “your account will be blocked” message? Check it here before you tap anything. Below the safety checks you will find <b>176 more everyday tools</b> — EMI, SIP, salary and income-tax calculators, resume and CGPA tools, image and PDF tools, meme, thumbnail and hashtag makers, design, developer and business tools. All <b>178 are free</b>, no signup, and your files never leave your phone or computer.</p>
     <div class="hero-actions">
       <a class="btn" href="#malicious-check">Malicious Website Check ↓</a>
       <a class="btn ghost" href="#all-tools">See All Tools ↓</a>
+    </div>
+
+
+    <div class="dash-kpis" aria-label="Popular tools">
+      <a class="dash-kpi" href="#all-tools">
+        <span class="dash-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+        <span class="dash-value" id="dashToolCount">178</span>
+        <h2>Free Tools</h2>
+        <p>Security, developer, network, office and file tools — all free, no sign-up.</p>
+        <span class="dash-cta">Browse tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="dash-kpi" href="#link-checker">
+        <span class="dash-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+        <h2>Scam Link Checker</h2>
+        <p>Paste a suspicious link and spot phishing signs before you click.</p>
+        <span class="dash-cta">Check a link <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="dash-kpi" href="#password-breach">
+        <span class="dash-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16.5" r="1.4" fill="currentColor" stroke="none"/></svg></span>
+        <h2>Password Breach Check</h2>
+        <p>See if a password leaked in a data breach — privately, by design.</p>
+        <span class="dash-cta">Check password <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="dash-kpi" href="#website-score">
+        <span class="dash-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+        <h2>Website Security Score</h2>
+        <p>Grade any website&rsquo;s safety setup with one quick scan.</p>
+        <span class="dash-cta">Scan website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
     </div>
 
     <div class="trust-row">
@@ -11651,6 +12150,63 @@ if(initial.tool){
 }
 window.CyberShieldToolPages={open:function(id){return openTool(id,{history:"push",focus:true});},
   close:function(){closeTool({history:"push"});},catalog:catalog};
+})();
+</script>
+
+<script>
+/* Dashboard greeting, tool count, hero search and sidebar active state.
+   The hero search drives the real All Tools search below it. */
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var greet=document.getElementById("dashGreeting");
+if(greet){
+  var h=new Date().getHours();
+  var word=h<12?"Good morning":(h<17?"Good afternoon":"Good evening");
+  greet.innerHTML=word+", welcome to <em>CyberShield</em>";
+}
+var count=document.getElementById("dashToolCount");
+if(count&&!reduced){
+  var start=null;
+  var step=function(ts){
+    if(!start)start=ts;
+    var t=Math.min((ts-start)/1300,1);
+    count.textContent=Math.round(178*(1-Math.pow(1-t,3)));
+    if(t<1)requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+var form=document.getElementById("dashSearchForm");
+var input=document.getElementById("dashSearch");
+var toolSearch=document.getElementById("toolSearch");
+function syncSearch(){
+  if(!input||!toolSearch)return;
+  toolSearch.value=input.value;
+  toolSearch.dispatchEvent(new Event("input",{bubbles:true}));
+}
+if(form&&input){
+  input.addEventListener("input",syncSearch);
+  form.addEventListener("submit",function(e){
+    e.preventDefault();syncSearch();
+    var target=document.getElementById("all-tools");
+    if(target)target.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+  });
+  document.addEventListener("keydown",function(e){
+    var tag=document.activeElement&&document.activeElement.tagName;
+    if(e.key==="/"&&tag!=="INPUT"&&tag!=="TEXTAREA"&&tag!=="SELECT"){
+      e.preventDefault();input.focus();
+    }
+  });
+}
+var navItems=document.querySelectorAll(".nav-links .nav-item");
+Array.prototype.forEach.call(navItems,function(item){
+  item.addEventListener("click",function(){
+    Array.prototype.forEach.call(navItems,function(i){
+      i.classList.remove("active");i.removeAttribute("aria-current");
+    });
+    item.classList.add("active");item.setAttribute("aria-current","page");
+  });
+});
 })();
 </script>
 
