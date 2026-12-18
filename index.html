@@ -804,6 +804,22 @@ body.consent-open .chat-panel{bottom:calc(var(--consent-space) + 76px + max(env(
 }
 @media print{.chat-fab,.chat-panel{display:none!important}}
 
+/* ===== Floatable assistant: drag the Ask Shield pill or the card header
+   to move it anywhere on screen; it stays floating while the page scrolls ===== */
+.chat-fab{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent;padding-right:15px}
+.chat-head{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.chat-head:focus-visible{outline:3px solid #d92323;outline-offset:-3px}
+.chat-head-btn{cursor:pointer;touch-action:auto}
+.chat-fab.dragging,.chat-panel.dragging{cursor:grabbing;transition:none}
+.chat-fab.dragging{transform:scale(1.04);box-shadow:0 20px 44px rgba(185,28,28,.42)}
+.chat-panel.dragging{box-shadow:0 32px 72px rgba(185,28,28,.36),inset 0 1px 0 rgba(255,255,255,.95)}
+.chat-panel.dragging .chat-head{cursor:grabbing}
+.drag-grip{flex:none;width:11px;height:20px;border-radius:3px;pointer-events:none;
+  background-image:radial-gradient(circle,rgba(255,255,255,.8) 1.7px,transparent 1.8px);
+  background-size:5.5px 6.5px;background-position:center}
+.chat-head .drag-grip{background-image:radial-gradient(circle,rgba(185,28,28,.5) 1.7px,transparent 1.8px)}
+
 /* ===== Shield bot character (original inline SVG + CSS animation) ===== */
 .shield-bot{display:block;width:100%;height:100%;overflow:visible}
 .bot-shadow{fill:rgba(127,29,29,.20);transform-box:fill-box;transform-origin:center;animation:botShadow 3.2s ease-in-out infinite}
@@ -3774,17 +3790,19 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
 </div>
 
 <!-- SHIELD ASSISTANT CHATBOT (bottom-left; Quick Menu is bottom-right) -->
-<button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel" aria-label="Open Shield Assistant chat to find a tool">
+<button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel" title="Drag to move me · tap to chat" aria-label="Open Shield Assistant chat to find a tool. Drag to move it anywhere on screen.">
   <span class="chat-fab-bot" aria-hidden="true"><svg class="shield-bot" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse class="bot-shadow" cx="32" cy="61" rx="12" ry="2.2"/><g class="bot-bob"><path d="M32 13V7" stroke="#a81616" stroke-width="3" stroke-linecap="round"/><circle class="bot-antenna-ball" cx="32" cy="5" r="3.4" fill="#ffb020" stroke="#d97706" stroke-width="1.2"/><rect x="6.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><rect x="52.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><path d="M15 41q-6 1-6.5 7" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="8.5" cy="49" r="3.2" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><g class="bot-arm"><path d="M49 39q7-3 8-11" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="57.5" cy="26" r="3.6" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><path d="M55 22.5l-1.6-2.6M58 22.2l.4-3M60.6 23.4l2-2.2" stroke="#a81616" stroke-width="1.7" stroke-linecap="round"/></g><path d="M32 12l18 6v16c0 12-8 20-18 24C22 54 14 46 14 34V18l18-6Z" fill="#e0261c" stroke="#a81616" stroke-width="2" stroke-linejoin="round"/><ellipse cx="21.5" cy="21" rx="4.6" ry="2.4" fill="#fff" opacity=".38" transform="rotate(-28 21.5 21)"/><path d="M32 18.5l12.5 4V34c0 8.5-5.5 14.5-12.5 17.5C25 48.5 19.5 42.5 19.5 34V22.5l12.5-4Z" fill="#fff8f3"/><path d="M23.4 27.6q3-2.1 6.2-.2M34.4 27.4q3.2-1.9 6.2.2" fill="none" stroke="#c2410c" stroke-width="1.7" stroke-linecap="round"/><g class="bot-eye"><ellipse cx="26.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="27.4" cy="31.5" r="1" fill="#fff"/></g><g class="bot-eye"><ellipse cx="37.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="38.4" cy="31.5" r="1" fill="#fff"/></g><circle class="bot-cheek" cx="23.2" cy="38.6" r="2.6" fill="#ffb3a7"/><circle class="bot-cheek" cx="40.8" cy="38.6" r="2.6" fill="#ffb3a7"/><path class="bot-mouth" d="M28 40.4q4 3.6 8 0" fill="none" stroke="#2b1714" stroke-width="2.2" stroke-linecap="round"/><path d="M29.4 46.8l1.9 1.9 3.4-3.8" fill="none" stroke="#e0261c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
   <span>Ask Shield</span>
+  <span class="drag-grip" aria-hidden="true"></span>
 </button>
 <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Shield Assistant — help finding a tool">
-  <div class="chat-head">
+  <div class="chat-head" id="chatHead" tabindex="0" role="group" title="Drag to move" aria-label="Shield Assistant header. Drag to move the card, or use the arrow keys.">
     <span class="chat-avatar" id="chatAvatar" aria-hidden="true"><svg class="shield-bot" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse class="bot-shadow" cx="32" cy="61" rx="12" ry="2.2"/><g class="bot-bob"><path d="M32 13V7" stroke="#a81616" stroke-width="3" stroke-linecap="round"/><circle class="bot-antenna-ball" cx="32" cy="5" r="3.4" fill="#ffb020" stroke="#d97706" stroke-width="1.2"/><rect x="6.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><rect x="52.5" y="28" width="5" height="11" rx="2.5" fill="#a81616"/><path d="M15 41q-6 1-6.5 7" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="8.5" cy="49" r="3.2" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><g class="bot-arm"><path d="M49 39q7-3 8-11" fill="none" stroke="#a81616" stroke-width="4.5" stroke-linecap="round"/><circle cx="57.5" cy="26" r="3.6" fill="#fff8f3" stroke="#a81616" stroke-width="1.6"/><path d="M55 22.5l-1.6-2.6M58 22.2l.4-3M60.6 23.4l2-2.2" stroke="#a81616" stroke-width="1.7" stroke-linecap="round"/></g><path d="M32 12l18 6v16c0 12-8 20-18 24C22 54 14 46 14 34V18l18-6Z" fill="#e0261c" stroke="#a81616" stroke-width="2" stroke-linejoin="round"/><ellipse cx="21.5" cy="21" rx="4.6" ry="2.4" fill="#fff" opacity=".38" transform="rotate(-28 21.5 21)"/><path d="M32 18.5l12.5 4V34c0 8.5-5.5 14.5-12.5 17.5C25 48.5 19.5 42.5 19.5 34V22.5l12.5-4Z" fill="#fff8f3"/><path d="M23.4 27.6q3-2.1 6.2-.2M34.4 27.4q3.2-1.9 6.2.2" fill="none" stroke="#c2410c" stroke-width="1.7" stroke-linecap="round"/><g class="bot-eye"><ellipse cx="26.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="27.4" cy="31.5" r="1" fill="#fff"/></g><g class="bot-eye"><ellipse cx="37.5" cy="33" rx="2.7" ry="3.7" fill="#2b1714"/><circle cx="38.4" cy="31.5" r="1" fill="#fff"/></g><circle class="bot-cheek" cx="23.2" cy="38.6" r="2.6" fill="#ffb3a7"/><circle class="bot-cheek" cx="40.8" cy="38.6" r="2.6" fill="#ffb3a7"/><path class="bot-mouth" d="M28 40.4q4 3.6 8 0" fill="none" stroke="#2b1714" stroke-width="2.2" stroke-linecap="round"/><path d="M29.4 46.8l1.9 1.9 3.4-3.8" fill="none" stroke="#e0261c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
     <div class="chat-head-text">
       <b>Shield Assistant</b>
-      <span><i class="chat-status-dot" aria-hidden="true"></i><span id="chatStatus">Online · finds the right tool for you</span></span>
+      <span><i class="chat-status-dot" aria-hidden="true"></i><span id="chatStatus">Online · finds tools · drag to move</span></span>
     </div>
+    <span class="drag-grip" aria-hidden="true"></span>
     <button class="chat-head-btn chat-clear" id="chatClear" type="button" aria-label="Clear chat history">Clear</button>
     <button class="chat-head-btn" id="chatClose" type="button" aria-label="Close chat">×</button>
   </div>
@@ -7498,7 +7516,8 @@ var fab=document.getElementById("chatFab"),panel=document.getElementById("chatPa
     log=document.getElementById("chatLog"),form=document.getElementById("chatForm"),
     input=document.getElementById("chatInput"),closeBtn=document.getElementById("chatClose"),
     clearBtn=document.getElementById("chatClear"),chips=document.getElementById("chatChips"),
-    headAvatar=document.getElementById("chatAvatar"),statusEl=document.getElementById("chatStatus");
+    headAvatar=document.getElementById("chatAvatar"),statusEl=document.getElementById("chatStatus"),
+    head=document.getElementById("chatHead");
 if(!fab||!panel||!log||!form||!input)return;
 var reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
 var greeted=false,busy=false;
@@ -7714,7 +7733,7 @@ function botAvatar(){
 var speakTimer=null;
 function setSpeaking(on){
   if(headAvatar)headAvatar.classList.toggle("speaking",on);
-  if(statusEl)statusEl.textContent=on?"Here you go!":"Online · finds the right tool for you";
+  if(statusEl)statusEl.textContent=on?"Here you go!":"Online · finds tools · drag to move";
 }
 function addBot(build){
   var row=el("div","chat-row");
@@ -7765,13 +7784,14 @@ function categoryRow(parent){
 function closePanel(refocus){
   panel.classList.remove("open");
   fab.setAttribute("aria-expanded","false");
-  fab.setAttribute("aria-label","Open Shield Assistant chat to find a tool");
+  fab.setAttribute("aria-label","Open Shield Assistant chat to find a tool. Drag to move it anywhere on screen.");
   if(refocus)fab.focus();
 }
 function openPanel(){
   panel.classList.add("open");
+  positionPanelNearFab();
   fab.setAttribute("aria-expanded","true");
-  fab.setAttribute("aria-label","Close Shield Assistant chat");
+  fab.setAttribute("aria-label","Close Shield Assistant chat. Drag to move it anywhere on screen.");
   if(!greeted){greeted=true;greet();}else{scrollLog();}
   if(window.matchMedia("(min-width: 640px)").matches)input.focus();
 }
@@ -7962,7 +7982,100 @@ function ask(text){
   },reduced.matches?60:720);
 }
 
+/* ---- Floatable: drag the Ask Shield pill, or the card by its header,
+   anywhere on screen (touch or mouse). A plain tap still opens/closes.
+   Position is kept only for this visit — nothing is stored. ---- */
+var fabMoved=false,suppressFabClick=false,dragState=null;
+function bottomInset(){
+  var n=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--bottom-padding"));
+  return isFinite(n)?n:0;
+}
+function placeFloating(elm,x,y){
+  var r=elm.getBoundingClientRect(),margin=8,vv=window.visualViewport;
+  var viewW=vv?vv.offsetLeft+vv.width:window.innerWidth;
+  var viewH=vv?vv.offsetTop+vv.height:window.innerHeight;
+  var maxX=Math.max(margin,viewW-r.width-margin);
+  var maxY=Math.max(margin,viewH-bottomInset()-r.height-margin);
+  elm.style.left=Math.min(Math.max(margin,x),maxX)+"px";
+  elm.style.top=Math.min(Math.max(margin,y),maxY)+"px";
+  elm.style.right="auto";elm.style.bottom="auto";
+}
+function positionPanelNearFab(){
+  if(!fabMoved)return; /* untouched: keep the default bottom-left spot */
+  var fr=fab.getBoundingClientRect(),pr=panel.getBoundingClientRect(),gap=12;
+  var y=fr.top-pr.height-gap;
+  if(y<8)y=fr.bottom+gap; /* pill near the top: card opens below it */
+  placeFloating(panel,fr.left,y);
+}
+function makeDraggable(elm,handle){
+  if(!elm||!handle)return;
+  handle.addEventListener("pointerdown",function(e){
+    if(e.button!==undefined&&e.button!==0)return;
+    if(handle!==elm&&e.target.closest&&e.target.closest("button"))return;
+    var r=elm.getBoundingClientRect();
+    dragState={elm:elm,id:e.pointerId,startX:e.clientX,startY:e.clientY,
+      origX:r.left,origY:r.top,active:false};
+    try{handle.setPointerCapture(e.pointerId);}catch(err){}
+  });
+  handle.addEventListener("pointermove",function(e){
+    if(!dragState||dragState.elm!==elm||e.pointerId!==dragState.id)return;
+    var dx=e.clientX-dragState.startX,dy=e.clientY-dragState.startY;
+    if(!dragState.active){
+      if(Math.hypot(dx,dy)<6)return; /* still a tap, not a drag */
+      dragState.active=true;
+      elm.classList.add("dragging");
+      if(elm===fab)fabMoved=true;
+    }
+    e.preventDefault();
+    placeFloating(elm,dragState.origX+dx,dragState.origY+dy);
+    if(elm===fab&&panel.classList.contains("open"))positionPanelNearFab();
+  });
+  function endDrag(e){
+    if(!dragState||dragState.elm!==elm||e.pointerId!==dragState.id)return;
+    if(dragState.active&&elm===fab){
+      suppressFabClick=true; /* the tap that ends a drag must not toggle the card */
+      setTimeout(function(){suppressFabClick=false;},400);
+    }
+    elm.classList.remove("dragging");
+    dragState=null;
+  }
+  handle.addEventListener("pointerup",endDrag);
+  handle.addEventListener("pointercancel",endDrag);
+}
+makeDraggable(fab,fab);
+makeDraggable(panel,head);
+/* Keyboard: arrow keys nudge the focused pill / card header (Shift = bigger steps) */
+function arrowMove(elm,e){
+  var step=e.shiftKey?48:16,dx=0,dy=0;
+  if(e.key==="ArrowLeft")dx=-step;
+  else if(e.key==="ArrowRight")dx=step;
+  else if(e.key==="ArrowUp")dy=-step;
+  else if(e.key==="ArrowDown")dy=step;
+  else return false;
+  e.preventDefault();
+  var r=elm.getBoundingClientRect();
+  if(elm===fab)fabMoved=true;
+  placeFloating(elm,r.left+dx,r.top+dy);
+  return true;
+}
+fab.addEventListener("keydown",function(e){
+  if(arrowMove(fab,e)&&panel.classList.contains("open"))positionPanelNearFab();
+});
+if(head)head.addEventListener("keydown",function(e){
+  if(e.target===head)arrowMove(panel,e);
+});
+/* Keep a moved pill/card on screen when the window or keyboard resizes */
+function clampFloating(){
+  if(fabMoved){var fr=fab.getBoundingClientRect();placeFloating(fab,fr.left,fr.top);}
+  if(panel.classList.contains("open")&&panel.style.left){
+    var pr=panel.getBoundingClientRect();placeFloating(panel,pr.left,pr.top);
+  }
+}
+window.addEventListener("resize",clampFloating);
+if(window.visualViewport)window.visualViewport.addEventListener("resize",clampFloating);
+
 fab.addEventListener("click",function(){
+  if(suppressFabClick){suppressFabClick=false;return;}
   react(fab);
   if(panel.classList.contains("open"))closePanel(true);
   else{openPanel();react(headAvatar);}
@@ -11474,7 +11587,7 @@ document.addEventListener("click",function(e){
       e.preventDefault();e.stopPropagation();
       var panel=$("chatPanel"),fab=$("chatFab");
       if(panel)panel.classList.remove("open");
-      if(fab){fab.setAttribute("aria-expanded","false");fab.setAttribute("aria-label","Open Shield Assistant chat to find a tool");}
+      if(fab){fab.setAttribute("aria-expanded","false");fab.setAttribute("aria-label","Open Shield Assistant chat to find a tool. Drag to move it anywhere on screen.");}
       openTool(cid,{history:"push",focus:true});
     }
     return;
