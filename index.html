@@ -1899,6 +1899,46 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
   .tools-toolbar .filter-btn{padding:9px 13px;font-size:.86rem}
 }
 
+/* ---------- Simple, compact text (nobody reads big walls) ----------
+   Guide/intro/help copy sits a step smaller and tighter than the
+   tool itself, so the input + button stay the main thing. */
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.7rem)}
+.hero .sub{font-size:.98rem;line-height:1.55;max-width:56ch}
+.check-head h2,.all-tools-head h2{font-size:clamp(1.5rem,4vw,2.15rem)}
+.sec-head{margin-bottom:14px}
+.sec-head h2{font-size:clamp(1.28rem,3.6vw,1.65rem)}
+.sec-head p{font-size:.92rem;line-height:1.55;margin-top:5px}
+.check-card h3{font-size:1.12rem}
+.check-card .when{font-size:.88rem;line-height:1.5;margin-bottom:12px}
+.guide{margin-top:14px;padding-top:12px;gap:10px 18px}
+.guide h3{font-size:.88rem;margin-bottom:3px}
+.guide p,.guide li{font-size:.84rem;line-height:1.5}
+.guide li{margin:2px 0}
+.hint{font-size:.82rem;line-height:1.5}
+.tool-card>h3{font-size:1.02rem}
+.tool-card .guide-line{font-size:.86rem;line-height:1.5;margin-bottom:10px}
+.tool-link h3{font-size:.98rem}
+.tool-link p{font-size:.85rem;line-height:1.45}
+.prose{font-size:.88rem;line-height:1.55;gap:8px}
+details p{font-size:.88rem;line-height:1.55}
+summary{font-size:.94rem}
+.safety-list{gap:9px}
+.safety-list li{font-size:.88rem;line-height:1.55}
+.emergency-steps{font-size:.9rem;line-height:1.55}
+.maker-note p{font-size:.9rem;line-height:1.55}
+footer{font-size:.9rem;line-height:1.55}
+.tp-head h1{font-size:clamp(1.45rem,4.5vw,2.1rem)}
+.tp-desc{font-size:.94rem;line-height:1.55;margin-top:6px}
+.tp-block{margin-top:24px}
+.tp-block>h2{font-size:clamp(1.12rem,3.4vw,1.4rem);margin-bottom:9px}
+.tp-block .card p,.tp-steps{font-size:.9rem;line-height:1.55}
+.tp-steps{gap:6px}
+@media(max-width:639px){
+  .hero h1{font-size:1.68rem}
+  .hero .sub{font-size:.94rem;line-height:1.5}
+  .guide p,.guide li{font-size:.83rem}
+}
+
 @media print{
   body{background:#fff;padding:0}
   .nav,.side-menu,.chat-fab,.chat-panel,.cookie-banner,.toast,.dash-search,.dash-avatar{display:none!important}
@@ -1954,7 +1994,7 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
     </div>
     <span class="kicker">178 free tools · No signup · Made in India</span>
     <h1>Before you click a scam link, <span class="hl">check it first.</span></h1>
-    <p class="sub">That “your account will be blocked” message? Check it here before you tap anything. Below the safety checks you will find <b>176 more everyday tools</b> — EMI, SIP, salary and income-tax calculators, resume and CGPA tools, image and PDF tools, meme, thumbnail and hashtag makers, design, developer and business tools. All <b>178 are free</b>, no signup, and your files never leave your phone or computer.</p>
+    <p class="sub">Check a suspicious link before you tap it. Plus <b>176 more free tools</b> — calculators, PDF, image, resume and more. No signup; files stay on your device.</p>
     <div class="hero-actions">
       <a class="btn" href="#malicious-check">Malicious Website Check ↓</a>
       <a class="btn ghost" href="#all-tools">See All Tools ↓</a>
@@ -2009,13 +2049,13 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
     <div class="sec-head check-head">
       <span class="section-tag">Section 1 · Check this first</span>
       <h2>Malicious Website Check</h2>
-      <p>Suspicious about a link or website? This section has only the two <b>website/link safety</b> checks — pick the one you need. All other tools are in the <b>All Tools</b> section below.</p>
+      <p>Two quick safety checks. Pick one — everything else is below.</p>
     </div>
     <div class="check-grid">
 <article class="card check-card" id="link-checker">
       <span class="check-tag">Check 1 · Specific link</span>
       <h3>Scam Link Checker</h3>
-      <p class="when"><b>When to use it:</b> Before clicking a specific link received on WhatsApp, SMS or email — it tells you how risky the link is and <b>why</b>.</p>
+      <p class="when">Before clicking a link from WhatsApp, SMS or email.</p>
       <div class="check-form">
       <label class="field-label" for="linkInput">Paste the link / URL</label>
       <input type="text" id="linkInput" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://example.com/..." autocapitalize="off" enterkeyhint="go">
@@ -2029,13 +2069,13 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
       <div class="guide">
         <div>
           <h3>How to use it</h3>
-          <p>Long-press the link in WhatsApp/SMS to copy it, paste it here and press “Check”. A score of 0 means low risk; 100 means very high risk. Every reason is explained below in simple language.</p>
+          <p>Copy the link, paste it here, press “Check”. <b>0 = low risk, 100 = very high risk.</b></p>
         </div>
         <div>
           <h3>Beware of common scam links</h3>
           <ul>
-            <li>“Update your KYC or your account will be closed” links — banks never send links like this.</li>
-            <li>Pages that ask you to log in for a free recharge, prize or lottery.</li>
+            <li>“Update KYC or account closed” links — banks never send these.</li>
+            <li>Login pages promising a free recharge, prize or lottery.</li>
             <li>Look-alike addresses with wrong spelling, such as <span class="mono">sbi-bank-verify.xyz</span>.</li>
           </ul>
         </div>
@@ -2046,7 +2086,7 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
 <article class="card check-card" id="website-score">
       <span class="check-tag">Check 2 · Whole website</span>
       <h3>Website Security Score</h3>
-      <p class="when"><b>When to use it:</b> Before paying or sharing personal information on a shop, business or unknown website — it gives that website an overall security score.</p>
+      <p class="when">Before paying or sharing details on an unknown website.</p>
       <div class="check-form">
       <label class="field-label" for="siteInput">Website address (domain / URL)</label>
       <input type="text" id="siteInput" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Example: myshop.in or https://example.com" autocapitalize="off" enterkeyhint="go">
@@ -2057,18 +2097,18 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
       </div>
       <div class="error" id="siteError" role="alert"></div>
       <div class="result" id="siteResult" aria-live="polite"></div>
-      <p class="hint">Note: This is a <b>basic browser check</b> — it only checks the domain pattern and HTTPS, so a high score is not a guarantee that a website is genuine or safe. A full check of SSL certificate expiry, security headers and malware needs a server-side scan, which this free browser tool does not include. We never show fake server results.</p>
+      <p class="hint">Basic browser check only (domain + HTTPS) — a high score is <b>not a guarantee</b> of safety.</p>
       <div class="guide">
         <div>
           <h3>What the score means</h3>
-          <p>80–100 means no danger signs were found in the domain pattern and HTTPS (not a guarantee of safety), 50–79 means be careful, and below 50 means verify the website properly before paying or sharing personal information — especially if it looks like a big brand.</p>
+          <p><b>80–100:</b> no danger signs found. <b>50–79:</b> be careful. <b>Below 50:</b> verify before paying or sharing details.</p>
         </div>
         <div>
           <h3>Before shopping online</h3>
           <ul>
-            <li>Check that the address has the correct brand name and spelling.</li>
-            <li>Never pay in advance on an unknown “90% off, today only” website.</li>
-            <li>If Cash on Delivery (COD) is available, choose it the first time.</li>
+            <li>Check the brand name and spelling in the address.</li>
+            <li>Never pay in advance on an unknown “90% off” site.</li>
+            <li>Choose Cash on Delivery (COD) the first time.</li>
           </ul>
         </div>
       </div>
@@ -2085,7 +2125,7 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
     <div class="sec-head all-tools-head" style="padding-top:34px">
       <span class="section-tag">Section 2 · The other 176 tools</span>
       <h2>All Tools</h2>
-      <p>Calculators, student tools, text and design tools, image and PDF tools, social-media helpers, security checkers, developer and business tools, and <b>15 file converters</b> — it is all here. Search by name, tap a category, or press <b>Ctrl + K</b> and start typing. Star the tools you use often and they will wait for you at the top. Tap any tool and it opens on <b>its own page</b> — with how-to steps, answers to common questions and related tools. (With the 2 website checks above, that makes 178 tools.)</p>
+      <p>Search, tap a category, or press <b>Ctrl + K</b>. Star your favourites — they stay on top.</p>
     </div>
 <div class="tools-browser">
     <div class="tools-toolbar" id="toolsToolbar">
@@ -2444,7 +2484,7 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
         <input type="password" id="breachInput" autocomplete="off" placeholder="Type the password here" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-describedby="breachHint">
         <button class="pw-toggle" id="breachToggle" type="button" aria-pressed="false">Show</button>
       </div>
-      <p class="hint" id="breachHint"><b>Private by design:</b> your password never leaves your browser. It is scrambled here on your device (a SHA-1 hash), and only the <b>first 5 characters</b> of that scrambled hash are sent to Have I Been Pwned. The database sends back a list of possible matches, and the final matching happens in your browser — so neither your password nor its full hash is ever sent, stored or shown.</p>
+      <p class="hint" id="breachHint"><b>Private:</b> only the first 5 characters of a scrambled hash are sent — never your password.</p>
       <div class="btn-row">
         <button class="btn" id="breachCheckBtn" type="button">Check for Breaches</button>
         <button class="btn ghost" id="breachClearBtn" type="button">Clear</button>
@@ -2454,7 +2494,7 @@ body.consent-open .chat-panel{height:min(720px,calc(100dvh - var(--consent-space
       <div class="guide">
         <div>
           <h3>How can it check without seeing my password?</h3>
-          <p>This method is called <b>k-anonymity</b>. Think of it like asking a librarian only for the shelf that starts with the first 5 letters of a scrambled code — hundreds of possible passwords share that same shelf, so nobody can tell which one is yours. Your browser then quietly checks the returned list itself.</p>
+          <p>Hundreds of passwords share those 5 characters, so nobody can tell which one is yours. Matching happens in your browser.</p>
         </div>
         <div>
           <h3>What the result means</h3>
@@ -3904,8 +3944,8 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
   <section id="about">
     <div class="sec-head"><h2>About CyberShield Tools</h2></div>
     <div class="card prose">
-      <p><b>CyberShield Tools</b> is a free tools website built for everyday users in India — students, creators, <b>engineers</b> and <b>small companies</b> — 178 tools in total: 2 website/link checks in the Malicious Website Check section above, and the other 176 tools in the All Tools section below, including message, password and UPI security checkers; calculators for EMI, SIP, compound interest, salary, income tax, FD, RD and PPF; student tools for CGPA, marks, attendance, citations and resumes; text, design, image and PDF tools; social-media helpers; daily-work tools such as JSON, regex, cron, subnet, GST, invoice and QR generator; and 15 file converters for images, PDFs, ZIP archives, audio, subtitles and data formats.</p>
-      <p>Most WhatsApp, SMS and UPI fraud harms people who click a link or message without checking it first. This website is for them — in simple English, with no signup, completely free.</p>
+      <p><b>CyberShield Tools</b> — 178 free tools for everyday users in India: safety checkers, calculators, student, image, PDF, developer and file-converter tools.</p>
+      <p>Simple English, no signup, completely free.</p>
       <p><b>Our privacy promise:</b> Almost every tool runs only in your browser. The links, messages and UPI IDs you enter here are never sent to or saved on our server, and your password itself never leaves your browser either. The single exception is the Password Breach Checker, which sends only the first 5 characters of the password’s scrambled hash to Have I Been Pwned (explained in that tool) — that is not enough to reveal your password. <b>Company data is safe too</b> — JSON, invoice details, images and converted files (PDFs, ZIPs, audio) never leave your browser, so you can use these tools at work without worry.</p>
       <p><b>How does the website run?</b> All tools are free. The website is supported by advertisements on the page — that is why you will sometimes see a clearly labelled “Advertisement”. Ads never appear inside tools or disguised as results.</p>
       <p><b>One important thing:</b> These tools use pattern-based (heuristic) checks. They help spot danger signs but cannot give a 100% guarantee. Before any large payment or sharing personal information, always verify on the official website/app yourself.</p>
