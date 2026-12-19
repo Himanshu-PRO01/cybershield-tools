@@ -1636,18 +1636,47 @@ footer a{color:var(--muted)}
 footer a:hover{color:var(--burg)}
 .foot-note{border-top:1px solid var(--pink-line)}
 
-/* ---------- Quick Menu (bottom-right toggle at every width) ---------- */
-.side-menu{position:fixed;right:max(12px,env(safe-area-inset-right,0px));top:auto;
-  bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+/* ---------- Quick Menu placement ----------
+   Phones/tablets: bottom-right thumb corner, centre-aligned with the
+   Ask Shield pill opposite it. Tall desktops: docked in the sidebar's
+   empty space (see the dock block below) so it never covers a card. */
+.side-menu{position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:auto;
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   transform:none;display:block;z-index:95}
-body.consent-open .side-menu{bottom:calc(var(--consent-space) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-.side-toggle{display:flex;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--pink-line);
-  background:#fff;color:var(--burg);box-shadow:0 14px 36px rgba(109,0,32,.22);
-  flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:800;font-size:.72rem}
-.side-toggle .bars{display:grid;gap:3px}
-.side-toggle .bars i{display:block;width:18px;height:2.5px;border-radius:99px;background:var(--burg)}
-.side-toggle[aria-expanded=true]{background:var(--burg);color:#fff;border-color:var(--burg)}
-.side-toggle[aria-expanded=true] .bars i{background:#fff}
+body.consent-open .side-menu{bottom:calc(var(--consent-space) + 6px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.side-toggle{position:relative;overflow:hidden;display:flex;width:64px;height:64px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.9);color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  background:radial-gradient(120% 120% at 28% 18%,#b01a48 0%,var(--burg2) 42%,var(--burg-deep) 100%);
+  box-shadow:0 16px 38px rgba(77,0,22,.42),0 4px 12px rgba(109,0,32,.28),
+    inset 0 1px 0 rgba(255,255,255,.45),inset 0 -8px 16px rgba(0,0,0,.28);
+  flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  font-weight:800;font-size:.7rem;letter-spacing:.06em;
+  transition:transform .22s cubic-bezier(.22,.9,.3,1),box-shadow .22s ease}
+.side-toggle::before{content:"";position:absolute;left:10%;right:10%;top:5%;height:44%;border-radius:50%;
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0));pointer-events:none}
+.side-toggle::after{content:"";position:absolute;inset:4px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.32);pointer-events:none}
+.side-toggle:hover{transform:translateY(-3px);
+  box-shadow:0 22px 46px rgba(77,0,22,.48),0 6px 16px rgba(109,0,32,.32),
+    inset 0 1px 0 rgba(255,255,255,.5),inset 0 -8px 16px rgba(0,0,0,.28)}
+.side-toggle:active{transform:translateY(0) scale(.95)}
+.side-toggle:focus-visible{outline:3px solid rgba(164,19,60,.55);outline-offset:3px}
+.side-toggle .bars{position:relative;z-index:1;display:grid;gap:3.5px;justify-items:center}
+.side-toggle .bars i{display:block;height:2.6px;border-radius:99px;background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .25s cubic-bezier(.22,.9,.3,1),opacity .18s ease,width .25s ease}
+.side-toggle .bars i:nth-child(1){width:20px}
+.side-toggle .bars i:nth-child(2){width:13px}
+.side-toggle .bars i:nth-child(3){width:20px}
+.side-toggle>span:last-child{position:relative;z-index:1;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.side-toggle[aria-expanded=true]{background:radial-gradient(120% 120% at 28% 18%,var(--burg2) 0%,var(--burg) 45%,var(--burg-deep) 100%);color:#fff}
+.side-toggle[aria-expanded=true] .bars i{width:20px;background:#fff}
+.side-toggle[aria-expanded=true] .bars i:nth-child(1){transform:translateY(6.1px) rotate(45deg)}
+.side-toggle[aria-expanded=true] .bars i:nth-child(2){opacity:0;transform:scaleX(0)}
+.side-toggle[aria-expanded=true] .bars i:nth-child(3){transform:translateY(-6.1px) rotate(-45deg)}
+@media(prefers-reduced-motion:reduce){
+  .side-toggle,.side-toggle .bars i{transition:none}
+  .side-toggle:hover,.side-toggle:active{transform:none}
+}
 .side-panel{display:none;position:absolute;right:0;bottom:calc(100% + 12px);
   width:min(292px,calc(100vw - 24px));padding:14px;background:#fff;border:1px solid var(--pink-line);
   border-radius:24px;box-shadow:0 24px 60px rgba(109,0,32,.22);
@@ -1656,7 +1685,10 @@ body.consent-open .side-menu{bottom:calc(var(--consent-space) + 8px + max(env(sa
 .side-head span{color:var(--burg);font-weight:800}
 .side-close{display:inline-flex;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pink-line);
   background:var(--pink-soft);color:var(--burg);align-items:center;justify-content:center;font-weight:800}
-.side-list{max-height:min(62dvh,520px);scrollbar-color:#e79db2 transparent}
+.side-list{max-height:min(62dvh,520px,max(180px,calc(100dvh - 190px)));scrollbar-color:#e79db2 transparent}
+/* with the cookie banner up, the panel opens from higher on screen,
+   so cap the list to the space actually above the button */
+body.consent-open .side-list{max-height:min(62dvh,520px,max(180px,calc(100dvh - var(--consent-space) - 190px)))}
 .side-list a{border-radius:999px;color:var(--ink);min-height:46px;padding:11px 14px}
 .side-list a::before{background:#e79db2}
 .side-list a:hover{background:var(--pink-soft);color:var(--burg)}
@@ -1772,6 +1804,38 @@ body.consent-open .side-menu{bottom:calc(var(--consent-space) + 8px + max(env(sa
   .nav-links a.nav-item{padding:9px 14px;min-height:42px}
   .nav-profile{padding:10px 12px}
   .nav-avatar{width:38px;height:38px}
+}
+
+/* ---------- Menu button: final placement ----------
+   Phones: Ask Shield is a 56px pill, so the 64px Menu circle sits 4px
+   lower to share its centre line. Tall desktops: the fixed burgundy
+   sidebar already holds the main nav and has empty space above the
+   profile card, so Menu docks there — centred in the sidebar, clear of
+   every card and action button — and its panel flies out to the right
+   of the sidebar. Short desktop windows keep the bottom-right corner,
+   where the panel still has room to open upward. */
+@media(max-width:639px){
+  .side-menu{bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  body.consent-open .side-menu{bottom:calc(var(--consent-space) + 4px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(min-width:900px) and (min-height:780px){
+  .side-menu{left:calc(var(--shell-x) + (var(--sidebar-w) - 64px) / 2);right:auto;bottom:134px}
+  /* the cookie banner starts right of the sidebar, so Menu stays put */
+  body.consent-open .side-menu{bottom:134px}
+  /* white glass on burgundy, like the active nav pill; burgundy when open */
+  .side-toggle{color:var(--burg);border-color:rgba(255,255,255,.95);
+    background:radial-gradient(120% 120% at 28% 18%,#ffffff 0%,#fff3f6 55%,#f8d7e1 100%);
+    box-shadow:0 16px 34px rgba(0,0,0,.34),0 4px 12px rgba(0,0,0,.24),
+      inset 0 1px 0 rgba(255,255,255,.9),inset 0 -8px 16px rgba(109,0,32,.14)}
+  .side-toggle::after{border-color:rgba(109,0,32,.14)}
+  .side-toggle:hover{box-shadow:0 22px 42px rgba(0,0,0,.38),0 6px 16px rgba(0,0,0,.26),
+      inset 0 1px 0 rgba(255,255,255,.95),inset 0 -8px 16px rgba(109,0,32,.14)}
+  .side-toggle:focus-visible{outline-color:rgba(255,255,255,.9)}
+  .side-toggle .bars i{background:var(--burg);box-shadow:none}
+  .side-toggle>span:last-child{text-shadow:none}
+  .side-panel{left:calc(100% + (var(--sidebar-w) - 64px) / 2 + 16px);right:auto;bottom:-16px}
+  /* docked panel flies out sideways, so the banner does not shorten it */
+  body.consent-open .side-list{max-height:min(62dvh,520px,max(180px,calc(100dvh - 190px)))}
 }
 
 /* ---------- motion + print ---------- */
@@ -4387,7 +4451,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
   </div>
 </div>
 
-<!-- RIGHT-SIDE AUTO-SCROLL MENU -->
+<!-- QUICK MENU (phones: bottom-right corner; tall desktops: docked in the sidebar) -->
 <div class="side-menu" id="sideMenu">
   <button class="side-toggle" id="sideToggle" type="button" aria-expanded="false" aria-controls="sidePanel" aria-label="Open quick menu">
     <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
