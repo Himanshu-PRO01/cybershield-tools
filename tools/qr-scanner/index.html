@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safe QR Scanner — Check Before You Open | CyberShield Tools</title>
+<meta name="description" content="Scan a QR code safely. See the link first, check for scam signs, then decide. Free, no sign-up, runs in your browser.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/qr-scanner/">
+<meta property="og:title" content="Safe QR Scanner — Check Before You Open">
+<meta property="og:description" content="QR scan karo, link pehle dekho, phir decide karo. Free and private.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/qr-scanner/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Safe QR Scanner","url":"https://cybershield-tools.pages.dev/tools/qr-scanner/","description":"Scan a QR code and check the link for scam signs before opening it.","applicationCategory":"SecurityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f2;color:#1f2937;line-height:1.6}
+header{background:#fff;border-bottom:1px solid #fecaca;padding:14px 20px}header a{color:#b91c1c;font-weight:800;text-decoration:none;font-size:1.1rem}
+main{max-width:760px;margin:0 auto;padding:28px 20px 48px}h1{font-size:2rem;line-height:1.2;margin:.2em 0}.lead{font-size:1.12rem;color:#4b5563}
+.badge{display:inline-block;background:#7f1d1d;color:#fff;font-weight:800;padding:6px 14px;border-radius:999px;font-size:.85rem}
+.card{background:#fff;border:1px solid #fee2e2;border-radius:16px;padding:18px 22px;margin:18px 0}h2{margin-top:0}
+button,.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:14px 22px;border:0;border-radius:12px;cursor:pointer;margin:6px 6px 6px 0;min-height:48px;font-size:1rem;text-decoration:none}
+button.secondary{background:#fff;color:#b91c1c;border:2px solid #b91c1c}
+video{width:100%;border-radius:14px;background:#111;display:none}
+textarea{width:100%;padding:12px;border:1px solid #fca5a5;border-radius:12px;font:inherit}
+#result{display:none;word-break:break-all}.risk{font-weight:800;font-size:1.1rem}.bad{color:#b91c1c}.ok{color:#15803d}.warn{color:#b45309}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;background:#fff;border:1px solid #fecaca;border-radius:999px;color:#b91c1c;text-decoration:none;font-weight:600}
+footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#6b7280;font-size:.92rem}footer a{color:#b91c1c}</style></head><body>
+<header><a href="/">🛡️ CyberShield Tools</a></header>
+<main>
+<span class="badge">★ Priority safety tool</span>
+<h1>Safe QR Scanner</h1>
+<p class="lead">QR scan karo — link <b>pehle dekho</b>, scam signs check karo, phir khud decide karo. Link apne aap nahi khulega.</p>
+<div class="card">
+<h2>1. Scan karo</h2>
+<button id="camBtn" type="button">📷 Camera se scan</button>
+<label class="btn" for="file">🖼️ QR photo upload</label>
+<input id="file" type="file" accept="image/*" hidden>
+<video id="video" playsinline muted></video>
+<p id="status" role="status">Photo upload karo ya camera on karo. Kuch upload nahi hota — sab browser me hota hai.</p>
+<h2>Ya link paste karke check karo</h2>
+<textarea id="paste" rows="3" placeholder="QR se mila link / UPI text yahan paste karo"></textarea>
+<button id="checkBtn" type="button">Check karo</button>
+</div>
+<div class="card" id="result">
+<h2>2. Result</h2>
+<p class="risk" id="risk"></p>
+<p id="decoded"></p>
+<ul id="reasons"></ul>
+<button id="copyBtn" type="button" class="secondary">Copy</button>
+<button id="openBtn" type="button" class="secondary">Maine check kar liya — link kholo</button>
+<p>⚠️ Paise lene ke liye QR scan karke PIN kabhi mat dalo. PIN sirf paise <b>dene</b> par lagta hai.</p>
+</div>
+<div class="card"><h2>QR scam se bacho</h2>
+<ul><li>Unknown QR seedha camera app se mat kholo — pehle yahan check karo.</li>
+<li>"Refund / prize / KYC" ke naam par QR aaye toh ruk jao.</li>
+<li>Link me ajeeb spelling, short link ya .apk file dikhe toh mat kholo.</li>
+<li>Fraud ho jaye toh turant <b>1930</b> par call karo aur cybercrime.gov.in par report karo.</li></ul></div>
+<h2>Related free tools</h2><div class="related">
+<a href="/tools/qr-upi-fraud-checker/">QR / UPI Fraud Checker</a>
+<a href="/tools/qr-code-generator/">QR Code Generator</a>
+<a href="/">Scam Link Checker</a></div>
+</main>
+<footer><a href="/">All free tools</a> · CyberShield Tools — free, private, no sign-up.</footer>
+<script>
+var decodedText='';
+function analyse(text){
+  decodedText=text.trim();var reasons=[],score=0,t=decodedText.toLowerCase();
+  function add(s,r){score+=s;reasons.push(r)}
+  if(t.indexOf('upi://')===0){add(30,'Ye UPI payment QR hai — paise JAYENGE, aayenge nahi. Naam aur amount dhyaan se dekho.');var m=decodedText.match(/[?&]am=([0-9.]+)/);if(m)add(10,'Amount pehle se bhara hai: ₹'+m[1]);}
+  if(t.indexOf('http://')===0)add(25,'Link http hai, https nahi — data safe nahi.');
+  if(/https?:\/\/\d{1,3}(\.\d{1,3}){3}/.test(t))add(35,'Link me website ke naam ki jagah number (IP address) hai.');
+  if(/xn--/.test(t))add(30,'Link me nakli-jaisa naam (punycode) hai.');
+  if(/(bit\.ly|tinyurl|t\.co|cutt\.ly|rb\.gy|shorturl)/.test(t))add(20,'Short link hai — asli website chhupi hai.');
+  if(/\.apk($|\?)/.test(t))add(45,'Ye app (.apk) download karwayega — phone record/control ka risk.');
+  if(/(otp|kyc|refund|prize|lottery|winner|verify-now|account-block|suspend)/.test(t))add(25,'Link me OTP/KYC/refund/prize jaisi scam wali baat hai.');
+  if(/@/.test(t.split('/')[2]||''))add(30,'Link me @ hai — asli website chhupayi gayi hai.');
+  if(/(login|signin|password|bank)/.test(t)&&!/\.gov\.in|\.nic\.in/.test(t))add(15,'Login/bank jaisa page khul sakta hai — password mat dalo.');
+  var risk=document.getElementById('risk');
+  if(score>=40){risk.textContent='🚨 Danger signs mile — mat kholo';risk.className='risk bad';}
+  else if(score>=15){risk.textContent='⚠️ Kuch risk signs hain — soch kar kholo';risk.className='risk warn';}
+  else{risk.textContent='✅ No danger signs found (guarantee nahi)';risk.className='risk ok';reasons.push('Naam spelling khud bhi check karo — official app/website se hi kaam karo.');}
+  document.getElementById('decoded').textContent=decodedText;
+  var ul=document.getElementById('reasons');ul.innerHTML='';
+  reasons.forEach(function(r){var li=document.createElement('li');li.textContent=r;ul.appendChild(li);});
+  document.getElementById('result').style.display='block';
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('checkBtn').onclick=function(){var v=document.getElementById('paste').value;if(v.trim())analyse(v);};
+document.getElementById('copyBtn').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(decodedText);};
+document.getElementById('openBtn').onclick=function(){if(/^https?:\/\//i.test(decodedText))window.open(decodedText,'_blank','noopener');else alert('Ye web link nahi hai, isliye yahan se nahi khulega.');};
+function decodeImage(file){
+  var st=document.getElementById('status');
+  if(!('BarcodeDetector' in window)){st.textContent='Is browser me QR photo reading nahi hai. Chrome me kholo, ya link paste karke check karo.';return;}
+  createImageBitmap(file).then(function(bmp){return new BarcodeDetector({formats:['qr_code']}).detect(bmp);})
+  .then(function(codes){if(codes.length)analyse(codes[0].rawValue);else st.textContent='QR nahi mila — saaf, badi photo try karo.';})
+  .catch(function(){st.textContent='Photo padh nahi paya — dusri saaf photo try karo.';});
+}
+document.getElementById('file').onchange=function(e){if(e.target.files[0])decodeImage(e.target.files[0]);};
+var stream=null;
+document.getElementById('camBtn').onclick=function(){
+  var st=document.getElementById('status'),video=document.getElementById('video');
+  if(!('BarcodeDetector' in window)){st.textContent='Is browser me camera QR reading nahi hai. QR photo upload karo ya Chrome use karo.';return;}
+  navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}}).then(function(s){
+    stream=s;video.srcObject=s;video.style.display='block';video.play();st.textContent='Camera on hai — QR ko saamne rakho…';
+    var det=new BarcodeDetector({formats:['qr_code']});
+    (function loop(){if(!stream)return;det.detect(video).then(function(codes){
+      if(codes.length){stream.getTracks().forEach(function(tr){tr.stop()});stream=null;video.style.display='none';analyse(codes[0].rawValue);}
+      else setTimeout(loop,350);
+    }).catch(function(){setTimeout(loop,500)});})();
+  }).catch(function(){st.textContent='Camera permission nahi mili. QR photo upload karke check karo.';});
+};
+</script></body></html>
