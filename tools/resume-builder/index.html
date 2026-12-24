@@ -1,47 +1,245 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Resume Builder — Free Online Tool | CyberShield Tools</title>
-<meta name="description" content="Make a clean printable resume and download it. Free, private and no sign-up — runs in your browser.">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Builder — Free Online, Download PDF | CyberShield Tools</title>
+<meta name="description" content="Make a clean, ATS-friendly resume free online and download it as PDF. Perfect for freshers and job seekers in India. No sign-up, no watermark — your details stay in your browser.">
 <link rel="canonical" href="https://cybershield-tools.pages.dev/tools/resume-builder/">
-<meta property="og:title" content="Resume Builder — Free Online Tool">
-<meta property="og:description" content="Make a clean printable resume and download it.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/resume-builder/">
-<meta name="robots" content="index, follow">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Resume Builder", "url": "https://cybershield-tools.pages.dev/tools/resume-builder/", "description": "Make a clean printable resume and download it.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
-<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f2;color:#1f2937;line-height:1.6}
-header{background:#fff;border-bottom:1px solid #fecaca;padding:14px 20px}header a{color:#b91c1c;font-weight:800;text-decoration:none;font-size:1.1rem}
-main{max-width:760px;margin:0 auto;padding:28px 20px 48px}h1{font-size:2rem;line-height:1.2;margin:.2em 0}.lead{font-size:1.12rem;color:#4b5563}
-.cta{display:inline-block;background:#dc2626;color:#fff;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;margin:18px 0;min-height:48px}
-.card{background:#fff;border:1px solid #fee2e2;border-radius:16px;padding:18px 22px;margin:18px 0}h2{margin-top:0}
-.related a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;background:#fff;border:1px solid #fecaca;border-radius:999px;color:#b91c1c;text-decoration:none;font-weight:600}
-footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#6b7280;font-size:.92rem}footer a{color:#b91c1c}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<meta property="og:title" content="Resume Builder — Free Online, Download PDF"><meta property="og:description" content="Fill your details, see a live preview and download a clean PDF resume. Free, no sign-up, no watermark."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/resume-builder/">
+<meta name="twitter:card" content="summary"><meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Resume Builder","url":"https://cybershield-tools.pages.dev/tools/resume-builder/","description":"Free online resume builder with live preview and PDF download. ATS-friendly format for freshers and job seekers, no sign-up.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Resume Builder","item":"https://cybershield-tools.pages.dev/tools/resume-builder/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this resume builder really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Building and downloading your PDF resume is completely free, with no sign-up and no watermark."}},{"@type":"Question","name":"Is my personal data uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser. Your details are saved only on your own device so you can continue later, and the Clear button deletes them."}},{"@type":"Question","name":"Is the resume ATS-friendly?","acceptedAnswer":{"@type":"Answer","text":"Yes. The PDF uses real selectable text, standard section headings like Skills, Experience and Education, and a simple one-column layout that applicant tracking systems can read."}},{"@type":"Question","name":"How long should my resume be?","acceptedAnswer":{"@type":"Answer","text":"One page is best for freshers and most job seekers. Keep only relevant skills and experience, and use short bullet points with numbers where possible."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:14px 20px}header a{color:#7a1028;font-weight:800;text-decoration:none;font-size:1.1rem}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}h1{font-size:2rem;line-height:1.2;margin:.2em 0}.lead{font-size:1.08rem;color:#5b4a50;max-width:760px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;margin-top:18px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #f3d9de;border-radius:16px;padding:18px;margin:0 0 18px}
+label{display:block;font-weight:700;font-size:.92rem;margin:12px 0 4px}label:first-child{margin-top:0}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid #e5c4cb;border-radius:10px;font:inherit;background:#fff;min-height:44px}
+textarea{min-height:74px;resize:vertical}.hint{font-size:.85rem;color:#7a6a6f;margin:4px 0 0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.row{grid-template-columns:1fr}}
+.btn{display:inline-block;background:#7a1028;color:#fff;font-weight:800;padding:13px 22px;border:0;border-radius:12px;cursor:pointer;font:inherit;min-height:48px}
+.btn.ghost{background:#fff;color:#7a1028;border:2px solid #7a1028}.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.swatches{display:flex;gap:10px;margin-top:6px}.sw{width:44px;height:44px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{border-color:#241016;outline:2px solid #fff;outline-offset:-5px}
+#previewWrap{position:sticky;top:14px}@media(max-width:820px){#previewWrap{position:static}}
+#preview{background:#fff;border:1px solid #e8d5d9;border-radius:8px;padding:34px 36px;box-shadow:0 8px 28px rgba(122,16,40,.10);min-height:520px;overflow-wrap:break-word}
+#preview h2{margin:0;font-size:1.7rem;line-height:1.15;color:var(--accent,#7a1028)}
+#preview .role{font-weight:700;margin:2px 0}#preview .contact{font-size:.88rem;color:#555}
+#preview h3{margin:18px 0 6px;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#7a1028);border-bottom:2px solid var(--accent,#7a1028);padding-bottom:3px}
+#preview p{margin:4px 0}#preview ul{margin:4px 0;padding-left:20px}#preview .job{font-weight:700;margin-top:10px}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;background:#fff;border:1px solid #e5c4cb;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 36px;color:#7a6a6f;font-size:.92rem}footer a{color:#7a1028}
+#status{font-weight:700;color:#166534;margin-top:10px;min-height:1.4em}
+@media print{body>*{display:none!important}main{display:block!important;padding:0}main>*{display:none!important}.grid{display:block}.grid>*{display:none!important}#previewWrap{display:block!important;position:static}#preview{border:0;box-shadow:none;padding:0;min-height:0}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="../../assets/tool-icons.css"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#6d0020"></head><body>
 <header><a href="/">🛡️ CyberShield Tools</a></header>
 <main>
 <h1><span class="cs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 17c.7-1.6 1.8-2.4 3.2-2.4s2.5.8 3.2 2.4M15 9.5h3.5M15 13h3.5"/></svg></span>Resume Builder</h1>
-<p class="lead">Make a clean printable resume and download it.</p>
-<a class="cta" href="/#resume-builder-tool">Open the Resume Builder →</a>
-<div class="card"><h2>How to use it</h2>
-<ol><li>Tap the button above to open the tool on CyberShield Tools.</li>
-<li>Enter or paste what you want to check or convert — nothing is uploaded, it all runs in your browser.</li>
-<li>Read the result, copy it or download it if the tool offers that option.</li></ol></div>
-<div class="card"><h2>Why use CyberShield?</h2>
-<p>CyberShield Tools is a free set of 183 everyday tools for staying safe online and getting work done — scam and phishing checkers, password tools, calculators, converters and developer utilities. Everything is free, works without an account, and keeps your data on your own device.</p></div>
-<div class="card"><h2>Common questions</h2><h3>Is the Resume Builder free to use?</h3><p>Yes. Every CyberShield tool is completely free, with no sign-up and no payment.</p>
-<h3>Is my data uploaded anywhere?</h3><p>No. CyberShield tools run in your browser, so the text, files and passwords you enter stay on your own device.</p>
-<h3>Do I need to install anything?</h3><p>No. It works in any modern browser on phone, tablet or computer — just open the tool and use it.</p></div>
-<h2>Related free tools</h2><div class="related"><a href="/tools/remove-duplicate-lines/">Remove Duplicate Lines</a>
-<a href="/tools/sort-lines/">Sort Lines</a>
-<a href="/tools/reverse-text/">Reverse Text</a>
-<a href="/tools/find-and-replace/">Find and Replace</a>
-<a href="/tools/extract-email-addresses/">Extract Email Addresses</a>
-<a href="/tools/extract-urls/">Extract URLs</a></div>
+<p class="lead">Fill your details, watch the live preview, and download a clean PDF resume — free, no sign-up, no watermark. Made for freshers and job seekers in India, in an ATS-friendly one-column format. Your details never leave your browser.</p>
+
+<div class="grid">
+<div>
+<div class="card">
+<label for="f-name">Full name</label><input id="f-name" autocomplete="name" placeholder="e.g. Aarav Kumar">
+<label for="f-role">Job title / goal</label><input id="f-role" placeholder="e.g. Frontend Developer">
+<div class="row"><div><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email" placeholder="aarav@example.com"></div>
+<div><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel" placeholder="98765 43210"></div></div>
+<div class="row"><div><label for="f-city">City</label><input id="f-city" placeholder="Delhi"></div>
+<div><label for="f-link">LinkedIn / GitHub / portfolio link</label><input id="f-link" placeholder="linkedin.com/in/aarav"></div></div>
+<label for="f-summary">Professional summary</label><textarea id="f-summary" placeholder="2–3 lines about your strengths and what you are looking for…"></textarea>
+<label for="f-skills">Skills (comma separated)</label><textarea id="f-skills" placeholder="HTML, CSS, JavaScript, React, Git"></textarea>
+<label for="f-experience">Experience / internships</label><textarea id="f-experience" style="min-height:110px" placeholder="Frontend Intern | TechNova | Jun–Aug 2026&#10;- Built 5 landing pages used by 2,000+ visitors&#10;- Fixed mobile layout bugs"></textarea>
+<p class="hint">Start a job with “Title | Company | Dates”, then one bullet per line starting with “-”.</p>
+<label for="f-projects">Projects (optional)</label><textarea id="f-projects" placeholder="Portfolio Website | HTML, CSS&#10;- Personal site with 4 projects and contact form"></textarea>
+<label for="f-education">Education (one per line)</label><textarea id="f-education" placeholder="B.Tech, Computer Science — ABC University, 2026 (8.4 CGPA)&#10;Class 12, CBSE — 88%"></textarea>
+<label for="f-extra">Languages / certifications (optional)</label><textarea id="f-extra" placeholder="Hindi, English&#10;Google Data Analytics Certificate, 2026"></textarea>
+<label>Template colour</label>
+<div class="swatches" role="group" aria-label="Template colour">
+<button type="button" class="sw" data-color="#7a1028" style="background:#7a1028" aria-pressed="true" aria-label="Burgundy"></button>
+<button type="button" class="sw" data-color="#1e3a5f" style="background:#1e3a5f" aria-pressed="false" aria-label="Navy"></button>
+<button type="button" class="sw" data-color="#0f766e" style="background:#0f766e" aria-pressed="false" aria-label="Teal"></button>
+<button type="button" class="sw" data-color="#111827" style="background:#111827" aria-pressed="false" aria-label="Black"></button>
+</div>
+<div class="btnrow">
+<button class="btn" id="dlPdf" type="button">⬇ Download PDF</button>
+<button class="btn ghost" id="printBtn" type="button">Print</button>
+<button class="btn ghost" id="sampleBtn" type="button">Try an example</button>
+<button class="btn ghost" id="clearBtn" type="button">Clear</button>
+</div>
+<div id="status" aria-live="polite"></div>
+<p class="hint">Your details auto-save on this device only, so you can come back and edit. Clear deletes them. Nothing is uploaded.</p>
+</div>
+</div>
+<div id="previewWrap"><div id="preview" aria-label="Resume preview"></div></div>
+</div>
+
+<div class="card"><h2>How to make a good resume</h2>
+<ol><li>Keep it to <strong>one page</strong> if you are a fresher. Recruiters scan fast.</li>
+<li>Write bullets with <strong>numbers</strong>: “handled 50+ customers daily” beats “good communication”.</li>
+<li>Copy <strong>keywords from the job post</strong> into your skills — ATS software searches for them.</li>
+<li>Use a professional email and a phone number you actually answer.</li>
+<li>Download the PDF and send that file — never a photo of a printed resume.</li></ol></div>
+
+<div class="card"><h2>Common questions</h2>
+<h3>Is this resume builder really free?</h3><p>Yes — building and downloading your PDF is completely free, with no sign-up and no watermark.</p>
+<h3>Is my personal data uploaded anywhere?</h3><p>No. Everything runs in your browser. Details auto-save only on your own device; the Clear button deletes them.</p>
+<h3>Is the resume ATS-friendly?</h3><p>Yes. The PDF has real selectable text, standard headings (Skills, Experience, Education) and a simple one-column layout.</p>
+<h3>What if my resume is longer than one page?</h3><p>The PDF simply continues on page two. Still, one page works best for freshers — trim old or irrelevant points first.</p></div>
+
+<h2>Related free tools</h2><div class="related">
+<a href="/tools/passport-photo-maker/">Passport Size Photo Maker</a>
+<a href="/tools/pdf-compressor/">PDF Compressor</a>
+<a href="/tools/image-compressor-and-resizer/">Photo Size Compressor</a>
+<a href="/tools/word-counter/">Word Counter</a>
+<a href="/tools/citation-generator-apa-mla/">Citation Generator</a>
+<a href="/tools/invoice-generator/">Invoice Generator</a></div>
 </main>
-<footer><a href="/">All 183 free tools</a> · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · CyberShield Tools — free, private, no sign-up.</footer>
+<footer><a href="/">All 185 free tools</a> · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · CyberShield Tools — free, private, no sign-up.<br>I'm a new developer, so please support me.</footer>
 <!-- cs-tools-nav -->
 <link rel="stylesheet" href="/assets/tools-nav.css?v=1">
 <noscript><p style="text-align:center;padding:14px"><a href="/" style="font-weight:800;color:#7a1028">⌂ Home</a> · <a href="/" style="font-weight:800;color:#7a1028">All Tools</a></p></noscript>
 <script src="/assets/tools-nav.js?v=1" defer></script>
 <!-- /cs-tools-nav -->
+<script>
+(function(){
+"use strict";
+var F=["name","role","email","phone","city","link","summary","skills","experience","projects","education","extra"];
+var color="#7a1028";
+function el(id){return document.getElementById(id)}
+function val(k){return el("f-"+k).value.trim()}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function lines(s){return s.split(/\n/).map(function(x){return x.trim()}).filter(Boolean)}
+function section(title,inner){return inner?("<h3>"+title+"</h3>"+inner):""}
+function jobBlock(text){
+  var out="",open=false;
+  lines(text).forEach(function(l){
+    if(/^[-•*]\s*/.test(l)){if(!open){out+="<ul>";open=true}out+="<li>"+esc(l.replace(/^[-•*]\s*/,""))+"</li>"}
+    else{if(open){out+="</ul>";open=false}out+='<p class="job">'+esc(l)+"</p>"}
+  });
+  if(open)out+="</ul>";return out;
+}
+function render(){
+  var name=val("name")||"Your Name",contact=[val("email"),val("phone"),val("city"),val("link")].filter(Boolean).join("  ·  ");
+  var skills=val("skills")?("<p>"+esc(val("skills"))+"</p>"):"";
+  var edu=lines(val("education")).map(function(l){return "<p>"+esc(l)+"</p>"}).join("");
+  var extra=lines(val("extra")).map(function(l){return "<p>"+esc(l)+"</p>"}).join("");
+  el("preview").style.setProperty("--accent",color);
+  el("preview").innerHTML="<h2>"+esc(name)+"</h2>"
+    +(val("role")?'<p class="role">'+esc(val("role"))+"</p>":"")
+    +(contact?'<p class="contact">'+esc(contact)+"</p>":"")
+    +section("Summary",val("summary")?("<p>"+esc(val("summary"))+"</p>"):"")
+    +section("Skills",skills)
+    +section("Experience",jobBlock(val("experience")))
+    +section("Projects",jobBlock(val("projects")))
+    +section("Education",edu)
+    +section("Languages & Certifications",extra);
+  save();
+}
+function save(){try{var d={color:color};F.forEach(function(k){d[k]=el("f-"+k).value});localStorage.setItem("cs-resume",JSON.stringify(d))}catch(e){}}
+function load(){try{var d=JSON.parse(localStorage.getItem("cs-resume")||"null");if(!d)return;
+  F.forEach(function(k){if(d[k])el("f-"+k).value=d[k]});
+  if(d.color)setColor(d.color)}catch(e){}}
+function setColor(c){color=c;document.querySelectorAll(".sw").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.color===c?"true":"false")})}
+F.forEach(function(k){el("f-"+k).addEventListener("input",render)});
+document.querySelectorAll(".sw").forEach(function(b){b.addEventListener("click",function(){setColor(b.dataset.color);render()})});
+el("sampleBtn").addEventListener("click",function(){
+  var s={name:"Aarav Kumar",role:"Frontend Developer",email:"aarav.kumar@example.com",phone:"98765 43210",city:"Delhi",link:"github.com/aaravkumar",
+  summary:"Frontend developer who builds fast, mobile-first websites with HTML, CSS and JavaScript. Looking for a junior role where I can ship real product pages.",
+  skills:"HTML, CSS, JavaScript, React, Git, Responsive Design",
+  experience:"Frontend Intern | TechNova | Jun-Aug 2026\n- Built 5 landing pages used by 2,000+ visitors\n- Fixed mobile layout bugs, cutting bounce rate by 15%",
+  projects:"Portfolio Website | HTML, CSS, JavaScript\n- Personal site with 4 projects and a working contact form",
+  education:"B.Tech, Computer Science - ABC University, 2026 (8.4 CGPA)\nClass 12, CBSE - 88%",
+  extra:"Hindi, English"};
+  F.forEach(function(k){el("f-"+k).value=s[k]||""});render();el("status").textContent="Example loaded — replace it with your details.";
+});
+el("clearBtn").addEventListener("click",function(){
+  F.forEach(function(k){el("f-"+k).value=""});try{localStorage.removeItem("cs-resume")}catch(e){}
+  render();el("status").textContent="Cleared.";
+});
+el("printBtn").addEventListener("click",function(){window.print()});
+
+/* ---- Minimal real-PDF generator (Helvetica, selectable text, multi-page) ---- */
+function clean(s){return s.replace(/₹/g,"Rs. ").replace(/[—–]/g,"-").replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/•/g,"-").replace(/[^\x20-\x7E]/g,"")}
+function wrap(text,maxChars){
+  var words=clean(text).split(/\s+/).filter(Boolean),out=[],cur="";
+  words.forEach(function(w){
+    if(w.length>maxChars){if(cur)out.push(cur);while(w.length>maxChars){out.push(w.slice(0,maxChars));w=w.slice(maxChars)}cur=w;return}
+    if((cur+" "+w).trim().length>maxChars){out.push(cur);cur=w}else cur=(cur+" "+w).trim();
+  });
+  if(cur)out.push(cur);return out.length?out:[""];
+}
+function hexRgb(h){return [parseInt(h.slice(1,3),16)/255,parseInt(h.slice(3,5),16)/255,parseInt(h.slice(5,7),16)/255]}
+function buildPdf(){
+  var W=595,H=842,M=48,maxW=W-2*M,y=H-M,pages=[[]];
+  var rgb=hexRgb(color),accent=rgb.map(function(v){return v.toFixed(3)}).join(" ");
+  function newPage(){pages.push([]);y=H-M}
+  function text(str,size,bold,col,indent,leading){
+    var chars=Math.max(20,Math.floor((maxW-(indent||0))/(size*0.52)));
+    wrap(str,chars).forEach(function(l){
+      if(y<M+10)newPage();
+      var t=l.replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)");
+      pages[pages.length-1].push("BT /"+(bold?"F2":"F1")+" "+size+" Tf "+(col||"0.12 0.12 0.12")+" rg "+(M+(indent||0))+" "+y.toFixed(1)+" Td ("+t+") Tj ET");
+      y-=(leading||size*1.35);
+    });
+  }
+  function heading(t){
+    y-=8;if(y<M+30)newPage();
+    text(t.toUpperCase(),11,true,accent,0,15);
+    pages[pages.length-1].push(accent+" RG 1.4 w "+M+" "+(y+4).toFixed(1)+" m "+(W-M)+" "+(y+4).toFixed(1)+" l S");
+    y-=6;
+  }
+  function jobs(t){
+    lines(t).forEach(function(l){
+      if(/^[-•*]\s*/.test(l))text("-  "+l.replace(/^[-•*]\s*/,""),10.5,false,null,14,14.5);
+      else{y-=3;text(l,10.5,true,null,0,14.5)}
+    });
+  }
+  text(val("name")||"Your Name",22,true,accent,0,27);
+  if(val("role"))text(val("role"),12,true,null,0,16);
+  var contact=[val("email"),val("phone"),val("city"),val("link")].filter(Boolean).join("  |  ");
+  if(contact)text(contact,9.5,false,"0.35 0.35 0.35",0,14);
+  if(val("summary")){heading("Summary");text(val("summary"),10.5,false,null,0,14.5)}
+  if(val("skills")){heading("Skills");text(val("skills"),10.5,false,null,0,14.5)}
+  if(val("experience")){heading("Experience");jobs(val("experience"))}
+  if(val("projects")){heading("Projects");jobs(val("projects"))}
+  if(val("education")){heading("Education");lines(val("education")).forEach(function(l){text(l,10.5,false,null,0,14.5)})}
+  if(val("extra")){heading("Languages & Certifications");lines(val("extra")).forEach(function(l){text(l,10.5,false,null,0,14.5)})}
+
+  var objs=[],offsets=[];
+  function addObj(s){objs.push(s);return objs.length}
+  var font1=addObj("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>");
+  var font2=addObj("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>");
+  var pageIds=[],contentIds=[];
+  pages.forEach(function(cmds){
+    var stream=cmds.join("\n");
+    contentIds.push(addObj("<< /Length "+stream.length+" >>\nstream\n"+stream+"\nendstream"));
+  });
+  var pagesId=objs.length+pages.length+1;
+  pages.forEach(function(_,i){
+    pageIds.push(addObj("<< /Type /Page /Parent "+pagesId+" 0 R /MediaBox [0 0 "+W+" "+H+"] /Contents "+contentIds[i]+" 0 R /Resources << /Font << /F1 "+font1+" 0 R /F2 "+font2+" 0 R >> >> >>"));
+  });
+  addObj("<< /Type /Pages /Kids ["+pageIds.map(function(id){return id+" 0 R"}).join(" ")+"] /Count "+pageIds.length+" >>");
+  var catalogId=addObj("<< /Type /Catalog /Pages "+pagesId+" 0 R >>");
+  var pdf="%PDF-1.4\n";
+  objs.forEach(function(o,i){offsets[i]=pdf.length;pdf+=(i+1)+" 0 obj\n"+o+"\nendobj\n"});
+  var xref=pdf.length;
+  pdf+="xref\n0 "+(objs.length+1)+"\n0000000000 65535 f \n";
+  offsets.forEach(function(off){pdf+=("0000000000"+off).slice(-10)+" 00000 n \n"});
+  pdf+="trailer\n<< /Size "+(objs.length+1)+" /Root "+catalogId+" 0 R >>\nstartxref\n"+xref+"\n%%EOF";
+  return pdf;
+}
+el("dlPdf").addEventListener("click",function(){
+  if(!val("name")){el("status").textContent="Please enter your name first, then download the PDF.";el("f-name").focus();return}
+  var pdf=buildPdf();
+  var blob=new Blob([pdf],{type:"application/pdf"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=(clean(val("name")).replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"")||"resume")+"-Resume.pdf";
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+  el("status").textContent="PDF downloaded ✓";
+});
+load();render();
+})();
+</script>
 </body></html>
