@@ -2342,7 +2342,41 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
 
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="assets/tool-icons.css"><meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 191 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"></head>
+<link rel="stylesheet" href="assets/tool-icons.css"><meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 191 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><style id="mobile-nav-compact">
+/* Phones/tablets: keep the header to one compact row so a tool is visible without scrolling past the menu */
+@media(max-width:899px){
+  .nav{border-radius:0}
+  .nav-in{padding:10px 12px 8px;gap:4px 10px;flex-wrap:wrap}
+  .logo-mark{width:38px;height:38px;border-radius:12px}
+  .logo-mark svg{width:22px;height:22px}
+  .brand{min-height:40px;gap:10px}
+  .brand>span:last-child{font-size:1.02rem}
+  .brand small{display:none}
+  .nav-profile{display:none}
+  .nav-links{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin:2px -12px 0;padding:0 12px 4px;width:calc(100% + 24px);
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;
+    -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a.nav-item{flex:none;min-height:44px;padding:8px 13px;font-size:.84rem;scroll-snap-align:start}
+  .nav-links a.nav-item svg{width:18px;height:18px}
+  .nav-links a[href="#safety"],.nav-links a[href="/faq/"]{display:none}
+}
+@media(max-width:639px){
+  /* tool pages: crumbs and trust chips become single scrollable rows so the tool starts higher */
+  .tp-crumbs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:2px}
+  .tp-crumbs::-webkit-scrollbar{display:none}
+  .tp-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:10px;padding-bottom:2px}
+  .tp-chips::-webkit-scrollbar{display:none}
+  .tp-chips>span{flex:none}
+  .tp-head{margin-bottom:10px}
+  /* cookie banner: shorter on phones, buttons side by side */
+  .cookie-banner{left:8px;right:8px;padding:12px}
+  .cookie-banner h2{font-size:1rem;margin-bottom:4px}
+  .cookie-banner p{font-size:.8rem;line-height:1.35}
+  body.consent-open{padding-bottom:calc(210px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+</style>
+</head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <noscript><div class="noscript-box" role="alert"><b>JavaScript is turned off:</b> CyberShield tools run in your browser, so they need JavaScript enabled. If you have been defrauded, call your bank immediately and report it on the cyber helpline <a href="tel:1930"><b>1930</b></a>. Never share your OTP or PIN with anyone.</div></noscript>
