@@ -30,19 +30,14 @@ footer{grid-column:1/-1;text-align:center;color:#6b4a52;font-size:14px;padding:1
 footer a{color:#7a1028}.support{font-weight:700;color:#5c0b1e}
 .bottom{display:none}
 @media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}.bottom{display:block}h1{font-size:26px}header img{height:38px}.pill{font-size:12px;padding:7px 10px}}
-</style></head><body>
-<header><a href="/"><img src="/assets/logo.png" alt="CyberShield — Free Security Tools"></a><a href="/"><b>182 Free Tools</b></a><span class="pill">Free · No sign-up</span></header>
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../../assets/tool-icons.css"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#6d0020"></head><body>
+<header><a href="/"><b>🛡️ CyberShield Tools</b></a><a href="/"><b>183 Free Tools</b></a><span class="pill">Free · No sign-up</span></header>
 <div class="wrap">
-  <div class="ad top" aria-label="Advertisement"><small>Advertisement</small><div class="box">Top banner ad</div>Ad space. The tool below works without clicking any ad.</div>
   <main>
     <section class="card">
-      <h1>Video Downloader</h1>
+      <h1><span class="cs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 4.5 2.5-4.5 2.5z"/></svg></span>Video Downloader</h1>
       <p class="sub">Save your own video from a direct file link, or upload your video and download a copy. Free, no sign-up.</p>
-      <div class="chips" id="platforms" aria-label="Link type">
-        <span class="chip" data-p="youtube">YouTube</span><span class="chip" data-p="instagram">Instagram</span>
-        <span class="chip" data-p="facebook">Facebook</span><span class="chip" data-p="x">X (Twitter)</span>
-        <span class="chip" data-p="tiktok">TikTok</span><span class="chip" data-p="direct">Direct video file</span>
-      </div>
       <input type="url" id="url" placeholder="Paste your direct video file link (MP4, WebM, MOV)…" inputmode="url" autocomplete="off">
       <label class="chk"><input type="checkbox" id="own"> <span>This is my own video, or I have permission to download it.</span></label>
       <div class="row"><button id="go" type="button">Get video</button><label class="btn ghost" for="file">Upload my video</label><input type="file" id="file" accept="video/*" hidden></div>
@@ -55,7 +50,6 @@ footer a{color:#7a1028}.support{font-weight:700;color:#5c0b1e}
         <div class="q" id="openRow" style="display:none"><span>If the file host blocks in-page download, open the original file and save it there.</span><a class="btn ghost" id="openOriginal" target="_blank" rel="noopener noreferrer">Open original file</a></div>
       </div>
     </section>
-    <div class="ad" style="margin-bottom:18px" aria-label="Advertisement"><small>Advertisement</small><div class="box">In-page ad</div>Your result comes first. Ads never block or redirect your download.</div>
     <section class="card">
       <h2>How it works</h2>
       <p>1. Paste a direct video file link, or upload your video.<br>2. Tick the own/permission box.<br>3. Preview it.<br>4. Tap the real Download button.</p>
@@ -66,10 +60,8 @@ footer a{color:#7a1028}.support{font-weight:700;color:#5c0b1e}
       <h2>More free tools</h2>
       <p><a href="/tools/qr-scanner/">Safe QR Scanner</a> · <a href="/?tool=image-tool">Photo Size Compressor</a> · <a href="/?tool=pdf-compress-tool">PDF Compressor</a> · <a href="/?tool=link-checker">Scam Link Checker</a> · <a href="/?tool=password">Password Checker</a></p>
     </section>
-    <div class="ad bottom" aria-label="Advertisement"><small>Advertisement</small><div class="box">Bottom ad</div>Static at page end — never covers buttons.</div>
   </main>
-  <aside class="ad side" aria-label="Advertisement"><small>Advertisement</small><div class="box">Sidebar ad<br>300×600</div>Desktop only.<br>Stays beside the tool.</aside>
-  <footer>CyberShield Tools · Free &amp; safe · <a href="/?page=privacy-policy">Privacy</a> · <a href="/?page=terms">Terms</a> · <a href="/?page=dmca">DMCA</a><br>Ads are labelled “Advertisement”. Clicking an ad is always your choice — tools never force a redirect.<br><span class="support">I'm a new developer, so please support me.</span></footer>
+  <footer>CyberShield Tools · Free &amp; safe · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/dmca/">DMCA</a><br><span class="support">I'm a new developer, so please support me.</span></footer>
 </div>
 <script>
 const u=document.getElementById('url'),msg=document.getElementById('msg'),res=document.getElementById('result'),preview=document.getElementById('preview'),downloadBtn=document.getElementById('download'),openRow=document.getElementById('openRow'),openOriginal=document.getElementById('openOriginal');
@@ -83,27 +75,50 @@ function detect(){const parsed=parseUrl();let p='';
 u.addEventListener('input',detect);
 function fileNameFromUrl(parsed){const last=decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop()||'video.mp4');return /\.(mp4|webm|mov|m4v)$/i.test(last)?last:last+'.mp4'}
 function showResult(title,meta){document.getElementById('rtitle').textContent=title;document.getElementById('rmeta').textContent=meta;res.style.display='block'}
-document.getElementById('go').onclick=()=>{
+let previewToken=0;
+function waitCanPlay(token){return new Promise((resolve,reject)=>{
+ const ok=()=>{cleanup();resolve()}; const bad=()=>{cleanup();reject(new Error('preview'))};
+ const to=setTimeout(()=>{cleanup();reject(new Error('timeout'))},20000);
+ function cleanup(){clearTimeout(to);preview.removeEventListener('canplay',ok);preview.removeEventListener('error',bad)}
+ preview.addEventListener('canplay',ok);preview.addEventListener('error',bad);
+ if(preview.readyState>=3)ok();
+})}
+document.getElementById('go').onclick=async()=>{
  const parsed=parseUrl(),p=detect();
  if(!u.value.trim()){msg.textContent='Paste a direct video file link first.';return}
  if(!parsed||!/^https?:$/.test(parsed.protocol)){msg.textContent='That link does not look valid. Paste a full https:// direct video file link.';return}
  if(!document.getElementById('own').checked){msg.textContent='Tick the box first: only your own video, or one you have permission for.';return}
  if(p&&p!=='direct'){msg.textContent='That is a '+p+' page link. This tool cannot extract social media videos. For your own content, use that platform\u2019s own download or studio option, or paste a direct MP4/WebM/MOV file link.';res.style.display='none';return}
  if(p!=='direct'){msg.textContent='Link not recognised as a direct video file. Paste a link ending in .mp4, .webm or .mov.';return}
+ const token=++previewToken; msg.textContent='Checking video…'; res.style.display='none';
+ try{const head=await fetch(parsed.href,{method:'HEAD'});
+  if(head.status===404||head.status===410){msg.textContent='Video not found (404). Check the link and try again.';return}
+  if(head.ok&&/text\/html/i.test(head.headers.get('content-type')||'')){msg.textContent='Video not found (404). That link returned a web page, not a video file. Check the link and try again.';return}
+  if(!head.ok&&head.status!==405)throw new Error('HTTP '+head.status);
+ }catch(e){ if(/404|410/.test(e.message)){msg.textContent='Video not found (404). Check the link and try again.';return} /* CORS-blocked hosts: preview test below decides */ }
+ if(token!==previewToken)return;
  if(current&&current.blobUrl)URL.revokeObjectURL(current.blobUrl);
  current={kind:'direct',url:parsed.href,name:fileNameFromUrl(parsed),blobUrl:''};
- preview.src=parsed.href;openOriginal.href=parsed.href;openRow.style.display='none';
- showResult(current.name,'Direct video file · original quality');
- msg.textContent='Preview ready. Tap Download video to save the original file.';
- res.scrollIntoView({behavior:'smooth',block:'nearest'});
+ openOriginal.href=parsed.href;openRow.style.display='none';
+ preview.removeAttribute('src');preview.load();preview.src=parsed.href;preview.load();
+ msg.textContent='Loading preview…';
+ try{await waitCanPlay(token); if(token!==previewToken)return;
+  showResult(current.name,'Direct video file · original quality');
+  msg.textContent='Preview ready. Tap Download video to save the original file.';
+  res.scrollIntoView({behavior:'smooth',block:'nearest'});
+ }catch(e){ if(token!==previewToken)return;
+  showResult(current.name,'Direct video file · preview could not load here');
+  openRow.style.display='flex';
+  msg.textContent='Preview could not load in this browser. The host may block it, or the file may be missing. Try Download, or use “Open original file”.';
+ }
 };
 document.getElementById('file').onchange=e=>{const f=e.target.files[0];if(!f)return;
  if(current&&current.blobUrl)URL.revokeObjectURL(current.blobUrl);
  const blobUrl=URL.createObjectURL(f);
  current={kind:'upload',url:blobUrl,name:f.name,blobUrl};
- preview.src=blobUrl;openRow.style.display='none';
- showResult(f.name,'Your uploaded file · '+(f.size/1048576).toFixed(1)+' MB · stays on your device');
- msg.textContent='Your video is ready. Tap Download video to save a copy.';
+ preview.src=blobUrl;openRow.style.display='none';msg.textContent='Loading preview…';
+ waitCanPlay(++previewToken).then(()=>{showResult(f.name,'Your uploaded file · '+(f.size/1048576).toFixed(1)+' MB · stays on your device');
+ msg.textContent='Your video is ready. Tap Download video to save a copy.'}).catch(()=>{showResult(f.name,'Your uploaded file');msg.textContent='Preview could not play here, but Download may still save your copy.'});
 };
 downloadBtn.onclick=async()=>{
  if(!current){msg.textContent='Get a video first.';return}
@@ -113,14 +128,15 @@ downloadBtn.onclick=async()=>{
   if(current.kind==='direct'){
    const response=await fetch(current.url);
    if(!response.ok)throw new Error('HTTP '+response.status);
-   const blob=await response.blob();
+   if(/text\/html/i.test(response.headers.get('content-type')||''))throw new Error('not-video');
+   const blob=await response.blob(); if(!blob.size)throw new Error('empty');
    if(current.blobUrl)URL.revokeObjectURL(current.blobUrl);
    current.blobUrl=URL.createObjectURL(blob);href=current.blobUrl;
   }
   const a=document.createElement('a');a.href=href;a.download=current.name;document.body.appendChild(a);a.click();a.remove();
   msg.textContent='Download started: '+current.name;
  }catch(err){
-  if(current.kind==='direct'){openRow.style.display='flex';msg.textContent='The file host blocked in-page download. Use “Open original file”, then save the video from that tab.';}
+  if(current.kind==='direct'&&/HTTP 404|HTTP 410|not-video/.test(err.message)){msg.textContent='Video not found (404). That link did not return a video file. Check the link and try again.';}else if(current.kind==='direct'){openRow.style.display='flex';msg.textContent='The file host blocked in-page download. Use “Open original file”, then save the video from that tab.';}
   else msg.textContent='Download failed in this browser. Try again, or use a different browser.';
  }finally{downloadBtn.disabled=false;downloadBtn.textContent='Download video'}
 };

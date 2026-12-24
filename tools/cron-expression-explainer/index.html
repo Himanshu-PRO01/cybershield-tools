@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cron Expression Explainer — Free Online Tool | CyberShield Tools</title>
-<meta name="description" content="Understand a cron schedule and see its next 5 run times. Free, private and no sign-up — runs in your browser.">
+<meta name="description" content="Paste a cron expression to get a plain-English meaning and the next 5 run times in IST. Supports ranges, steps, lists and day names.">
 <link rel="canonical" href="https://cybershield-tools.pages.dev/tools/cron-expression-explainer/">
 <meta property="og:title" content="Cron Expression Explainer — Free Online Tool">
-<meta property="og:description" content="Understand a cron schedule and see its next 5 run times.">
+<meta property="og:description" content="Paste a cron expression to get a plain-English meaning and the next 5 run times in IST. Supports ranges, steps, lists and day names.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/cron-expression-explainer/">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cron Expression Explainer", "url": "https://cybershield-tools.pages.dev/tools/cron-expression-explainer/", "description": "Understand a cron schedule and see its next 5 run times.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
@@ -15,21 +15,29 @@ main{max-width:760px;margin:0 auto;padding:28px 20px 48px}h1{font-size:2rem;line
 .cta{display:inline-block;background:#dc2626;color:#fff;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;margin:18px 0;min-height:48px}
 .card{background:#fff;border:1px solid #fee2e2;border-radius:16px;padding:18px 22px;margin:18px 0}h2{margin-top:0}
 .related a{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;background:#fff;border:1px solid #fecaca;border-radius:999px;color:#b91c1c;text-decoration:none;font-weight:600}
-footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#6b7280;font-size:.92rem}footer a{color:#b91c1c}</style></head><body>
+footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#6b7280;font-size:.92rem}footer a{color:#b91c1c}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it support seconds?", "acceptedAnswer": {"@type": "Answer", "text": "No. It explains standard five-field cron expressions."}}, {"@type": "Question", "name": "Why are the run times in IST?", "acceptedAnswer": {"@type": "Answer", "text": "The tool is made for users in India. If your server uses UTC, subtract 5 hours 30 minutes."}}, {"@type": "Question", "name": "Is my expression stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser."}}]}</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script><link rel="stylesheet" href="../../assets/tool-icons.css"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#6d0020"></head><body>
 <header><a href="/">🛡️ CyberShield Tools</a></header>
 <main>
-<h1>Cron Expression Explainer</h1>
-<p class="lead">Understand a cron schedule and see its next 5 run times.</p>
+<h1><span class="cs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>Cron Expression Explainer</h1>
+<p class="lead">Paste a cron expression and see what it means in plain language, with the next five run times in IST.</p>
 <a class="cta" href="/#cron-tool">Open the Cron Expression Explainer →</a>
-<div class="card"><h2>How to use it</h2>
-<ol><li>Tap the button above to open the tool on CyberShield Tools.</li>
-<li>Enter or paste what you want to check or convert — nothing is uploaded, it all runs in your browser.</li>
-<li>Read the result, copy it or download it if the tool offers that option.</li></ol></div>
-<div class="card"><h2>Why use CyberShield?</h2>
-<p>CyberShield Tools is a free set of 179 everyday tools for staying safe online and getting work done — scam and phishing checkers, password tools, calculators, converters and developer utilities. Everything is free, works without an account, and keeps your data on your own device.</p></div>
-<div class="card"><h2>Common questions</h2><h3>Is the Cron Expression Explainer free to use?</h3><p>Yes. Every CyberShield tool is completely free, with no sign-up and no payment.</p>
-<h3>Is my data uploaded anywhere?</h3><p>No. CyberShield tools run in your browser, so the text, files and passwords you enter stay on your own device.</p>
-<h3>Do I need to install anything?</h3><p>No. It works in any modern browser on phone, tablet or computer — just open the tool and use it.</p></div>
+<div class="card"><h2>The five cron fields</h2>
+<p>A standard cron expression has five fields separated by spaces: <b>minute</b> (0–59), <b>hour</b> (0–23), <b>day of month</b> (1–31), <b>month</b> (1–12) and <b>day of week</b> (0–7, where 0 and 7 are Sunday).</p>
+<h2>Symbols</h2>
+<ul><li><code>*</code> means every value.</li>
+<li><code>,</code> separates a list: <code>1,15</code></li>
+<li><code>-</code> is a range: <code>1-5</code></li>
+<li><code>/</code> is a step: <code>*/15</code> means every 15 units.</li></ul>
+<h2>Examples</h2>
+<ul><li><code>*/15 * * * *</code> every 15 minutes</li>
+<li><code>30 9 * * 1-5</code> at 9:30 AM on weekdays (Monday to Friday)</li>
+<li><code>0 0 * * 0</code> every Sunday at midnight</li>
+<li><code>0 0 1 * *</code> at midnight on the 1st of each month</li></ul>
+<h2>A gotcha with day fields</h2>
+<p>When both day-of-month and day-of-week are set (not <code>*</code>), standard cron runs the job when <b>either</b> matches. The explainer follows this rule when it lists the next run times.</p>
+<h2>Time zone</h2>
+<p>The next-run list is shown in IST. Servers often run cron in UTC, so convert before relying on a time. Impossible schedules, like 31 February, are reported instead of running forever.</p></div>
+<div class="card"><h2>Common questions</h2><h3>Does it support seconds?</h3><p>No. It explains standard five-field cron expressions.</p><h3>Why are the run times in IST?</h3><p>The tool is made for users in India. If your server uses UTC, subtract 5 hours 30 minutes.</p><h3>Is my expression stored?</h3><p>No. Everything runs in your browser.</p></div>
 <h2>Related free tools</h2><div class="related"><a href="/tools/ipv4-subnet-cidr-calculator/">IPv4 Subnet / CIDR Calculator</a>
 <a href="/tools/chmod-calculator/">Chmod Calculator</a>
 <a href="/tools/http-status-codes/">HTTP Status Codes</a>
@@ -37,7 +45,7 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#6b7280;font-size
 <a href="/tools/invoice-generator/">Invoice Generator</a>
 <a href="/tools/image-compressor-and-resizer/">Image Compressor &amp; Resizer</a></div>
 </main>
-<footer><a href="/">All 179 free tools</a> · CyberShield Tools — free, private, no sign-up.</footer>
+<footer><a href="/">All 183 free tools</a> · <a href="/guides/">Guides</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · CyberShield Tools — free, private, no sign-up.</footer>
 <!-- cs-tools-nav -->
 <link rel="stylesheet" href="/assets/tools-nav.css?v=1">
 <noscript><p style="text-align:center;padding:14px"><a href="/" style="font-weight:800;color:#7a1028">⌂ Home</a> · <a href="/" style="font-weight:800;color:#7a1028">All Tools</a></p></noscript>

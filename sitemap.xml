@@ -181,18 +181,24 @@
   <url><loc>https://cybershield-tools.pages.dev/tools/token-inspector/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/text-redactor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://cybershield-tools.pages.dev/tools/pdf-compressor/</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=about</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=contact</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=faq</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=privacy-policy</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=cookie-policy</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=terms</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=disclaimer</loc></url>
-<url><loc>https://cybershield-tools.pages.dev/?page=dmca</loc></url>
 <url><loc>https://cybershield-tools.pages.dev/tools/pdf-editor/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://cybershield-tools.pages.dev/?corner=student</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://cybershield-tools.pages.dev/?corner=company-office</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://cybershield-tools.pages.dev/?corner=photo-pdf</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://cybershield-tools.pages.dev/tools/qr-scanner/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://cybershield-tools.pages.dev/tools/video-downloader/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <url><loc>https://cybershield-tools.pages.dev/about/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/faq/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/privacy/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/cookies/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/terms/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/disclaimer/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/dmca/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/contact/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/how-upi-fraud-works/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/kyc-update-scam-sms/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/how-to-spot-a-fake-website-or-link/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/what-to-do-after-online-fraud/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/digital-arrest-and-fake-officer-calls/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/guides/strong-passwords-and-two-step-verification/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/passport-photo-maker/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
