@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock Average Calculator India — Average Share Price | CyberShield Tools</title>
+<meta name="description" content="Free stock average calculator for India: average buy price from up to 3 purchases, total invested, profit/loss at today's price and shares needed to reach a target average. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/stock-average-calculator/">
+<meta property="og:title" content="Stock Average Calculator India — Average Share Price"><meta property="og:description" content="Average buy price, total invested, profit/loss and shares needed for a target average. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/stock-average-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Stock Average Calculator","url":"https://cybershield-tools.pages.dev/tools/stock-average-calculator/","description":"Calculate the weighted average buy price of a share bought in up to three purchases, total invested, profit or loss at a current price you enter, and shares needed to reach a target average.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Stock Average Calculator","item":"https://cybershield-tools.pages.dev/tools/stock-average-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my average share price?","acceptedAnswer":{"@type":"Answer","text":"Average price = total amount paid divided by total shares. Example: 100 shares at Rs 500 plus 50 shares at Rs 400 costs Rs 70,000 for 150 shares, so the average is Rs 466.67 per share. It is a weighted average — a bigger purchase pulls the average more. Add your total brokerage and charges above to include them in the cost."}},{"@type":"Question","name":"How many shares should I buy to bring my average down to a target?","acceptedAnswer":{"@type":"Answer","text":"Shares needed = shares held x (current average - target) / (target - buy price). Example: 150 shares at an average of Rs 466.67, buying at Rs 400 to reach a Rs 440 average needs 100 more shares. The target must sit between the buy price and your current average. Averaging down lowers the average but puts more money into one stock — it is not a strategy by itself."}},{"@type":"Question","name":"Is the average price used for capital gains tax in India?","acceptedAnswer":{"@type":"Answer","text":"No. Broker apps show a blended average, but for shares in a demat account Indian tax rules use FIFO — the shares you bought first are treated as sold first. Use the Capital Gains Tax Calculator on this site for the tax estimate once you know the cost and dates. This tool does not fetch live prices; enter the current price yourself."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Stock Average Calculator</h1>
+<p class="lead">Bought the same share more than once? Get your <b>average buy price</b>, total invested, profit/loss at today's price, and how many more shares reach a <b>target average</b>. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="q1">Buy 1 — shares</label>
+<input id="q1" type="number" min="0" step="1" value="100">
+<label for="p1">Buy 1 — price per share (₹)</label>
+<input id="p1" type="number" min="0" step="0.05" value="500">
+<label for="q2">Buy 2 — shares</label>
+<input id="q2" type="number" min="0" step="1" value="50">
+<label for="p2">Buy 2 — price per share (₹)</label>
+<input id="p2" type="number" min="0" step="0.05" value="400">
+<label for="q3">Buy 3 — shares (0 if none)</label>
+<input id="q3" type="number" min="0" step="1" value="0">
+<label for="p3">Buy 3 — price per share (₹)</label>
+<input id="p3" type="number" min="0" step="0.05" value="0">
+<label for="charges">Total brokerage + charges on these buys (₹, optional)</label>
+<input id="charges" type="number" min="0" step="1" value="0">
+<label for="current">Current market price (₹, optional — type it yourself)</label>
+<input id="current" type="number" min="0" step="0.05" value="450">
+<label for="target">Target average price (₹, optional)</label>
+<input id="target" type="number" min="0" step="0.05" value="440">
+<label for="nextPrice">Price you would buy more at (₹)</label>
+<input id="nextPrice" type="number" min="0" step="0.05" value="400">
+<div><button type="button" class="btn" id="dlBtn">Download summary</button>
+<button type="button" class="btn alt" id="example">Try an example</button></div>
+<p id="status" class="note" role="status">Result updates as you type.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your average</h2>
+<div class="row win"><span>Average buy price</span><b id="avg">—</b></div>
+<div class="row"><span>Total shares</span><b id="shares">—</b></div>
+<div class="row"><span>Total invested</span><b id="invested">—</b></div>
+<div class="row"><span>Current value</span><b id="value">—</b></div>
+<div class="row"><span>Profit / loss</span><b id="pl">—</b></div>
+<div class="row"><span>Rise needed to break even</span><b id="breakeven">—</b></div>
+<div class="row"><span>Shares to reach target average</span><b id="need">—</b></div>
+<p class="note">Arithmetic only: all entered shares still held, no live price is fetched, and splits/bonus issues need adjusted quantities first. Indian capital-gains tax uses FIFO, not this average. Averaging down lowers your average but puts more money in one stock — not investment advice.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/capital-gains-tax-calculator/">Capital Gains Tax Calculator</a><a href="/tools/xirr-calculator/">XIRR Calculator</a><a href="/tools/sip-calculator/">SIP Calculator</a><a href="/tools/cagr-calculator/">CAGR Calculator</a><a href="/tools/brokerage-calculator/">Brokerage Calculator</a><a href="/tools/position-size-calculator/">Position Size Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var fmt=new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0});
+var fmt2=new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",minimumFractionDigits:2,maximumFractionDigits:2});
+var summary="";
+function val(id){return parseFloat(document.getElementById(id).value);}
+function calc(){
+  var buys=[[val("q1"),val("p1")],[val("q2"),val("p2")],[val("q3"),val("p3")]];
+  var charges=val("charges"),current=val("current"),target=val("target"),nextPrice=val("nextPrice");
+  var status=document.getElementById("status");
+  function clear(msg){["avg","shares","invested","value","pl","breakeven","need"].forEach(function(id){document.getElementById(id).textContent="—";});summary="";status.textContent=msg;}
+  var shares=0,cost=0;
+  for(var i=0;i<3;i++){
+    var q=buys[i][0],p=buys[i][1];
+    if(!isFinite(q)||!isFinite(p))return clear("Fill every buy box with a number (0 shares skips a buy).");
+    if(q<0||p<0)return clear("Shares and prices cannot be negative.");
+    if(q>0&&p<=0)return clear("Buy "+(i+1)+": price must be more than 0 when shares are entered.");
+    shares+=q;cost+=q*p;
+  }
+  if(shares<=0)return clear("Enter at least one purchase with shares more than 0.");
+  if(!isFinite(charges)||charges<0)return clear("Charges must be 0 or more.");
+  cost+=charges;
+  var avg=cost/shares;
+  document.getElementById("avg").textContent=fmt2.format(avg);
+  document.getElementById("shares").textContent=shares.toLocaleString("en-IN");
+  document.getElementById("invested").textContent=fmt.format(cost);
+  var lines=["CyberShield Stock Average Calculator"];
+  buys.forEach(function(b,i){if(b[0]>0)lines.push("Buy "+(i+1)+": "+b[0]+" shares at "+fmt2.format(b[1]));});
+  if(charges>0)lines.push("Brokerage + charges: "+fmt.format(charges));
+  lines.push("Average buy price: "+fmt2.format(avg)+" ("+shares+" shares, invested "+fmt.format(cost)+")");
+  if(isFinite(current)&&current>0){
+    var value=shares*current,pl=value-cost,pct=cost>0?pl/cost*100:0;
+    document.getElementById("value").textContent=fmt.format(value);
+    document.getElementById("pl").textContent=(pl>=0?"+":"−")+fmt.format(Math.abs(pl))+" ("+(pct>=0?"+":"−")+Math.abs(pct).toFixed(2)+"%)";
+    var rise=current<avg?(avg/current-1)*100:0;
+    document.getElementById("breakeven").textContent=current<avg?rise.toFixed(2)+"%":"Already above average";
+    lines.push("At "+fmt2.format(current)+": value "+fmt.format(value)+", profit/loss "+(pl>=0?"+":"-")+fmt.format(Math.abs(pl))+" ("+pct.toFixed(2)+"%)");
+    status.textContent="Average "+fmt2.format(avg)+" on "+shares+" shares. At "+fmt2.format(current)+" you are "+(pl>=0?"up ":"down ")+fmt.format(Math.abs(pl))+".";
+  }else{
+    document.getElementById("value").textContent="—";
+    document.getElementById("pl").textContent="—";
+    document.getElementById("breakeven").textContent="—";
+    status.textContent="Average "+fmt2.format(avg)+" on "+shares+" shares, invested "+fmt.format(cost)+". Add a current price for profit/loss.";
+  }
+  if(isFinite(target)&&target>0&&isFinite(nextPrice)&&nextPrice>0){
+    if((target<avg&&nextPrice<target)||(target>avg&&nextPrice>target)){
+      var need=Math.ceil(shares*Math.abs(avg-target)/Math.abs(target-nextPrice)-1e-9);
+      var newAvg=(cost+need*nextPrice)/(shares+need);
+      document.getElementById("need").textContent=need.toLocaleString("en-IN")+" shares ("+fmt.format(need*nextPrice)+")";
+      lines.push("To reach "+fmt2.format(target)+" average buying at "+fmt2.format(nextPrice)+": buy "+need+" more shares ("+fmt.format(need*nextPrice)+"), new average "+fmt2.format(newAvg));
+    }else if(target===avg){
+      document.getElementById("need").textContent="Already at target";
+    }else{
+      document.getElementById("need").textContent="Not reachable at that buy price";
+      lines.push("Target "+fmt2.format(target)+" is not reachable buying at "+fmt2.format(nextPrice)+" — target must sit between buy price and current average.");
+    }
+  }else{
+    document.getElementById("need").textContent="—";
+  }
+  lines.push("Arithmetic only, no live price. https://cybershield-tools.pages.dev/tools/stock-average-calculator/");
+  summary=lines.join("\n");
+}
+["q1","p1","q2","p2","q3","p3","charges","current","target","nextPrice"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);document.getElementById(id).addEventListener("change",calc);});
+document.getElementById("example").addEventListener("click",function(){
+  document.getElementById("q1").value="100";document.getElementById("p1").value="1500";
+  document.getElementById("q2").value="100";document.getElementById("p2").value="1200";
+  document.getElementById("q3").value="100";document.getElementById("p3").value="1275";
+  document.getElementById("charges").value="0";
+  document.getElementById("current").value="1280";
+  document.getElementById("target").value="1300";
+  document.getElementById("nextPrice").value="1200";calc();
+});
+document.getElementById("dlBtn").addEventListener("click",function(){
+  if(!summary){calc();if(!summary)return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="stock-average.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

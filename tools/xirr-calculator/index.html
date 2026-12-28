@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XIRR Calculator — SIP &amp; Mutual Fund Return | CyberShield Tools</title>
+<meta name="description" content="Free XIRR calculator for SIP and mutual funds: enter each investment date and amount (negative) plus current value (positive) to get your true annual return. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/xirr-calculator/">
+<meta property="og:title" content="XIRR Calculator"><meta property="og:description" content="Your true annual SIP/mutual fund return from dated cash flows. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/xirr-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield XIRR Calculator","url":"https://cybershield-tools.pages.dev/tools/xirr-calculator/","description":"Calculate XIRR, the annualised return, from dated investment cash flows such as SIP instalments and current value.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"XIRR Calculator","item":"https://cybershield-tools.pages.dev/tools/xirr-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is XIRR?","acceptedAnswer":{"@type":"Answer","text":"XIRR is the annualised return that takes the exact date of every investment and withdrawal into account. For a SIP with monthly instalments it is the correct return figure, unlike a simple percentage gain."}},{"@type":"Question","name":"How do I enter cash flows for XIRR?","acceptedAnswer":{"@type":"Answer","text":"One line per cash flow as date,amount. Money you invested is negative, for example 2024-01-05,-10000. Money you received, or today's current value as the last line, is positive."}},{"@type":"Question","name":"XIRR vs CAGR: which should I use?","acceptedAnswer":{"@type":"Answer","text":"CAGR fits one lump sum invested once. XIRR fits many dated cash flows such as SIPs, top-ups and partial withdrawals, because each amount is weighted by how long it stayed invested."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>XIRR Calculator — SIP Return</h1>
+<p class="lead">One line per cash flow: <b>date,amount</b>. Investments are <b>negative</b>, withdrawals and today's current value are <b>positive</b>. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="flows">Cash flows (YYYY-MM-DD,amount)</label>
+<textarea id="flows" rows="8" style="width:100%;font:inherit;padding:.6em;border:1px solid #ccc;border-radius:8px">2023-01-01,-100000
+2024-01-01,-100000
+2025-01-01,-100000
+2026-01-01,360000</textarea>
+<div><button type="button" class="btn" id="dlBtn">Download summary</button>
+<button type="button" class="btn alt" id="example">Try an example</button></div>
+<p id="status" class="note" role="status">Result updates as you type.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">XIRR result</h2>
+<div class="row win"><span>XIRR (annual return)</span><b id="xirr">—</b></div>
+<div class="row"><span>Total invested</span><b id="invested">—</b></div>
+<div class="row"><span>Total received / value</span><b id="received">—</b></div>
+<div class="row"><span>Net gain</span><b id="gain">—</b></div>
+<div class="row"><span>Period</span><b id="period">—</b></div>
+<p class="note">XIRR annualises your dated cash flows; it is a measure of past return, not a promise of future return. Past performance does not guarantee future results. Not financial advice.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/sip-calculator/">SIP Calculator</a><a href="/tools/cagr-calculator/">CAGR Calculator</a><a href="/tools/step-up-sip-calculator/">Step-Up SIP Calculator</a><a href="/tools/lumpsum-calculator/">Lumpsum Calculator</a><a href="/tools/capital-gains-tax-calculator/">Capital Gains Tax Calculator</a><a href="/tools/stock-average-calculator/">Stock Average Calculator</a><a href="/tools/brokerage-calculator/">Brokerage Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var fmt=new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0});
+var summary="";
+function parse(){
+  var lines=document.getElementById("flows").value.split(/\n+/), flows=[], i, parts, d, a;
+  for(i=0;i<lines.length;i++){ if(!lines[i].trim())continue;
+    parts=lines[i].split(","); if(parts.length!==2)return null;
+    d=new Date(parts[0].trim()+"T00:00:00Z"); a=parseFloat(parts[1].replace(/[₹\s]/g,""));
+    if(isNaN(d.getTime())||!isFinite(a)||a===0)return null;
+    flows.push({d:d.getTime(),a:a});
+  }
+  flows.sort(function(x,y){return x.d-y.d;});
+  return flows;
+}
+function npv(flows,r){
+  var t0=flows[0].d, s=0, i;
+  for(i=0;i<flows.length;i++) s+=flows[i].a/Math.pow(1+r,(flows[i].d-t0)/31536000000);
+  return s;
+}
+function calc(){
+  var flows=parse(), status=document.getElementById("status");
+  function clear(msg){["xirr","invested","received","gain","period"].forEach(function(id){document.getElementById(id).textContent="—";});summary="";status.textContent=msg;}
+  if(!flows||flows.length<2)return clear("Enter at least 2 lines like 2024-01-05,-10000 and a final positive current value.");
+  var inv=0,rec=0,i; for(i=0;i<flows.length;i++){ if(flows[i].a<0)inv-=flows[i].a; else rec+=flows[i].a; }
+  if(inv<=0||rec<=0)return clear("Need at least one negative investment and one positive value/withdrawal.");
+  var years=(flows[flows.length-1].d-flows[0].d)/31536000000;
+  if(years<=0)return clear("Dates must span more than one day.");
+  var lo=-0.9999, hi=10, flo=npv(flows,lo), fhi=npv(flows,hi), mid, fm, k;
+  if(flo*fhi>0)return clear("No XIRR found for these cash flows — check signs and dates.");
+  for(k=0;k<200;k++){ mid=(lo+hi)/2; fm=npv(flows,mid);
+    if(flo*fm<=0){hi=mid;fhi=fm;} else {lo=mid;flo=fm;} }
+  var r=(lo+hi)/2;
+  document.getElementById("xirr").textContent=(r*100).toFixed(2)+"% a year";
+  document.getElementById("invested").textContent=fmt.format(inv);
+  document.getElementById("received").textContent=fmt.format(rec);
+  document.getElementById("gain").textContent=fmt.format(rec-inv);
+  document.getElementById("period").textContent=years.toFixed(2)+" years";
+  status.textContent="XIRR from "+flows.length+" dated cash flows.";
+  summary="CyberShield XIRR Calculator\nXIRR: "+(r*100).toFixed(2)+"% a year\nTotal invested: "+fmt.format(inv)+"\nTotal received/value: "+fmt.format(rec)+"\nNet gain: "+fmt.format(rec-inv)+"\nPeriod: "+years.toFixed(2)+" years\nPast return only, not a promise. https://cybershield-tools.pages.dev/tools/xirr-calculator/";
+}
+document.getElementById("flows").addEventListener("input",calc);
+document.getElementById("example").addEventListener("click",function(){
+  document.getElementById("flows").value="2024-01-05,-10000\n2024-02-05,-10000\n2024-03-05,-10000\n2025-01-05,34500";calc();
+});
+document.getElementById("dlBtn").addEventListener("click",function(){
+  if(!summary){calc();if(!summary)return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="xirr-calculation.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>
