@@ -2487,6 +2487,35 @@ body{background:#fff!important}
 a{color:#2563eb}
 :focus-visible{outline:3px solid #93c5fd!important;outline-offset:2px}
 </style>
+<style id="cs-polish">/* Design polish 2026-12-29: type scale, 8pt spacing, microinteractions */
+:root{--cs-blue:#2563eb;--cs-blue-deep:#1d4ed8;--cs-ink:#0f172a;--cs-muted:#475569;--cs-line:#dbeafe;--cs-soft:#eff6ff;--cs-radius:20px;--cs-ease:cubic-bezier(.22,.61,.36,1)}
+/* 4-size type scale on homepage surfaces */
+body.home-short h1{font-size:clamp(28px,6vw,40px)!important;line-height:1.15!important;letter-spacing:-.02em}
+body.home-short main h2{font-size:24px!important;line-height:1.25!important;letter-spacing:-.01em}
+body.home-short .tool-card h3,body.home-short .card h3{font-size:16px!important;line-height:1.35!important}
+body.home-short main p,body.home-short .tool-card p{font-size:14px!important;line-height:1.55!important;color:var(--cs-muted)}
+/* 8pt spacing */
+body.home-short main>section{padding-top:32px!important;padding-bottom:32px!important}
+body.home-short .tool-grid,body.home-short .bento-grid{gap:16px!important}
+body.home-short .quick-chips{gap:8px!important}
+/* microinteractions */
+.btn,.quick-chip,.chat-chip,button{transition:transform .16s var(--cs-ease),box-shadow .16s var(--cs-ease),background-color .16s var(--cs-ease),border-color .16s var(--cs-ease)}
+.btn:active,.quick-chip:active,button:active{transform:scale(.98)}
+.tool-card,.card{transition:transform .2s var(--cs-ease),box-shadow .2s var(--cs-ease),border-color .2s var(--cs-ease)}
+@media(hover:hover){.tool-card:hover,.card:hover{transform:translateY(-2px)}.btn:hover{box-shadow:0 8px 20px rgba(37,99,235,.22)}}
+/* keyboard focus, solid + visible */
+:focus-visible{outline:3px solid var(--cs-blue-deep)!important;outline-offset:2px;border-radius:8px}
+/* icon consistency */
+.tool-card .tool-icon,.card .tool-icon{width:40px;height:40px;border-radius:12px;background:var(--cs-soft);display:inline-flex;align-items:center;justify-content:center}
+/* empty / loading polish */
+.no-results,.empty-state{padding:32px 16px;text-align:center;color:var(--cs-muted);border:1px dashed var(--cs-line);border-radius:var(--cs-radius);background:#fbfdff}
+[aria-busy="true"]{opacity:.65;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.btn,.quick-chip,.chat-chip,button,.tool-card,.card{transition:none!important;transform:none!important}}
+</style>
+<style id="cs-photos">.hero-photo{margin:24px 0 8px;border-radius:24px;overflow:hidden;border:1px solid #dbeafe;box-shadow:0 16px 40px rgba(37,99,235,.14)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:1200/675;object-fit:cover}
+.corner-card .corner-photo{display:block;width:100%;height:auto;aspect-ratio:800/450;object-fit:cover;border-radius:16px;margin-bottom:16px}
+@media(max-width:640px){.hero-photo{margin-top:16px;border-radius:20px}}</style>
 </head>
 <body>
 <script>/* short homepage unless a tool/info/corner route is open */
@@ -2552,6 +2581,7 @@ if(!q.get('tool')&&!q.get('page')&&!q.get('corner')&&!/^#\/?tool\//.test(locatio
       <a class="btn ghost" href="?tool=qr-scanner-tool">Scan a QR Code Safely</a>
       <a class="btn ghost" href="#all-tools">See All Tools ↓</a>
     </div>
+    <figure class="hero-photo"><img src="assets/hero-shield.webp" width="1200" height="675" alt="Blue shield protecting a smartphone, with PDF, QR, padlock and link tool cards" fetchpriority="high" decoding="async"></figure>
 
 
     <div class="dash-kpis" aria-label="Popular tools">
@@ -2775,14 +2805,14 @@ if(!q.get('tool')&&!q.get('page')&&!q.get('corner')&&!/^#\/?tool\//.test(locatio
       <p>Same free tools, grouped for how you use them. Open a corner and everything you need is on one page.</p>
     </div>
     <div class="corner-grid">
-      <a class="corner-card" href="?corner=student">
+      <a class="corner-card" href="?corner=student"><img class="corner-photo" src="assets/corner-student.webp" width="800" height="450" alt="Student studying with a laptop and notebook" loading="lazy" decoding="async">
         <span class="corner-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></span>
         <h3>Student Corner</h3>
         <p>Form photo &amp; PDF size, CGPA, attendance, resume and study tools — for school, college and exam forms.</p>
         <span class="corner-tools"><span>Photo size</span><span>PDF under 100 KB</span><span>CGPA</span><span>Attendance</span><span>Resume</span></span>
         <span class="corner-open">Open Student Corner →</span>
       </a>
-      <a class="corner-card" href="?corner=company-office">
+      <a class="corner-card" href="?corner=company-office"><img class="corner-photo" src="assets/corner-office.webp" width="800" height="450" alt="Office desk with laptop, documents and calculator" loading="lazy" decoding="async">
         <span class="corner-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
         <h3>Office Corner</h3>
         <p>GST, invoice, salary, income tax and business numbers — for shops, offices and freelancers.</p>
