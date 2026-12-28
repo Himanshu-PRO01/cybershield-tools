@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cybershield-tools.pages.dev/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://cybershield-tools.pages.dev/drop/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/guides/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/about/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/faq/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -42,6 +41,64 @@
   <url><loc>https://cybershield-tools.pages.dev/tools/gratuity-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/gst-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/hash-generator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/paint-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/brick-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/concrete-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/land-area-converter/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/solar-panel-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/mileage-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/calories-burned-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/one-rep-max-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/running-pace-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/sleep-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/ovulation-calculator/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/pregnancy-due-date-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/ideal-weight-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/protein-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/water-intake-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/body-fat-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/calorie-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/gold-jewellery-price-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/advance-tax-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/net-worth-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/budget-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/position-size-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/rule-of-72-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/emergency-fund-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/rent-vs-buy-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/eps-pension-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/home-loan-prepayment-calculator/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/crypto-tax-calculator-india/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/salary-hike-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/typing-speed-test/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/old-vs-new-tax-regime-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/stamp-duty-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/home-loan-eligibility-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/leave-encashment-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/brokerage-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/stock-average-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/credit-card-interest-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/retirement-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/capital-gains-tax-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/post-office-td-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/atal-pension-yojana-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/post-office-mis-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/scss-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/kvp-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/nsc-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/xirr-calculator/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/sukanya-samriddhi-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/lumpsum-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/swp-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/step-up-sip-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/tds-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/salary-slip-generator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/nps-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/rent-receipt-generator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-tools.pages.dev/tools/epf-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/hra-calculator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/http-status-codes/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/image-compressor-and-resizer/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -97,4 +154,5 @@
   <url><loc>https://cybershield-tools.pages.dev/tools/word-counter/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/zip-creator/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cybershield-tools.pages.dev/tools/zip-extractor/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cybershield-tools.pages.dev/guides/48-hour-refund-frozen-fraud-money/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

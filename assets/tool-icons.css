@@ -1,0 +1,11 @@
+/* CyberShield tool icons: burgundy tile, white stroke (approved sample style) */
+.cs-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 auto;
+margin-right:11px;border-radius:12px;color:#fff;vertical-align:middle;
+background:linear-gradient(145deg,#8a1230,#5c001d);box-shadow:0 3px 9px rgba(92,0,29,.28),inset 0 1px 0 rgba(255,255,255,.28)}
+.cs-icon svg{width:25px;height:25px;display:block}
+h1 .cs-icon{width:52px;height:52px;border-radius:14px}h1 .cs-icon svg{width:30px;height:30px}
+.tool-card>h3,.check-card h3{display:flex;align-items:center}
+@media(max-width:560px){.cs-icon{width:40px;height:40px;border-radius:11px;margin-right:9px}.cs-icon svg{width:23px;height:23px}
+h1 .cs-icon{width:46px;height:46px}h1 .cs-icon svg{width:27px;height:27px}}
+/* homepage greeting */
+.cs-greeting{font-size:1.05rem;font-weight:800;color:#8a1230;margin:0 0 6px}
