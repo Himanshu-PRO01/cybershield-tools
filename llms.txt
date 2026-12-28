@@ -1,0 +1,43 @@
+# CyberShield Tools
+
+> 249 free online tools for India: scam and phishing checks, PDF and photo
+> compressors, calculators, and student/office utilities. No signup.
+> Most tools run entirely in the browser, so files and passwords stay on
+> the user's device. Results of safety checks are pattern-based estimates,
+> not a guarantee. For online fraud in India call 1930 or use
+> cybercrime.gov.in.
+
+Site: https://cybershield-tools.pages.dev/
+All tools: https://cybershield-tools.pages.dev/tools/
+Contact: rexterdev010@gmail.com
+
+## Popular tools
+- Scam Link Checker: https://cybershield-tools.pages.dev/tools/scam-link-checker/
+- PDF Compressor: https://cybershield-tools.pages.dev/tools/pdf-compressor/
+- Photo Size Compressor: https://cybershield-tools.pages.dev/tools/image-compressor-and-resizer/
+- Safe QR Scanner: https://cybershield-tools.pages.dev/tools/qr-scanner/
+- Password Breach Checker: https://cybershield-tools.pages.dev/tools/password-breach-checker/
+- GST Calculator: https://cybershield-tools.pages.dev/tools/gst-calculator/
+- EMI Calculator: https://cybershield-tools.pages.dev/tools/emi-calculator/
+- Passport Photo Maker: https://cybershield-tools.pages.dev/tools/passport-photo-maker/
+
+## Categories
+- Security: https://cybershield-tools.pages.dev/tools/category/security/
+- PDF Tools: https://cybershield-tools.pages.dev/tools/category/pdf-tools/
+- Image Tools: https://cybershield-tools.pages.dev/tools/category/image-tools/
+- Calculators: https://cybershield-tools.pages.dev/tools/category/calculators/
+- Student: https://cybershield-tools.pages.dev/tools/category/student/
+- Business: https://cybershield-tools.pages.dev/tools/category/business/
+- Office: https://cybershield-tools.pages.dev/tools/category/office/
+- Developer: https://cybershield-tools.pages.dev/tools/category/developer/
+- Converters: https://cybershield-tools.pages.dev/tools/category/converters/
+- Design: https://cybershield-tools.pages.dev/tools/category/design/
+- Text & Social: https://cybershield-tools.pages.dev/tools/category/social/
+- Network: https://cybershield-tools.pages.dev/tools/category/network/
+
+## Guides
+- How UPI fraud works: https://cybershield-tools.pages.dev/guides/how-upi-fraud-works/
+- How to spot a fake website or link: https://cybershield-tools.pages.dev/guides/how-to-spot-a-fake-website-or-link/
+- What to do after online fraud: https://cybershield-tools.pages.dev/guides/what-to-do-after-online-fraud/
+- 48-hour refund for frozen fraud money: https://cybershield-tools.pages.dev/guides/48-hour-refund-frozen-fraud-money/
+- Compress PDF to 100 KB for government forms: https://cybershield-tools.pages.dev/guides/compress-pdf-to-100kb-for-government-forms/
