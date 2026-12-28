@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mileage Calculator — Car & Bike km per Litre, Cost per km | CyberShield Tools</title>
+<meta name="description" content="Free mileage calculator for cars and bikes in India. Enter distance and fuel used to get real km per litre, L/100 km, MPG, cost per km and monthly fuel cost. Full-tank method, no sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/mileage-calculator/">
+<meta property="og:title" content="Mileage Calculator — Real km per Litre"><meta property="og:description" content="Find your car or bike real mileage in km/L from a full-tank fill, plus L/100 km, MPG, cost per km and monthly fuel cost. Free, private, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/mileage-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Mileage Calculator","url":"https://cybershield-tools.pages.dev/tools/mileage-calculator/","description":"Free mileage calculator: real km per litre from distance and fuel used, with L/100 km, MPG, cost per km and monthly fuel cost.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Mileage Calculator","item":"https://cybershield-tools.pages.dev/tools/mileage-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate mileage in km per litre?","acceptedAnswer":{"@type":"Answer","text":"Mileage = distance driven in km divided by fuel used in litres. For a trustworthy figure use the full-tank method: fill the tank to the same pump click, reset the trip meter, drive normally, then fill to the same click again. The second fill is the fuel you used, so divide the trip kilometres by those litres. Average three tanks for a steadier number."}},{"@type":"Question","name":"Why is my real mileage lower than the brochure figure?","acceptedAnswer":{"@type":"Answer","text":"Brochure figures in India are certified on a standard laboratory test cycle, not in city traffic with air-conditioning, luggage, hills, soft tyres and short cold trips. Real-world mileage is usually lower. Compare your result with the claimed figure over several full tanks, not one lucky highway run."}},{"@type":"Question","name":"How do I convert km/L to L/100 km and MPG?","acceptedAnswer":{"@type":"Answer","text":"L/100 km = 100 divided by km/L. US MPG is about km/L x 2.352. For example 15 km/L is 6.67 L/100 km and about 35.3 US MPG. Lower L/100 km is better, while higher km/L and MPG are better."}},{"@type":"Question","name":"Do fuel-saver gadgets and mileage chips work?","acceptedAnswer":{"@type":"Answer","text":"Be very careful with plug-in mileage chips, magnets and additives promising 30 to 50 percent more mileage, especially when sold through social media with advance UPI payment to a personal number. Independent tests rarely show such gains. Correct tyre pressure, smooth driving, removing roof loads and timely servicing are the honest ways to improve mileage."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Mileage Calculator — Real km per Litre</h1>
+<p class="lead">Enter the <b>distance driven</b> and <b>fuel used</b> to find your car or bike <b>real mileage in km/L</b>, plus <b>L/100 km</b>, <b>MPG</b>, <b>cost per km</b> and monthly fuel cost. Free, no sign-up, nothing leaves your phone.</p>
+<div class="grid">
+<section class="card">
+<label for="distance">Distance driven (km)</label><input id="distance" type="number" min="1" max="100000" step="0.1" value="450" inputmode="decimal">
+<label for="fuel">Fuel used (litres)</label><input id="fuel" type="number" min="0.1" max="10000" step="0.01" value="30" inputmode="decimal">
+<label for="price">Fuel price you pay (₹ per litre)</label><input id="price" type="number" min="1" max="1000" step="0.01" value="100" inputmode="decimal">
+<label for="claimed">Claimed / brochure mileage (km/L, optional)</label><input id="claimed" type="number" min="0" max="200" step="0.1" value="18" inputmode="decimal">
+<label for="monthly">Distance you drive per month (km, optional)</label><input id="monthly" type="number" min="0" max="100000" step="1" value="1000" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: bike 420 km on 10 L</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Use the full-tank method: fill to the same pump click, reset the trip meter, then divide trip km by the next fill.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Real mileage</span><b id="kmplOut">—</b></div>
+<div class="row"><span>Consumption</span><b id="l100Out">—</b></div>
+<div class="row"><span>US MPG</span><b id="mpgOut">—</b></div>
+<div class="row"><span>Fuel cost per km</span><b id="costKmOut">—</b></div>
+<div class="row"><span>Monthly fuel &amp; cost</span><b id="monthlyOut">—</b></div>
+<div class="row"><span>Share of claimed mileage</span><b id="claimedOut">—</b></div>
+<p class="note">Brochure mileage is a lab test-cycle figure, so road mileage is usually lower. Beware mileage chips and fuel-saver gadgets sold with advance UPI to a personal number.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/fuel-cost-calculator/">Fuel Cost Calculator</a><a href="/tools/electricity-cost-calculator/">Electricity Cost Calculator</a><a href="/tools/split-bill-calculator/">Split Bill Calculator</a><a href="/tools/unit-converter/">Unit Converter</a><a href="/tools/ev-charging-cost-calculator/">EV Charging Cost Calculator</a><a href="/tools/solar-panel-calculator/">Solar Panel Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+var OUTS=["kmplOut","l100Out","mpgOut","costKmOut","monthlyOut","claimedOut"];
+function clear(msg){OUTS.forEach(function(id){el(id).textContent="—";});summary="";el("status").textContent=msg;}
+function rs(v){return "₹"+Math.round(v).toLocaleString("en-IN");}
+function calc(){
+  var d=parseFloat(el("distance").value);
+  var f=parseFloat(el("fuel").value);
+  var price=parseFloat(el("price").value);
+  var claimed=parseFloat(el("claimed").value);
+  var monthly=parseFloat(el("monthly").value);
+  if(!(d>=1&&d<=100000)){clear("Enter a distance between 1 and 100,000 km.");return;}
+  if(!(f>0&&f<=10000)){clear("Enter fuel used between 0.1 and 10,000 litres.");return;}
+  if(!(price>=1&&price<=1000)){clear("Enter the fuel price you pay, between ₹1 and ₹1,000 per litre.");return;}
+  if(isNaN(claimed))claimed=0;
+  if(isNaN(monthly))monthly=0;
+  if(claimed<0||claimed>200){clear("Claimed mileage must be between 0 and 200 km/L, or leave it blank.");return;}
+  if(monthly<0||monthly>100000){clear("Monthly distance must be between 0 and 100,000 km, or leave it blank.");return;}
+  var kmpl=d/f;
+  var l100=100/kmpl;
+  var mpg=kmpl*2.35214583;
+  var costKm=price/kmpl;
+  el("kmplOut").textContent=kmpl.toFixed(2)+" km/L";
+  el("l100Out").textContent=l100.toFixed(2)+" L/100 km";
+  el("mpgOut").textContent=mpg.toFixed(1)+" MPG";
+  el("costKmOut").textContent="₹"+costKm.toFixed(2)+" / km";
+  var monthlyText="—";
+  if(monthly>0){
+    var mFuel=monthly/kmpl;
+    monthlyText=mFuel.toFixed(1)+" L · "+rs(mFuel*price);
+  }
+  el("monthlyOut").textContent=monthlyText;
+  var claimedText="—";
+  if(claimed>0)claimedText=(kmpl/claimed*100).toFixed(1)+"% of "+claimed+" km/L";
+  el("claimedOut").textContent=claimedText;
+  var msg=d+" km on "+f+" litres is "+kmpl.toFixed(2)+" km/L ("+l100.toFixed(2)+" L/100 km, "+mpg.toFixed(1)+" US MPG). At ₹"+price+" per litre that is ₹"+costKm.toFixed(2)+" per km"+(monthly>0?"; "+monthly+" km a month needs about "+monthlyText.replace(" · "," costing ")+".":".");
+  el("status").textContent=msg;
+  summary=["CyberShield Mileage Calculator",msg,"Share of claimed mileage: "+claimedText,"Formula: mileage = distance km / fuel litres. Full-tank method over 3 tanks is steadier.","Calculate free: https://cybershield-tools.pages.dev/tools/mileage-calculator/"].join("\n");
+}
+["distance","fuel","price","claimed","monthly"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("distance").value="420";el("fuel").value="10";el("price").value="100";el("claimed").value="50";el("monthly").value="600";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="mileage-calculation.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

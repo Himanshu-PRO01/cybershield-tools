@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Net Worth Calculator India — Assets Minus Liabilities | CyberShield Tools</title>
+<meta name="description" content="Free net worth calculator for India. Add cash, FD, mutual funds, EPF/PPF/NPS, gold and property, subtract loans and card dues, and see net worth, debt ratio, age benchmark and FIRE progress. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/net-worth-calculator/">
+<meta property="og:title" content="Net Worth Calculator India — Assets Minus Liabilities"><meta property="og:description" content="Add everything you own, subtract everything you owe, and check your net worth against an age benchmark and a 25x-expenses FIRE target. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/net-worth-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Net Worth Calculator","url":"https://cybershield-tools.pages.dev/tools/net-worth-calculator/","description":"Free net worth calculator for India: total assets, total liabilities, net worth, financial net worth, debt-to-asset ratio, age benchmark and FIRE progress.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Net Worth Calculator","item":"https://cybershield-tools.pages.dev/tools/net-worth-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is net worth calculated?","acceptedAnswer":{"@type":"Answer","text":"Net worth = total assets minus total liabilities. Assets are what you own at today's value: cash, FDs, mutual funds and shares, EPF, PPF, NPS, gold, property and vehicle. Liabilities are what you owe today: outstanding loan balances (not the original amount) and the full credit card balance, not just the minimum due."}},{"@type":"Question","name":"Should I include my home and home loan?","acceptedAnswer":{"@type":"Answer","text":"Yes, for total net worth: the home at a realistic market value minus the outstanding loan is your home equity. But a home you live in does not pay monthly expenses, so this calculator also shows financial net worth (cash, deposits, investments and retirement accounts minus all debts), which is the figure that matters for retirement and FIRE progress."}},{"@type":"Question","name":"What should my net worth be at my age?","acceptedAnswer":{"@type":"Answer","text":"One rough rule of thumb is age x annual income / 10, shown here only as a guide. It ignores late starts, career breaks, family duties and city costs, and there is no official benchmark. Tracking whether your own number rises every quarter matters more than any single target."}},{"@type":"Question","name":"What is the FIRE number shown here?","acceptedAnswer":{"@type":"Answer","text":"25 times your annual expenses, based on withdrawing about 4% a year. Many planners use a more careful 3 to 3.5% for India because of higher inflation, which means 29 to 33 times expenses. Treat 25x as a floor, not a guarantee, and keep property you live in out of the investable figure."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Net Worth Calculator (India)</h1>
+<p class="lead">Add <b>everything you own</b> at today's value, subtract <b>everything you owe</b> — see your net worth, debt ratio, an age benchmark and FIRE progress. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="age">Your age (years)</label><input id="age" type="number" min="0" step="1" value="30" inputmode="numeric">
+<label for="income">Annual income (₹, gross)</label><input id="income" type="number" min="0" step="10000" value="1200000" inputmode="numeric">
+<label for="expenses">Monthly household expenses (₹)</label><input id="expenses" type="number" min="0" step="1000" value="40000" inputmode="numeric">
+<label for="cash">Assets: cash and savings accounts (₹)</label><input id="cash" type="number" min="0" step="1000" value="200000" inputmode="numeric">
+<label for="fd">Assets: FD, RD and bonds (₹)</label><input id="fd" type="number" min="0" step="1000" value="100000" inputmode="numeric">
+<label for="invest">Assets: mutual funds and shares at today's value (₹)</label><input id="invest" type="number" min="0" step="1000" value="600000" inputmode="numeric">
+<label for="retire">Assets: EPF + PPF + NPS balances (₹)</label><input id="retire" type="number" min="0" step="1000" value="400000" inputmode="numeric">
+<label for="gold">Assets: gold and jewellery value (₹)</label><input id="gold" type="number" min="0" step="1000" value="100000" inputmode="numeric">
+<label for="property">Assets: property market value (₹, 0 if none)</label><input id="property" type="number" min="0" step="10000" value="0" inputmode="numeric">
+<label for="other">Assets: vehicle and other (₹, resale value)</label><input id="other" type="number" min="0" step="1000" value="500000" inputmode="numeric">
+<label for="homeloan">Debts: home loan outstanding (₹)</label><input id="homeloan" type="number" min="0" step="1000" value="0" inputmode="numeric">
+<label for="loans">Debts: car, personal and education loans outstanding (₹)</label><input id="loans" type="number" min="0" step="1000" value="300000" inputmode="numeric">
+<label for="card">Debts: credit card full balance and other dues (₹)</label><input id="card" type="number" min="0" step="1000" value="50000" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: age 35 with home loan</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Use today's values, not purchase prices, and outstanding loan balances, not the original loan amount.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Your net worth</span><b id="netOut">—</b></div>
+<div class="row"><span>Total assets</span><b id="assetsOut">—</b></div>
+<div class="row"><span>Total debts</span><b id="debtsOut">—</b></div>
+<div class="row"><span>Financial net worth (excl. property, gold, vehicle)</span><b id="finOut">—</b></div>
+<div class="row"><span>Debt-to-asset ratio</span><b id="ratioOut">—</b></div>
+<div class="row"><span>Age benchmark (age x income / 10)</span><b id="benchOut">—</b></div>
+<div class="row"><span>FIRE target (25x yearly expenses)</span><b id="fireOut">—</b></div>
+<div class="row"><span>FIRE progress (financial net worth)</span><b id="firePct">—</b></div>
+<p class="note">A snapshot, not financial advice. The benchmark and 25x target are rules of thumb; many planners use 29–33x expenses for India. Recheck every quarter and watch the trend.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/budget-calculator/">Budget Calculator</a><a href="/tools/emergency-fund-calculator/">Emergency Fund Calculator</a><a href="/tools/retirement-calculator/">Retirement Calculator</a><a href="/tools/debt-payoff-calculator/">Debt Payoff Calculator</a><a href="/tools/gold-jewellery-price-calculator/">Gold Jewellery Price Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+function inr(n){return (n<0?"-₹":"₹")+Math.round(Math.abs(n)).toLocaleString("en-IN");}
+function num(id){var v=parseFloat(el(id).value);return isFinite(v)?v:NaN;}
+var ASSETS=["cash","fd","invest","retire","gold","property","other"];
+var DEBTS=["homeloan","loans","card"];
+var OUTS=["netOut","assetsOut","debtsOut","finOut","ratioOut","benchOut","fireOut","firePct"];
+function clear(msg){OUTS.forEach(function(id){el(id).textContent="—";});summary="";el("status").textContent=msg;}
+function calc(){
+  var age=num("age"),income=num("income"),expenses=num("expenses");
+  var v={},i;
+  var all=ASSETS.concat(DEBTS);
+  for(i=0;i<all.length;i++){v[all[i]]=num(all[i]);}
+  if(!(age>=18&&age<=100)){clear("Enter your age between 18 and 100 — it is only used for the rough age benchmark.");return;}
+  if(!(income>=0)||!(expenses>=0)){clear("Income and monthly expenses cannot be negative. Enter 0 if they do not apply.");return;}
+  for(i=0;i<all.length;i++){
+    if(!(v[all[i]]>=0)){clear("Asset and debt amounts cannot be negative. Enter 0 for anything you do not have.");return;}
+  }
+  var assets=0,debts=0;
+  ASSETS.forEach(function(id){assets+=v[id];});
+  DEBTS.forEach(function(id){debts+=v[id];});
+  if(assets<=0&&debts<=0){clear("Enter at least one asset or debt so there is something to add up.");return;}
+  var net=assets-debts;
+  var finAssets=v.cash+v.fd+v.invest+v.retire;
+  var finNet=finAssets-debts;
+  var ratio=assets>0?debts/assets*100:0;
+  var bench=age*income/10;
+  var fire=expenses*12*25;
+  var firePct=fire>0?finNet/fire*100:0;
+  el("netOut").textContent=inr(net);
+  el("assetsOut").textContent=inr(assets);
+  el("debtsOut").textContent=inr(debts);
+  el("finOut").textContent=inr(finNet);
+  el("ratioOut").textContent=ratio.toFixed(1)+"%";
+  el("benchOut").textContent=income>0?inr(bench):"—";
+  el("fireOut").textContent=expenses>0?inr(fire):"—";
+  el("firePct").textContent=expenses>0?firePct.toFixed(1)+"%":"—";
+  var msg;
+  if(net<0)msg="Your debts are "+inr(-net)+" more than everything you own. Clear the costliest debt first (usually the credit card) before new investing, and keep a small emergency fund so new borrowing stops.";
+  else if(ratio>50)msg="Net worth is positive, but debts are "+ratio.toFixed(1)+"% of assets — most of what you own is still the bank's. Extra prepayment on the costliest loan usually beats a new investment here.";
+  else if(income>0&&net<bench)msg="Net worth "+inr(net)+" is below the rough age benchmark of "+inr(bench)+". That rule ignores late starts and family duties; a rising number every quarter is the real test.";
+  else msg="Net worth "+inr(net)+" with debts at "+ratio.toFixed(1)+"% of assets. Keep the quarterly check going and protect it with term and health insurance before chasing higher returns.";
+  el("status").textContent=msg;
+  summary=["CyberShield Net Worth Calculator",
+    "Age: "+age+" | Annual income: "+inr(income)+" | Monthly expenses: "+inr(expenses),
+    "Total assets: "+inr(assets)+" (financial "+inr(finAssets)+", gold "+inr(v.gold)+", property "+inr(v.property)+", other "+inr(v.other)+")",
+    "Total debts: "+inr(debts),
+    "Net worth: "+inr(net),
+    "Financial net worth (excl. property, gold, vehicle): "+inr(finNet),
+    "Debt-to-asset ratio: "+ratio.toFixed(1)+"%",
+    "Age benchmark (age x income / 10): "+(income>0?inr(bench):"not shown"),
+    "FIRE target (25x yearly expenses): "+(expenses>0?inr(fire)+" | progress "+firePct.toFixed(1)+"%":"not shown"),
+    msg,
+    "Rules of thumb, not financial advice. Beware anyone promising to double your net worth quickly for a fee.",
+    "Calculate free: https://cybershield-tools.pages.dev/tools/net-worth-calculator/"].join("\n");
+}
+["age","income","expenses"].concat(ASSETS,DEBTS).forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("age").value="35";el("income").value="1800000";el("expenses").value="80000";
+  el("cash").value="300000";el("fd").value="0";el("invest").value="1800000";el("retire").value="2000000";
+  el("gold").value="500000";el("property").value="8000000";el("other").value="0";
+  el("homeloan").value="5500000";el("loans").value="400000";el("card").value="0";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your net worth summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="net-worth-summary.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Net worth summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

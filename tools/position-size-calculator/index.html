@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Position Size Calculator — Shares to Buy by Risk | CyberShield Tools</title>
+<meta name="description" content="Free position size calculator for Indian traders. Enter capital, risk percent, entry and stop-loss to get exact quantity, position value, maximum loss and reward-to-risk. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/position-size-calculator/">
+<meta property="og:title" content="Position Size Calculator — Shares to Buy by Risk"><meta property="og:description" content="Risk a fixed percent of capital on every trade: quantity = risk amount divided by entry minus stop-loss. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/position-size-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Position Size Calculator","url":"https://cybershield-tools.pages.dev/tools/position-size-calculator/","description":"Free position size calculator: quantity, position value, maximum loss and reward-to-risk from capital, risk percent, entry, stop-loss and target.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Position Size Calculator","item":"https://cybershield-tools.pages.dev/tools/position-size-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is position size calculated?","acceptedAnswer":{"@type":"Answer","text":"Quantity equals your risk amount divided by the distance from entry to stop-loss. With 1 lakh rupees capital and 1 percent risk, your risk amount is 1,000 rupees; buying at 500 with a stop at 480 risks 20 rupees a share, so you buy 50 shares. If the stop is hit you lose about 1,000 rupees plus brokerage and charges."}},{"@type":"Question","name":"How much should I risk per trade?","acceptedAnswer":{"@type":"Answer","text":"Many traders risk 0.5 to 1 percent of capital per trade and rarely more than 2 percent. Small fixed risk keeps a losing streak survivable: ten losses in a row at 1 percent each costs about 10 percent of capital, while ten at 10 percent each wipes out about two thirds. This calculator only does the maths; it does not tell you a trade is good."}},{"@type":"Question","name":"What is reward-to-risk ratio?","acceptedAnswer":{"@type":"Answer","text":"Reward-to-risk compares the distance to your target with the distance to your stop-loss. Entry 500, stop 480 and target 550 gives 50 rupees of possible profit against 20 rupees of risk, a ratio of 2.5 to 1. A high ratio does not guarantee profit; the target still has to be reached, and gaps can jump past a stop-loss."}},{"@type":"Question","name":"Does position sizing guarantee profit?","acceptedAnswer":{"@type":"Answer","text":"No. Position sizing only controls how much one trade can lose if your stop-loss executes near its price. It cannot make a losing strategy profitable, and slippage, gaps, brokerage and taxes add to the loss. Most individual F and O traders lose money according to SEBI studies, so trade only money you can afford to lose."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Position Size Calculator</h1>
+<p class="lead">How many shares can you buy if you risk only a fixed percent of your capital? Enter capital, risk %, entry and stop-loss — get the <b>exact quantity</b>, position value, maximum loss and reward-to-risk. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="capital">Trading capital (₹)</label>
+<input id="capital" type="number" min="0" step="1000" value="100000" inputmode="numeric">
+<label for="riskPct">Risk per trade (% of capital)</label>
+<input id="riskPct" type="number" min="0" step="0.1" value="1" inputmode="decimal">
+<label for="side">Trade direction</label>
+<select id="side" style="width:100%;min-height:48px"><option value="long" selected>Long (buy first)</option><option value="short">Short (sell first)</option></select>
+<label for="entry">Entry price (₹)</label>
+<input id="entry" type="number" min="0" step="0.05" value="500" inputmode="decimal">
+<label for="stop">Stop-loss price (₹)</label>
+<input id="stop" type="number" min="0" step="0.05" value="480" inputmode="decimal">
+<label for="target">Target price (₹, optional)</label>
+<input id="target" type="number" min="0" step="0.05" value="550" inputmode="decimal">
+<label for="lot">Lot size (1 for equity, F&amp;O lot if applicable)</label>
+<input id="lot" type="number" min="1" step="1" value="1" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: ₹50,000 capital, 2% risk</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Quantity is rounded down to whole lots, so your actual risk never exceeds the percent you set.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Quantity to trade</span><b id="qty">—</b></div>
+<div class="row"><span>Risk amount allowed</span><b id="riskAmt">—</b></div>
+<div class="row"><span>Risk per share</span><b id="perShare">—</b></div>
+<div class="row"><span>Position value</span><b id="posValue">—</b></div>
+<div class="row"><span>Maximum loss at stop-loss</span><b id="maxLoss">—</b></div>
+<div class="row"><span>Profit at target</span><b id="targetProfit">—</b></div>
+<div class="row"><span>Reward-to-risk</span><b id="rr">—</b></div>
+<p class="note">Estimate only: maximum loss assumes the stop-loss executes at its price. Gaps, slippage, brokerage and taxes can make the real loss bigger. Sizing controls loss; it does not guarantee profit.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/brokerage-calculator/">Brokerage Calculator</a><a href="/tools/stock-average-calculator/">Stock Average Calculator</a><a href="/tools/capital-gains-tax-calculator/">Capital Gains Tax Calculator</a><a href="/tools/emergency-fund-calculator/">Emergency Fund Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+function inr(n){return (n<0?"-₹":"₹")+Math.round(Math.abs(n)).toLocaleString("en-IN");}
+function clear(msg){
+  ["qty","riskAmt","perShare","posValue","maxLoss","targetProfit","rr"].forEach(function(id){el(id).textContent="—";});
+  summary="";el("status").textContent=msg;
+}
+function calc(){
+  var capital=parseFloat(el("capital").value),riskPct=parseFloat(el("riskPct").value),
+      side=el("side").value,entry=parseFloat(el("entry").value),
+      stop=parseFloat(el("stop").value),target=parseFloat(el("target").value),
+      lot=parseFloat(el("lot").value);
+  if(!(capital>0)||!(riskPct>0)||riskPct>100||!(entry>0)||!(stop>0)||!(lot>=1)||Math.floor(lot)!==lot){
+    clear("Enter capital above zero, risk between 0 and 100%, entry and stop-loss prices above zero, and a whole-number lot size.");return;}
+  if(entry===stop){clear("Entry and stop-loss cannot be the same price — there would be no risk distance to size from.");return;}
+  if(side==="long"&&stop>entry){clear("For a long trade the stop-loss must be below the entry price. Switch direction to Short if you are selling first.");return;}
+  if(side==="short"&&stop<entry){clear("For a short trade the stop-loss must be above the entry price. Switch direction to Long if you are buying first.");return;}
+  var riskAmt=capital*riskPct/100;
+  var perShare=Math.abs(entry-stop);
+  var lots=Math.floor(riskAmt/perShare/lot);
+  var qty=lots*lot;
+  var posValue=qty*entry;
+  var maxLoss=qty*perShare;
+  el("qty").textContent=qty.toLocaleString("en-IN")+(lot>1?" ("+lots+" lot"+(lots===1?"":"s")+" of "+lot+")":" shares");
+  el("riskAmt").textContent=inr(riskAmt)+" ("+riskPct+"% of "+inr(capital)+")";
+  el("perShare").textContent=inr(perShare);
+  el("posValue").textContent=inr(posValue)+" ("+(Math.round(posValue/capital*1000)/10)+"% of capital)";
+  el("maxLoss").textContent=inr(maxLoss);
+  var profit=null,rr=null;
+  if(target>0&&((side==="long"&&target>entry)||(side==="short"&&target<entry))){
+    profit=qty*Math.abs(target-entry);rr=Math.abs(target-entry)/perShare;
+    el("targetProfit").textContent=inr(profit);
+    el("rr").textContent=(Math.round(rr*100)/100)+" : 1";
+  }else{
+    el("targetProfit").textContent="—";el("rr").textContent="—";
+  }
+  if(qty===0){
+    el("status").textContent="Your risk amount "+inr(riskAmt)+" does not cover even one "+(lot>1?"lot":"share")+" at "+inr(perShare)+" risk each. Widen the capital, raise the risk percent, or pick a closer stop-loss — do not just buy anyway.";
+  }else{
+    el("status").textContent="Trade "+qty.toLocaleString("en-IN")+" at "+inr(entry)+": if the stop-loss at "+inr(stop)+" is hit you lose about "+inr(maxLoss)+" plus charges"+
+      (profit!==null?"; at the target "+inr(target)+" you make about "+inr(profit)+" before charges.":".");
+  }
+  summary=["CyberShield Position Size Calculator",
+    "Capital: "+inr(capital)+" | Risk: "+riskPct+"% = "+inr(riskAmt)+" | Direction: "+side,
+    "Entry: "+inr(entry)+" | Stop-loss: "+inr(stop)+" | Risk per share: "+inr(perShare),
+    "Quantity: "+qty+" | Position value: "+inr(posValue)+" | Maximum loss at stop: "+inr(maxLoss),
+    profit!==null?("Target: "+inr(target)+" | Profit at target: "+inr(profit)+" | Reward-to-risk: "+(Math.round(rr*100)/100)+" : 1"):"No valid target entered.",
+    "Estimate only: gaps, slippage, brokerage and taxes can increase the loss. Sizing does not guarantee profit.",
+    "Calculate free: https://cybershield-tools.pages.dev/tools/position-size-calculator/"].join("\n");
+}
+["capital","riskPct","entry","stop","target","lot"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("side").addEventListener("change",calc);
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("capital").value="50000";el("riskPct").value="2";el("side").value="long";
+  el("entry").value="250";el("stop").value="240";el("target").value="280";el("lot").value="1";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="position-size.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

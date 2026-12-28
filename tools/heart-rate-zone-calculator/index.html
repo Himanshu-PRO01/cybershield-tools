@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heart Rate Zone Calculator — Training Zones by Age | CyberShield Tools</title>
+<meta name="description" content="Free heart rate zone calculator. Find your max heart rate and 5 training zones (Zone 1 to Zone 5) from your age and resting heart rate, using the Karvonen method. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/">
+<meta property="og:title" content="Heart Rate Zone Calculator — Training Zones by Age"><meta property="og:description" content="Max heart rate and Zone 1-5 training ranges from age and resting heart rate. Free, private, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Heart Rate Zone Calculator","url":"https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/","description":"Free heart rate zone calculator: estimated max heart rate and five training zones from age and resting heart rate (Karvonen heart-rate reserve method).","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Heart Rate Zone Calculator","item":"https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are heart rate zones calculated?","acceptedAnswer":{"@type":"Answer","text":"Max heart rate is estimated with the Tanaka formula, 208 minus 0.7 times age, which fits adults better than the older 220 minus age. If you enter a resting heart rate, zones use the Karvonen method: resting rate plus a percentage of heart-rate reserve (max minus resting). Without a resting rate, zones are a straight percentage of max."}},{"@type":"Question","name":"What is Zone 2 training?","acceptedAnswer":{"@type":"Answer","text":"Zone 2 is easy aerobic effort, roughly 60 to 70 percent of heart-rate reserve, where you can still speak in full sentences. Most endurance training volume is commonly done in Zone 1 and Zone 2, with only a small share in Zone 4 and Zone 5."}},{"@type":"Question","name":"How accurate is an age-based max heart rate?","acceptedAnswer":{"@type":"Answer","text":"It is an estimate. True max heart rate varies by roughly 10 beats per minute or more between people of the same age, and medicines such as beta blockers lower it. Use the talk test alongside the numbers, and ask a doctor before hard training if you have heart disease, chest pain, or are returning after illness."}},{"@type":"Question","name":"How do I measure my resting heart rate?","acceptedAnswer":{"@type":"Answer","text":"Measure it on waking, before getting out of bed, on a few normal mornings and average the readings. A suddenly much higher resting rate can mean poor sleep, illness or overtraining. Beware sellers asking advance UPI payment for miracle fitness watches or fat-burn supplements — check the seller first."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Heart Rate Zone Calculator — Training Zones by Age</h1>
+<p class="lead">Enter your <b>age</b> and, if you know it, your <b>resting heart rate</b> to get your estimated <b>max heart rate</b> and <b>Zone 1–5</b> training ranges in bpm. Free, no sign-up, nothing leaves your phone.</p>
+<div class="grid">
+<section class="card">
+<label for="age">Age (years)</label><input id="age" type="number" min="10" max="100" step="1" value="30" inputmode="numeric">
+<label for="resting">Resting heart rate (bpm, optional — blank uses % of max)</label><input id="resting" type="number" min="30" max="120" step="1" value="65" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: age 45, resting 72</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">An estimate, not medical advice. Stop and see a doctor if exercise brings chest pain, severe breathlessness or dizziness.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Estimated max heart rate</span><b id="maxOut">—</b></div>
+<div class="row"><span>Zone 1 · 50–60% · very easy / recovery</span><b id="z1Out">—</b></div>
+<div class="row"><span>Zone 2 · 60–70% · easy aerobic, can talk</span><b id="z2Out">—</b></div>
+<div class="row"><span>Zone 3 · 70–80% · steady / tempo</span><b id="z3Out">—</b></div>
+<div class="row"><span>Zone 4 · 80–90% · hard / threshold</span><b id="z4Out">—</b></div>
+<div class="row"><span>Zone 5 · 90–100% · maximum effort</span><b id="z5Out">—</b></div>
+<p class="note">Max by Tanaka (208 − 0.7 × age); zones by Karvonen heart-rate reserve when a resting rate is given. True max varies about ±10 bpm. Never pay advance UPI for miracle fitness watches or fat burners.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/calorie-calculator/">Calorie Calculator</a><a href="/tools/sleep-calculator/">Sleep Calculator</a><a href="/tools/bmi-calculator/">BMI Calculator</a><a href="/tools/protein-calculator/">Protein Calculator</a><a href="/tools/running-pace-calculator/">Running Pace Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+var OUTS=["maxOut","z1Out","z2Out","z3Out","z4Out","z5Out"];
+function clear(msg){OUTS.forEach(function(id){el(id).textContent="—";});summary="";el("status").textContent=msg;}
+function calc(){
+  var age=parseFloat(el("age").value);
+  var restRaw=(el("resting").value||"").trim();
+  var resting=restRaw===""?null:parseFloat(restRaw);
+  if(!(age>=10&&age<=100)){clear("Enter an age between 10 and 100 years.");return;}
+  age=Math.round(age);
+  var max=Math.round(208-0.7*age);
+  if(resting!==null&&(!(resting>=30&&resting<=120)||resting>=max-20)){clear("Enter a resting heart rate between 30 and 120 bpm, well below your max of about "+max+" bpm — or leave it blank.");return;}
+  function at(pct){return resting===null?Math.round(max*pct):Math.round(resting+(max-resting)*pct);}
+  var bounds=[0.5,0.6,0.7,0.8,0.9,1.0].map(at);
+  var zones=[];
+  for(var i=0;i<5;i++){zones.push(bounds[i]+"–"+bounds[i+1]+" bpm");}
+  el("maxOut").textContent=max+" bpm";
+  for(var j=0;j<5;j++){el("z"+(j+1)+"Out").textContent=zones[j];}
+  var method=resting===null?"straight percentage of max (no resting rate entered)":"Karvonen heart-rate reserve with resting "+Math.round(resting)+" bpm";
+  var msg="At age "+age+", estimated max heart rate is "+max+" bpm (Tanaka). Zone 2 easy aerobic training is "+zones[1]+"; most training volume belongs in Zones 1–2. Method: "+method+".";
+  el("status").textContent=msg;
+  summary=["CyberShield Heart Rate Zone Calculator",msg,"Zone 1 (50-60%): "+zones[0],"Zone 2 (60-70%): "+zones[1],"Zone 3 (70-80%): "+zones[2],"Zone 4 (80-90%): "+zones[3],"Zone 5 (90-100%): "+zones[4],"Estimate only, true max varies about +/-10 bpm; medicines such as beta blockers lower it. Not medical advice.","Calculate free: https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/"].join("\n");
+}
+["age","resting"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("age").value="45";el("resting").value="72";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your heart rate zones.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="heart-rate-zones.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Heart rate zones download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>
