@@ -3933,7 +3933,7 @@ function clearMyData(){
       var store=window[name];
       if(!store)return;
       var keys=[];
-      for(var i=0;i<store.length;i++){var k=store.key(i);if(k&&k.indexOf("cybershield_")===0)keys.push(k);}
+      for(var i=0;i<store.length;i++){var k=store.key(i);if(k&&(k.indexOf("cybershield_")===0||k.indexOf("cs_")===0))keys.push(k);}
       keys.forEach(function(k){store.removeItem(k);});
     }catch(e){/* storage blocked — clearing the page below still works */}
   });
