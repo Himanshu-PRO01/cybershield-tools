@@ -2340,6 +2340,13 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
   .dash-search{flex:1 1 100%;order:3}
 }
 
+
+  /* AdSense slots (labelled, reserved space, collapse when unfilled) */
+  .ad-slot{margin:28px auto;max-width:970px;text-align:center;min-height:118px}
+  .ad-slot .ad-label{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6b7280);margin-bottom:6px}
+  .ad-slot ins.adsbygoogle{display:block;min-height:90px}
+  .ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
+  body.tool-page-open .ad-slot,body.corner-page-open .ad-slot{display:none}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="assets/tool-icons.css"><meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><style id="mobile-nav-compact">
@@ -2376,8 +2383,66 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
   body.consent-open{padding-bottom:calc(210px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
 </style>
+
+<style id="home-short-css">
+/* ===== Short homepage (Boss approved 2026-12-28): search + popular + categories.
+   Tool workspaces stay in the page for the ?tool= router, but are not shown
+   as one endless scroll on the homepage. ===== */
+body.home-short:not(.tool-page-open):not(.info-page-open):not(.corner-page-open) main>section:not(#daily-alert):not(#corners):not(#all-tools):not(#faq):not(#home-guides):not(.home-reveal){display:none}
+body.home-short:not(.tool-page-open):not(.info-page-open):not(.corner-page-open) #all-tools>section{display:none}
+
+body.tool-page-open main>section,body.corner-page-open main>section{display:none}
+body.tool-page-open main>details,body.corner-page-open main>details{display:none}
+body.home-short .section-divider{display:none}
+body.home-short .hero-banner{display:none}
+@media(min-width:760px){body.home-short .hero-banner{display:block;max-height:220px;overflow:hidden}}
+body.home-short .dash-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:760px){body.home-short .dash-kpis{grid-template-columns:repeat(3,1fr)}}
+body.home-short .dash-kpi{padding:14px;min-height:0}
+body.home-short .dash-kpi p{display:none}
+body.home-short .dash-kpi h2{font-size:1rem}
+body.home-short .trust-row{display:none}
+/* compact daily alert */
+body.home-short #daily-alert .sec-head p,body.home-short #daily-alert .alert-side,
+body.home-short #daily-alert .channel-plan,body.home-short #daily-alert .alert-cols{display:none}
+body.home-short #daily-alert{padding:8px 0 0}
+body.home-short #daily-alert .alert-grid{display:block}
+/* compact corners */
+body.home-short #corners .sec-head p,body.home-short .corner-tools{display:none}
+body.home-short .corner-card{padding:16px}
+body.home-short .corner-card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* tools browser */
+body.home-short #all-tools .all-tools-head{display:none}
+body.home-short #mostUsedRow{display:none}
+body.home-short .tools-toolbar{position:sticky;top:0;z-index:30;background:rgba(255,248,248,.94);backdrop-filter:blur(10px);padding:10px 0 6px}
+body.home-short .filter-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+body.home-short .filter-row::-webkit-scrollbar{display:none}
+body.home-short .filter-btn{flex:none;min-height:44px}
+body.home-short #toolGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:760px){body.home-short #toolGrid{grid-template-columns:repeat(4,1fr)}}
+body.home-short #toolGrid .tool-link{padding:14px;min-height:96px}
+body.home-short #toolGrid .tool-link p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.85rem}
+.home-showall{width:100%;margin:16px 0 6px;min-height:56px;border:0;border-radius:16px;background:#6d0020;color:#fff;font-size:1rem;font-weight:800;cursor:pointer}
+.home-hub{display:block;text-align:center;padding:12px;font-weight:750;color:#6d0020;min-height:44px}
+.home-guides{padding:18px 0 4px}
+.home-guides .guide-list{display:grid;gap:8px;margin-top:12px}
+@media(min-width:760px){.home-guides .guide-list{grid-template-columns:1fr 1fr}}
+
+body.home-short .dash-hello-sub,body.home-short .kicker{display:none}
+body.home-short .hero .sub{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+body.home-short #faq details:nth-of-type(n+6){display:none}
+body.home-short main>details{display:none}
+body.home-short footer .foot-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+body.home-short footer{padding-bottom:120px}
+.home-guides a{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1.5px solid var(--line,#f0cfd6);border-radius:12px;padding:14px 16px;font-weight:700;min-height:52px;text-decoration:none;color:var(--ink)}
+</style>
 </head>
 <body>
+<script>/* short homepage unless a tool/info/corner route is open */
+(function(){try{var q=new URLSearchParams(location.search);
+if(!q.get('tool')&&!q.get('page')&&!q.get('corner')&&!/^#\/?tool\//.test(location.hash))document.body.classList.add('home-short');
+}catch(e){document.body.classList.add('home-short');}})();
+</script>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <noscript><div class="noscript-box" role="alert"><b>JavaScript is turned off:</b> CyberShield tools run in your browser, so they need JavaScript enabled. If you have been defrauded, call your bank immediately and report it on the cyber helpline <a href="tel:1930"><b>1930</b></a>. Never share your OTP or PIN with anyone.</div></noscript>
 
@@ -2432,7 +2497,7 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
     <h1>Before you click a scam link, <span class="hl">check it first.</span></h1>
     <p class="sub">Check a suspicious link before you tap it. Plus <b>248 more free tools</b> — PDF &amp; photo compressor, calculators, resume and more. No signup; files stay on your device.</p>
     <div class="hero-actions">
-      <a class="btn" href="#malicious-check">Malicious Website Check ↓</a>
+      <a class="btn" href="?tool=link-checker">Check a Scam Link ↓</a>
       <a class="btn ghost" href="?tool=qr-scanner-tool">Scan a QR Code Safely</a>
       <a class="btn ghost" href="#all-tools">See All Tools ↓</a>
     </div>
@@ -2651,6 +2716,11 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
     </details>
   </section>
 
+
+  <div class="ad-slot ad-slot-display" aria-label="Advertisement"><span class="ad-label">Advertisement</span>
+    <!-- CyberShield Display --><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8354344906960449" data-ad-slot="3692016032" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
   <div class="section-divider"><span>All other tools are below ↓</span></div>
 
   <!-- AUDIENCE CORNERS -->
@@ -2815,6 +2885,9 @@ body.tool-page-open #daily-alert,body.corner-page-open #daily-alert{display:none
         <div class="quick-chips" id="recentChips"></div>
       </div>
     </div>
+<div class="ad-slot ad-slot-infeed" aria-label="Advertisement"><span class="ad-label">Advertisement</span>
+    <!-- CyberShield In-feed --><ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="-fb+5w+4e-db+86" data-ad-client="ca-pub-8354344906960449" data-ad-slot="6443348635"></ins>
+  </div>
     <div class="grid cols3" id="toolGrid">
       <a class="tool-link" data-cat="social" data-search="video downloader download my video save video mp4 webm mov direct video link upload video" href="/tools/video-downloader/">
         <span class="ic">VID</span>
@@ -5099,7 +5172,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
         <ul class="safety-list">
           <li><span class="tick" aria-hidden="true">✓</span><span><b>Almost everything runs only in your browser.</b> Links, messages, UPI IDs, JSON, invoices, images, PDFs, ZIP and audio files — nothing is uploaded to or saved on our server, and file converters work entirely on your device. The one exception is the <a href="?tool=password-breach">Password Breach Checker</a>: it sends only the first 5 characters of your password’s scrambled hash to Have I Been Pwned — never the password itself.</span></li>
           <li><span class="tick" aria-hidden="true">✓</span><span><b>No account, OTP or PIN is ever asked for.</b> If any page asks for an OTP/PIN in CyberShield’s name, it is fake — close it immediately.</span></li>
-          <li><span class="tick" aria-hidden="true">✓</span><span><b>All 249 tools are free.</b> To keep them free, the website may show clearly labelled advertisements in future; ads will never be disguised as tool results.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>All 249 tools are free.</b> To keep them free, the website shows clearly labelled advertisements (Google AdSense) to keep them free; ads will never be disguised as tool results.</span></li>
           <li><span class="tick" aria-hidden="true">✓</span><span><b>No tracking of your tool data.</b> This page loads no analytics scripts; our host may count basic page visits in aggregate.</span></li>
         </ul>
       </div>
@@ -5148,7 +5221,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
       <p><b>CyberShield Tools</b> — 249 free tools for everyday users in India: safety checkers, calculators, student, image, PDF, developer and file-converter tools.</p>
       <p>Simple English, no signup, completely free.</p>
       <p><b>Our privacy promise:</b> Almost every tool runs only in your browser. The links, messages and UPI IDs you enter here are never sent to or saved on our server, and your password itself never leaves your browser either. The single exception is the Password Breach Checker, which sends only the first 5 characters of the password’s scrambled hash to Have I Been Pwned (explained in that tool) — that is not enough to reveal your password. <b>Company data is safe too</b> — JSON, invoice details, images and converted files (PDFs, ZIPs, audio) never leave your browser, so you can use these tools at work without worry.</p>
-      <p><b>How does the website run?</b> All tools are free. To keep them free, the website may show clearly labelled advertisements in future. Ads will never appear inside a tool or disguised as a result, and no result is ever locked behind an ad.</p>
+      <p><b>How does the website run?</b> All tools are free. To keep them free, the website shows clearly labelled advertisements (Google AdSense). Ads will never appear inside a tool or disguised as a result, and no result is ever locked behind an ad.</p>
       <p><b>One important thing:</b> These tools use pattern-based (heuristic) checks. They help spot danger signs but cannot give a 100% guarantee. Before any large payment or sharing personal information, always verify on the official website/app yourself.</p>
     </div>
       <p style="margin-top:14px">Questions, a mistake to report, or a tool you want added? Email <a href="mailto:rexterdev010@gmail.com">rexterdev010@gmail.com</a> or use the <a href="/contact/">Contact page</a>.</p>
@@ -5162,9 +5235,24 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
   </section>
 
   <!-- FAQ -->
+
+
+  <section class="home-guides" id="home-guides" aria-label="Safety guides">
+    <div class="sec-head"><span class="section-tag">Safety guides</span><h2>Read this before a scam reads you</h2></div>
+    <div class="guide-list">
+      <a href="/guides/what-to-do-after-online-fraud/">What to do after online fraud <span aria-hidden="true">→</span></a>
+      <a href="/guides/how-upi-fraud-works/">How UPI fraud works <span aria-hidden="true">→</span></a>
+      <a href="/guides/kyc-update-scam-sms/">KYC update scam SMS <span aria-hidden="true">→</span></a>
+      <a href="/guides/48-hour-refund-frozen-fraud-money/">48-hour refund: frozen fraud money <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <div class="ad-slot ad-slot-inarticle" aria-label="Advertisement"><span class="ad-label">Advertisement</span>
+    <!-- CyberShield In-article --><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-8354344906960449" data-ad-slot="7267822636"></ins>
+  </div>
+
   <section id="faq">
     <div class="sec-head"><h2>Frequently Asked Questions (FAQ)</h2></div>
-    <details><summary>Are all these tools really free?</summary><p>Yes, every tool is completely free — no signup, no payment, no locked results. To keep them free, the website may show clearly labelled advertisements in future.</p></details>
+    <details><summary>Are all these tools really free?</summary><p>Yes, every tool is completely free — no signup, no payment, no locked results. To keep them free, the website shows clearly labelled advertisements (Google AdSense).</p></details>
     <details><summary>How do I compress a PDF or photo for a form upload?</summary><p>Open the <b>PDF Compressor</b> or <b>Photo Size Compressor</b> at the top of this page, choose your file, and pick a size like “Under 100 KB” or “Under 50 KB”. The file is compressed inside your browser — it is never uploaded — and you download the smaller copy.</p></details>
     <details><summary>Is my data saved anywhere?</summary><p>Tool data is not. Almost every check happens inside your browser — your link, message or UPI ID is never sent to us, and your password itself never leaves your browser. The one exception is the Password Breach Checker, which sends only the first 5 characters of your password’s scrambled hash to Have I Been Pwned; that cannot reveal your password, and nothing is saved by us. Only your cookie choice (Accept/Reject), your starred favourite tools and your recent tool names are remembered in your browser — never anything you type into a tool. You can erase it any time with the “Clear my data” button in the <a href="#safety">Safety &amp; Trust</a> section.</p></details>
     <details><summary>How does the Password Breach Checker work without seeing my password?</summary><p>Your browser scrambles the password into a SHA-1 hash on your device and sends only the first 5 characters of that hash to the Have I Been Pwned database. Hundreds of possible passwords share those 5 characters, so the database cannot tell which password is yours. It returns a list of possible matches, and your browser does the final matching itself. Your password and its full hash are never sent, stored or shown. Try it in the <a href="?tool=password-breach">Password Breach Checker</a>.</p></details>
@@ -5189,7 +5277,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
       <p><b>We do not collect tool inputs:</b> Everything you type into the tools (links, messages, UPI IDs, tokens, JSON, invoice details) and every file you convert (images, PDFs, ZIP archives, audio, subtitles) is processed only in your browser. It is never sent to, saved on or shared from our server — so it cannot be sold or leaked by us. Your password itself also never leaves your browser; the single exception is described under “Third-party services” below.</p>
       <p><b>There are no accounts:</b> Using this website needs no signup, name, email or phone number. A message written in the Contact section is not sent or saved by this page either; it is only prepared for you to copy.</p>
       <p><b>What is remembered in your browser:</b> Your cookie choice (Accept/Reject), the tools you star as favourites, and the names of tools you opened recently — so the page can show them back to you. Nothing you type into a tool is ever stored. This is kept in your browser’s local storage and can be erased any time with the <a href="#safety">“Clear my data”</a> button.</p>
-      <p><b>Cookies and advertising:</b> This website currently shows no ads and sets no advertising cookies. To keep the tools free, we may in future show ads from a partner such as Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, and you can opt out of some third-party vendors’ use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>. Advertising cookies will only be used with your consent from the cookie banner, and you can change your choice any time as explained in the <a href="/cookies/">Cookie Policy</a>.</p>
+      <p><b>Cookies and advertising:</b> To keep the tools free, this website shows clearly labelled advertisements from Google AdSense in dedicated ad slots, never inside a tool or disguised as a result. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, and you can opt out of some third-party vendors’ use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>. Personalised advertising cookies are only used with your consent from the cookie banner; if you reject, consent stays denied and ads are not personalised, and you can change your choice any time as explained in the <a href="/cookies/">Cookie Policy</a>.</p>
       <p><b>Analytics / tracking:</b> This page itself loads no analytics or visitor-tracking scripts. Our hosting provider (Cloudflare) may collect basic, aggregated visit statistics — such as page views and country — to keep the website running securely; this never includes anything you type into a tool. If analytics or advertising scripts are ever added, this policy will be updated first and your consent taken where required.</p>
       <p><b>Third-party services:</b> No fonts or scripts load from Google or any other third party — this page uses your device’s own system fonts, so opening it sends nothing to Google. One tool does contact a third party by design: when you press “Check for Breaches”, your browser sends only the first 5 characters of your password’s scrambled SHA-1 hash to Have I Been Pwned (api.pwnedpasswords.com) to fetch possible matches — never your password, its full hash, or your email. As with any website request, Have I Been Pwned also receives normal connection information such as your IP address; its own privacy policy applies to that request. After you click an external link (such as cybercrime.gov.in), that website’s own privacy policy applies.</p>
       <p><b>Children:</b> This website provides general safety information and tools. We do not knowingly collect children’s personal data. Children should use this website under adult supervision and should be taught never to share an OTP/PIN with anyone.</p>
@@ -5203,7 +5291,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
     <div class="card prose">
       <p class="updated">Last updated: 20 December 2026</p>
       <p><b>Essential storage:</b> Small entries in your browser’s local storage remember your cookie choice, your starred favourite tools and your recent tool names. Without them, the banner would appear on every visit and your favourites would be forgotten. They contain no identity and nothing you typed into a tool.</p>
-      <p><b>Advertising cookies:</b> No advertising cookies are set right now, because this website does not show ads yet. When ads from a partner such as Google AdSense run in future, they may use cookies for personalised or non-personalised ads, as explained in the <a href="/privacy/">Privacy Policy</a>. Choosing <b>Reject</b> on the banner withholds consent for such cookies; the tools still work completely free.</p>
+      <p><b>Advertising cookies:</b> This website shows clearly labelled advertisements from Google AdSense to keep the tools free. Google AdSense may use cookies for personalised or non-personalised ads, as explained in the <a href="/privacy/">Privacy Policy</a>. Choosing <b>Reject</b> on the banner withholds consent for such cookies; the tools still work completely free.</p>
       <p><b>Changing your choice:</b> Reopen the banner with the button below, or erase the saved choice with “Clear my data”. You can also block or delete cookies/local storage in your browser settings at any time — the tools will keep working; only the banner will appear again.</p>
       <div class="btn-row">
         <button class="btn ghost cookie-settings-btn" type="button">Open cookie settings</button>
@@ -5590,7 +5678,7 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
 
 <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent" aria-live="polite" hidden>
   <h2>Your choice about cookies</h2>
-  <p>Tool data stays in your browser — nothing you type is tracked. We remember only your cookie choice, favourites and recent tools. If ads run in future to keep the tools free, <b>Accept</b> allows advertising cookies (including personalised ads) and <b>Reject</b> does not. Every tool works either way. <a href="/privacy/">Privacy Policy</a> · <a href="/cookies/">Cookie Policy</a></p>
+  <p>Tool data stays in your browser — nothing you type is tracked. We remember only your cookie choice, favourites and recent tools. Ads from Google AdSense keep the tools free. <b>Accept</b> allows advertising cookies (including personalised ads) and <b>Reject</b> withholds consent, so ads are not personalised. Every tool works either way. <a href="/privacy/">Privacy Policy</a> · <a href="/cookies/">Cookie Policy</a></p>
   <div class="cookie-actions">
     <button class="btn" id="cookieAccept" type="button">Accept</button>
     <button class="btn ghost" id="cookieReject" type="button">Reject</button>
@@ -5754,5 +5842,108 @@ Array.prototype.forEach.call(navItems,function(item){
 </script>
 
 <script src="/assets/js/scam-alert.75b4b52bd8.js"></script>
-<script src="/assets/js/blur-background.js" defer></script></body>
+<script src="/assets/js/blur-background.js" defer></script><script>
+/* Load each AdSense slot once, only when it is actually visible (never inside a tool workspace). */
+(function(){
+  var slots=document.querySelectorAll('.ad-slot ins.adsbygoogle');
+  function load(ins){ if(ins.dataset.csAdLoaded)return; ins.dataset.csAdLoaded='1';
+    try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){} }
+  if(!('IntersectionObserver' in window)){slots.forEach(load);return;}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){
+    if(en.isIntersecting&&en.target.offsetParent!==null){load(en.target);io.unobserve(en.target);}});},{rootMargin:'200px'});
+  slots.forEach(function(ins){io.observe(ins);});
+})();
+</script>
+
+<script>
+/* Short homepage listing: default 12 popular, category cap 18, search uncapped.
+   Wraps the existing filter (s05) by re-capping after it runs. */
+(function(){
+"use strict";
+if(!document.body.classList.contains('home-short'))return;
+var POPULAR=['/tools/scam-link-checker/','?tool=pdf-compress-tool','?tool=image-tool','?tool=qr-scanner-tool','?tool=password-breach','?tool=upi-checker','/tools/passport-photo-maker/','/tools/resume-builder/','?tool=emi-tool','?tool=gst-tool','?tool=pdf-editor-tool','/tools/video-downloader/'];
+var grid=document.getElementById('toolGrid'),search=document.getElementById('toolSearch'),
+    count=document.getElementById('toolCount'),noTools=document.getElementById('noTools');
+if(!grid||!search)return;
+var cards=[].slice.call(grid.querySelectorAll('.tool-link'));
+var expanded=false;
+var btn=document.createElement('button');btn.type='button';btn.className='home-showall';btn.id='homeShowAll';
+var hub=document.createElement('a');hub.className='home-hub';hub.href='/tools/';hub.textContent='Browse all 249 tool pages →';
+grid.parentNode.insertBefore(btn,noTools||grid.nextSibling);
+btn.parentNode.insertBefore(hub,btn.nextSibling);
+function wrap(c){return c.closest('.tool-wrap')||c;}
+function visible(c){return wrap(c).style.display!=='none';}
+function cap(){
+  var q=search.value.trim();
+  var pressed=document.querySelector('.filter-btn[aria-pressed="true"]');
+  var filter=pressed?pressed.getAttribute('data-filter'):'all';
+  var shown=cards.filter(visible);
+  if(q){ /* search: show every match */
+    btn.style.display='none';hub.style.display='none';
+    if(count)count.textContent=shown.length+(shown.length===1?' tool shown':' tools shown');
+    return;
+  }
+  hub.style.display='';
+  if(expanded){
+    btn.style.display='';btn.textContent='Show less ↑';
+    if(count)count.textContent=shown.length+' tools shown';
+    return;
+  }
+  var limit,keep;
+  if(filter==='all'){
+    limit=12;
+    keep=shown.filter(function(c){return POPULAR.indexOf(c.getAttribute('href'))>-1;});
+    /* popular first, in POPULAR order */
+    keep.sort(function(a,b){return POPULAR.indexOf(a.getAttribute('href'))-POPULAR.indexOf(b.getAttribute('href'));});
+    keep.forEach(function(c){grid.appendChild(wrap(c));});
+    shown.filter(function(c){return keep.indexOf(c)===-1;}).forEach(function(c){grid.appendChild(wrap(c));});
+  }else{
+    limit=18;keep=shown.slice(0,limit);
+  }
+  shown.forEach(function(c){if(keep.indexOf(c)===-1)wrap(c).style.display='none';});
+  var total=shown.length;
+  if(count)count.textContent='Showing '+Math.min(limit,total)+' of '+total+' tools';
+  if(total>limit){btn.style.display='';btn.textContent='Show all '+total+' tools ↓';}
+  else btn.style.display='none';
+  if(noTools)noTools.style.display=total?'none':'block';
+}
+btn.addEventListener('click',function(){
+  expanded=!expanded;btn._expanding=true;
+  if(expanded){
+    /* re-run existing filter to unhide everything in scope, then cap() keeps all */
+    var pressed=document.querySelector('.filter-btn[aria-pressed="true"]');
+    if(pressed)pressed.click(); else cap();
+  }else{
+    var pressed2=document.querySelector('.filter-btn[aria-pressed="true"]');
+    if(pressed2)pressed2.click(); else cap();
+    document.getElementById('all-tools').scrollIntoView({behavior:'smooth'});
+  }
+  setTimeout(function(){btn._expanding=false;},300);
+});
+/* re-cap after existing filter runs (search input is debounced 90ms in s05) */
+var t=null;
+function schedule(){clearTimeout(t);t=setTimeout(cap,140);}
+search.addEventListener('input',function(){expanded=false;schedule();});
+document.querySelectorAll('.filter-btn').forEach(function(b){
+  b.addEventListener('click',function(){if(!btn._expanding)expanded=false;schedule();});
+});
+/* nav sidebar filter shortcuts also re-cap */
+document.querySelectorAll('.nav-links .nav-item[data-nav-filter]').forEach(function(n){
+  n.addEventListener('click',function(){expanded=false;schedule();});
+});
+/* anchor to a hidden homepage section (safety/emergency/about/legal/directory): reveal it */
+function revealHash(){
+  var id=(location.hash||'').replace(/^#/,'');
+  if(!id||id.indexOf('/')>-1)return;
+  var el=document.getElementById(id);
+  if(el&&el.tagName==='SECTION'&&getComputedStyle(el).display==='none'){
+    el.classList.add('home-reveal');el.style.display='';
+    setTimeout(function(){el.scrollIntoView();},30);
+  }
+}
+window.addEventListener('hashchange',revealHash);
+cap();revealHash();
+})();
+</script>
+</body>
 </html>
