@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EPS Pension Calculator — Monthly Pension from EPF | CyberShield Tools</title>
+<meta name="description" content="Free EPS pension calculator for India. Monthly pension = pensionable salary x service / 70, with 2 bonus years after 20 years, early pension cut, deferral rise and the 1,000 minimum. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/eps-pension-calculator/">
+<meta property="og:title" content="EPS Pension Calculator — Monthly Pension from EPF"><meta property="og:description" content="How much monthly EPS pension will your EPF service give? Salary x service / 70, bonus years, early and deferred pension compared. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/eps-pension-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield EPS Pension Calculator","url":"https://cybershield-tools.pages.dev/tools/eps-pension-calculator/","description":"Free India EPS pension calculator: pensionable salary times pensionable service divided by 70, with bonus years, early pension reduction, deferral increase and the minimum pension.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"EPS Pension Calculator","item":"https://cybershield-tools.pages.dev/tools/eps-pension-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is EPS pension calculated?","acceptedAnswer":{"@type":"Answer","text":"Monthly EPS pension = pensionable salary x pensionable service / 70. Pensionable salary is the average EPF wage (basic plus DA) of your last 60 months, counted only up to the wage ceiling of each period: 6,500 rupees up to August 2014, 15,000 rupees from September 2014 to 16 September 2026, and 25,000 rupees from 17 September 2026. If you complete 20 years or more and start at 58, 2 bonus years are added to your service."}},{"@type":"Question","name":"How many years of service do I need for EPS pension?","acceptedAnswer":{"@type":"Answer","text":"At least 10 years of eligible EPS service for a monthly pension. Full pension starts at 58. You can start a reduced early pension from age 50, cut by 4 percent for each year before 58, or defer to 59 or 60 for about 4 percent more per year. With under 10 years there is no monthly pension, only a withdrawal benefit under the scheme rules."}},{"@type":"Question","name":"What is the minimum EPS pension?","acceptedAnswer":{"@type":"Answer","text":"The minimum monthly EPS pension is 1,000 rupees. If the formula gives less, it is raised to 1,000 at age 58; an early pension reduces even that minimum by 4 percent per year before 58."}},{"@type":"Question","name":"Is this the exact pension EPFO will pay me?","acceptedAnswer":{"@type":"Answer","text":"No, it is an estimate from the scheme formula. EPFO works out pensionable salary pro rata across each wage-ceiling period in your actual service, rounds service (six months or more counts as a year), and applies higher-pension options where approved. Check your service history on the official UAN portal at epfindia.gov.in, and never share your UAN password or OTP with anyone who calls about your pension."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>EPS Pension Calculator</h1>
+<p class="lead">Your EPF also builds a monthly pension under the <b>Employees' Pension Scheme (EPS)</b>: <b>pension = pensionable salary × service ÷ 70</b>. Enter your average EPF wage of the last 60 months and your years of service to see your pension at 58 — and what starting early or waiting does to it. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="salary">Pensionable salary (₹/month) — average basic + DA of last 60 months</label>
+<input id="salary" type="number" min="0" step="500" value="15000" inputmode="numeric">
+<label for="ceiling">Wage ceiling that applies to that average</label>
+<select id="ceiling">
+<option value="15000" selected>₹15,000 — service up to 16 Sep 2026</option>
+<option value="25000">₹25,000 — from 17 Sep 2026</option>
+<option value="6500">₹6,500 — service up to Aug 2014</option>
+<option value="0">No cap — higher pension on actual salary approved</option>
+</select>
+<label for="service">Years of EPS service (all jobs, PF transferred)</label>
+<input id="service" type="number" min="0" max="45" step="0.5" value="25" inputmode="decimal">
+<label for="startAge">Pension starts at age (50–60, full pension at 58)</label>
+<input id="startAge" type="number" min="50" max="60" step="1" value="58" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: ₹25,000 salary, 30 years</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Scam warning: EPFO never asks for your UAN password or OTP on a call. Check service history only on epfindia.gov.in.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Monthly pension</span><b id="pension">—</b></div>
+<div class="row"><span>Pensionable salary counted</span><b id="countedSalary">—</b></div>
+<div class="row"><span>Service counted (incl. bonus years)</span><b id="countedService">—</b></div>
+<div class="row"><span>Pension at 58 (full)</span><b id="at58">—</b></div>
+<div class="row"><span>If started at 50 (early)</span><b id="at50">—</b></div>
+<div class="row"><span>If deferred to 60</span><b id="at60">—</b></div>
+<div class="row"><span>Yearly pension at your start age</span><b id="yearly">—</b></div>
+<p class="note">Estimate from the scheme formula. EPFO counts salary pro rata across each wage-ceiling period, rounds service (6+ months = 1 year) and applies approved higher-pension options, so the sanctioned figure can differ. Not financial advice.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/epf-calculator/">EPF Calculator</a><a href="/tools/nps-calculator/">NPS Calculator</a><a href="/tools/atal-pension-yojana-calculator/">Atal Pension Yojana Calculator</a><a href="/tools/retirement-calculator/">Retirement Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+function inr(n){return "₹"+Math.round(n).toLocaleString("en-IN");}
+function pensionAt(salary,service,age){
+  var counted=service+((service>=20&&age>=58)?2:0);
+  if(counted>35)counted=35;
+  var p=Math.max(salary*counted/70,1000);
+  if(age<58)p=p*(1-0.04*(58-age));
+  else if(age>58)p=p*(1+0.04*(age-58));
+  return {pension:p,counted:counted};
+}
+function clear(msg){
+  ["pension","countedSalary","countedService","at58","at50","at60","yearly"].forEach(function(id){el(id).textContent="—";});
+  summary="";el("status").textContent=msg;
+}
+function calc(){
+  var salary=parseFloat(el("salary").value),ceiling=parseFloat(el("ceiling").value),
+      service=parseFloat(el("service").value),age=parseInt(el("startAge").value,10);
+  if(!(salary>0)||isNaN(service)||service<=0||service>45||isNaN(age)||age<50||age>60){
+    clear("Enter your pensionable salary, years of EPS service, and a start age between 50 and 60.");return;}
+  var countedSalary=ceiling>0?Math.min(salary,ceiling):salary;
+  if(service<10){
+    clear("Under 10 years of EPS service there is no monthly pension — only a withdrawal benefit under the scheme rules. If you may return to an EPF job, keeping the account and transferring service usually preserves the pension option. Confirm on epfindia.gov.in.");
+    return;}
+  var main=pensionAt(countedSalary,service,age);
+  var p58=pensionAt(countedSalary,service,58),p50=pensionAt(countedSalary,service,50),p60=pensionAt(countedSalary,service,60);
+  el("pension").textContent=inr(main.pension)+" / month";
+  el("countedSalary").textContent=inr(countedSalary)+(ceiling>0&&salary>ceiling?" (capped)":"");
+  el("countedService").textContent=main.counted+" years"+(service>=20&&age>=58?" (incl. 2 bonus)":"");
+  el("at58").textContent=inr(p58.pension)+" / month";
+  el("at50").textContent=inr(p50.pension)+" / month";
+  el("at60").textContent=inr(p60.pension)+" / month";
+  el("yearly").textContent=inr(main.pension*12);
+  el("status").textContent=age<58?"Starting at "+age+" cuts the pension by "+((58-age)*4)+"% for life versus waiting till 58.":
+    age>58?"Deferring to "+age+" raises the pension by "+((age-58)*4)+"% versus starting at 58.":
+    "Full pension at 58. Starting at 50 would cut it to "+inr(p50.pension)+"; deferring to 60 raises it to "+inr(p60.pension)+".";
+  summary=["CyberShield EPS Pension Calculator",
+    "Pensionable salary counted: "+inr(countedSalary)+" | Service: "+service+" years (counted "+main.counted+")",
+    "Monthly pension from age "+age+": "+inr(main.pension),
+    "At 58: "+inr(p58.pension)+" | Early at 50: "+inr(p50.pension)+" | Deferred to 60: "+inr(p60.pension),
+    "Formula: salary x service / 70, 2 bonus years at 20+ years from 58, minimum Rs 1,000, 4% per year early cut / deferral rise.",
+    "Estimate only. EPFO counts each wage-ceiling period pro rata; verify service on epfindia.gov.in. Never share UAN password/OTP.",
+    "Calculate free: https://cybershield-tools.pages.dev/tools/eps-pension-calculator/"].join("\n");
+}
+["salary","ceiling","service","startAge"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("salary").value="25000";el("ceiling").value="25000";el("service").value="30";el("startAge").value="58";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="eps-pension.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

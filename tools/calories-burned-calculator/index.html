@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calories Burned Calculator — Walking, Running, Cycling & Yoga | CyberShield Tools</title>
+<meta name="description" content="Free calories burned calculator. Enter your weight, activity and minutes to estimate calories burned walking, running, cycling, swimming, yoga and more, using MET values. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/calories-burned-calculator/">
+<meta property="og:title" content="Calories Burned Calculator — By Activity"><meta property="og:description" content="Estimate calories burned by activity, weight and duration with standard MET values, plus per-hour and weekly totals. Free, private, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/calories-burned-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Calories Burned Calculator","url":"https://cybershield-tools.pages.dev/tools/calories-burned-calculator/","description":"Free calories burned calculator: estimate energy burned by activity, body weight and duration using MET values, with per-hour and weekly totals.","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Calories Burned Calculator","item":"https://cybershield-tools.pages.dev/tools/calories-burned-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are calories burned calculated?","acceptedAnswer":{"@type":"Answer","text":"Each activity has a MET value (metabolic equivalent of task) from standard activity tables. Calories per minute = MET x 3.5 x body weight in kg / 200. Multiply by minutes for the session total. It is an estimate: fitness, pace, terrain, temperature and how hard you actually work all change the real number."}},{"@type":"Question","name":"Which burns more, walking or running?","acceptedAnswer":{"@type":"Answer","text":"Per minute, running burns roughly twice as much as brisk walking because its MET value is about double. Per kilometre the gap is smaller. The best activity is the one you can repeat most days without injury, so total weekly minutes usually matter more than intensity alone."}},{"@type":"Question","name":"Do fitness watches measure calories burned accurately?","acceptedAnswer":{"@type":"Answer","text":"Watches estimate from heart rate, movement and the weight you entered; studies commonly find sizeable error for calorie burn even when step and heart-rate readings are good. Use any number, including this calculator, as a rough guide for trends rather than an exact account to eat back."}},{"@type":"Question","name":"How do I avoid weight-loss product scams?","acceptedAnswer":{"@type":"Answer","text":"Be careful with detox teas, fat burners and plans promising many kilos in days, especially when payment is advance UPI to a personal number. Results that fast are commonly overclaimed and products can contain undeclared ingredients. A modest calorie deficit, enough protein, sleep and daily activity is the safer route; see a doctor or qualified dietitian for personal advice."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<style>select{width:100%;min-height:48px;padding:12px;border-radius:10px;font-size:16px;margin:6px 0 14px}</style>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Calories Burned Calculator — By Activity</h1>
+<p class="lead">Enter your <b>weight</b>, pick an <b>activity</b> and <b>minutes</b> to estimate <b>calories burned</b> using standard <b>MET values</b>, plus per-hour and weekly totals. Free, no sign-up, nothing leaves your phone.</p>
+<div class="grid">
+<section class="card">
+<label for="weight">Your weight (kg)</label><input id="weight" type="number" min="20" max="300" step="0.5" value="70" inputmode="decimal">
+<label for="activity">Activity</label><select id="activity">
+<option value="2.5|Yoga (gentle)">Yoga (gentle)</option>
+<option value="3.3|Household cleaning">Household cleaning</option>
+<option value="3.5|Walking (moderate pace)">Walking (moderate pace)</option>
+<option value="3.5|Weight training (general)">Weight training (general)</option>
+<option value="4.3|Brisk walking" selected>Brisk walking</option>
+<option value="4.8|Cricket">Cricket</option>
+<option value="5.5|Badminton">Badminton</option>
+<option value="6.0|Weight training (vigorous)">Weight training (vigorous)</option>
+<option value="7.3|Aerobic dancing">Aerobic dancing</option>
+<option value="8.0|Cycling (moderate)">Cycling (moderate)</option>
+<option value="8.3|Running (about 8 km/h)">Running (about 8 km/h)</option>
+<option value="8.3|Swimming laps (moderate)">Swimming laps (moderate)</option>
+<option value="9.0|Stair climbing">Stair climbing</option>
+<option value="9.8|Running (about 10 km/h)">Running (about 10 km/h)</option>
+</select>
+<label for="minutes">Duration (minutes)</label><input id="minutes" type="number" min="1" max="1440" step="1" value="30" inputmode="numeric">
+<label for="sessions">Sessions per week</label><input id="sessions" type="number" min="1" max="21" step="1" value="5" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: 80 kg running 45 min</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">An estimate from standard MET tables — pace, terrain and effort change the real burn.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Calories burned (session)</span><b id="totalOut">—</b></div>
+<div class="row"><span>Per hour at this pace</span><b id="hourOut">—</b></div>
+<div class="row"><span>Per minute</span><b id="minOut">—</b></div>
+<div class="row"><span>Weekly total (your sessions)</span><b id="weekOut">—</b></div>
+<div class="row"><span>Activity intensity (MET)</span><b id="metOut">—</b></div>
+<p class="note">Do not eat back every estimated calorie — watches and calculators both overestimate for many people. Beware fat-burner and detox sellers asking advance UPI to a personal number.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/calorie-calculator/">Calorie Calculator</a><a href="/tools/protein-calculator/">Protein Calculator</a><a href="/tools/running-pace-calculator/">Running Pace Calculator</a><a href="/tools/heart-rate-zone-calculator/">Heart Rate Zone Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+var OUTS=["totalOut","hourOut","minOut","weekOut","metOut"];
+function clear(msg){OUTS.forEach(function(id){el(id).textContent="—";});summary="";el("status").textContent=msg;}
+function kcal(v){return Math.round(v).toLocaleString("en-IN")+" kcal";}
+function calc(){
+  var w=parseFloat(el("weight").value);
+  var parts=String(el("activity").value).split("|");
+  var met=parseFloat(parts[0]);var name=parts[1]||"Activity";
+  var mins=parseFloat(el("minutes").value);
+  var sess=parseFloat(el("sessions").value);
+  if(!(w>=20&&w<=300)){clear("Enter a weight between 20 and 300 kg.");return;}
+  if(!(met>0)){clear("Pick an activity.");return;}
+  if(!(mins>=1&&mins<=1440)){clear("Enter a duration between 1 and 1440 minutes.");return;}
+  if(!(sess>=1&&sess<=21)||Math.floor(sess)!==sess){clear("Enter whole sessions per week between 1 and 21.");return;}
+  var perMin=met*3.5*w/200;
+  var total=perMin*mins;
+  el("totalOut").textContent=kcal(total);
+  el("hourOut").textContent=kcal(perMin*60);
+  el("minOut").textContent=perMin.toFixed(1)+" kcal";
+  el("weekOut").textContent=kcal(total*sess);
+  el("metOut").textContent=met.toFixed(1)+" MET";
+  var msg=name+" for "+mins+" minutes at "+w+" kg burns about "+kcal(total)+" ("+kcal(perMin*60)+" per hour). At "+sess+" sessions a week that is about "+kcal(total*sess)+" weekly. Estimate only — pace, terrain and effort change the real burn.";
+  el("status").textContent=msg;
+  summary=["CyberShield Calories Burned Calculator",msg,"Per minute: "+perMin.toFixed(1)+" kcal | Intensity: "+met.toFixed(1)+" MET","Formula: MET x 3.5 x weight kg / 200 x minutes. Estimate only, not medical advice.","Calculate free: https://cybershield-tools.pages.dev/tools/calories-burned-calculator/"].join("\n");
+}
+["weight","activity","minutes","sessions"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("weight").value="80";el("activity").value="8.3|Running (about 8 km/h)";el("minutes").value="45";el("sessions").value="3";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="calories-burned.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

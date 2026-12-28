@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debt Payoff Calculator — Avalanche vs Snowball | CyberShield Tools</title>
+<meta name="description" content="Free debt payoff calculator for India. Enter up to 3 debts, interest rates, minimum payments and extra monthly amount to compare avalanche vs snowball payoff time and interest. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/">
+<meta property="og:title" content="Debt Payoff Calculator — Avalanche vs Snowball"><meta property="og:description" content="Which debt should you clear first? Compare highest-interest-first and smallest-balance-first payoff plans. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Debt Payoff Calculator","url":"https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/","description":"Free debt payoff calculator comparing avalanche and snowball methods for up to three debts, with payoff time, total interest and payoff order.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Debt Payoff Calculator","item":"https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the avalanche method?","acceptedAnswer":{"@type":"Answer","text":"Pay the minimum on every debt, then put all extra money towards the debt with the highest interest rate. Once it clears, roll its whole payment into the next highest rate. Avalanche usually costs the least total interest, so it is the cheapest way out of debt on paper."}},{"@type":"Question","name":"What is the snowball method?","acceptedAnswer":{"@type":"Answer","text":"Pay the minimum on every debt, then put all extra money towards the smallest balance first, whatever its rate. Clearing a whole debt quickly can keep motivation up, but it may cost more interest than avalanche. This calculator shows both so you can see the real price of the quicker win."}},{"@type":"Question","name":"How much extra should I pay each month?","acceptedAnswer":{"@type":"Answer","text":"Any extra amount above the minimums shortens the payoff, and the effect is biggest on high-interest card debt. Try the extra amount you can truly afford every month, then test a slightly higher figure to see how many months and how much interest it saves. Keep a small emergency fund first so a surprise expense does not go back on a card."}},{"@type":"Question","name":"Is this payoff estimate exact?","acceptedAnswer":{"@type":"Answer","text":"No. It assumes fixed interest rates, interest charged monthly on the balance, and the same total payment every month until the debts clear. Real cards charge daily interest, rates can change, and fees, GST on interest and late charges are not included. Use it to compare plans, not as a bank statement. Beware anyone promising to wipe your debt for an upfront fee; that is a common scam."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Debt Payoff Calculator</h1>
+<p class="lead">Which debt should you clear first? Enter up to <b>3 debts</b> with interest rates and minimum payments, plus any extra you can pay monthly — compare <b>avalanche</b> (highest interest first) vs <b>snowball</b> (smallest balance first). Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="name1">Debt 1 name</label><input id="name1" type="text" value="Credit card A">
+<label for="bal1">Debt 1 balance (₹)</label><input id="bal1" type="number" min="0" step="1000" value="80000" inputmode="numeric">
+<label for="apr1">Debt 1 interest rate (% per year)</label><input id="apr1" type="number" min="0" step="0.1" value="42" inputmode="decimal">
+<label for="min1">Debt 1 minimum payment (₹/month)</label><input id="min1" type="number" min="0" step="100" value="4000" inputmode="numeric">
+<label for="name2">Debt 2 name</label><input id="name2" type="text" value="Personal loan">
+<label for="bal2">Debt 2 balance (₹)</label><input id="bal2" type="number" min="0" step="1000" value="200000" inputmode="numeric">
+<label for="apr2">Debt 2 interest rate (% per year)</label><input id="apr2" type="number" min="0" step="0.1" value="14" inputmode="decimal">
+<label for="min2">Debt 2 minimum payment (₹/month)</label><input id="min2" type="number" min="0" step="100" value="6000" inputmode="numeric">
+<label for="name3">Debt 3 name (leave balance 0 if none)</label><input id="name3" type="text" value="Credit card B">
+<label for="bal3">Debt 3 balance (₹)</label><input id="bal3" type="number" min="0" step="1000" value="30000" inputmode="numeric">
+<label for="apr3">Debt 3 interest rate (% per year)</label><input id="apr3" type="number" min="0" step="0.1" value="36" inputmode="decimal">
+<label for="min3">Debt 3 minimum payment (₹/month)</label><input id="min3" type="number" min="0" step="100" value="2000" inputmode="numeric">
+<label for="extra">Extra payment every month (₹, above minimums)</label><input id="extra" type="number" min="0" step="500" value="5000" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: 2 debts, ₹3,000 extra</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Minimums are paid on every debt first; the extra goes to one target debt, then rolls into the next.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Avalanche: debt-free in</span><b id="avMonths">—</b></div>
+<div class="row"><span>Avalanche total interest</span><b id="avInterest">—</b></div>
+<div class="row"><span>Avalanche payoff order</span><b id="avOrder">—</b></div>
+<div class="row win"><span>Snowball: debt-free in</span><b id="snMonths">—</b></div>
+<div class="row"><span>Snowball total interest</span><b id="snInterest">—</b></div>
+<div class="row"><span>Snowball payoff order</span><b id="snOrder">—</b></div>
+<div class="row"><span>Total debt today</span><b id="totalDebt">—</b></div>
+<div class="row"><span>Total paid every month</span><b id="monthly">—</b></div>
+<p class="note">Estimate only: fixed rates, monthly interest, no fees or GST on interest. Real card interest is charged daily, so actual figures differ. Beware "debt wipe" offers asking an upfront fee — a common scam.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/credit-card-interest-calculator/">Credit Card Interest Calculator</a><a href="/tools/emergency-fund-calculator/">Emergency Fund Calculator</a><a href="/tools/emi-calculator/">EMI Calculator</a><a href="/tools/loan-calculator/">Loan Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+function inr(n){return (n<0?"-₹":"₹")+Math.round(Math.abs(n)).toLocaleString("en-IN");}
+function monthsText(m){var y=Math.floor(m/12),r=m%12;return m+" months"+(y?" ("+y+" yr"+(r?" "+r+" mo":"")+")":"");}
+function clear(msg){
+  ["avMonths","avInterest","avOrder","snMonths","snInterest","snOrder","totalDebt","monthly"].forEach(function(id){el(id).textContent="—";});
+  summary="";el("status").textContent=msg;
+}
+function simulate(debts,extra,method){
+  var ds=debts.map(function(d){return {name:d.name,b:d.bal,apr:d.apr,min:d.min,paid:null};});
+  var totalInterest=0;
+  for(var month=1;month<=600;month++){
+    if(ds.every(function(d){return d.b<=0.005;})){
+      return {months:month-1,interest:totalInterest,order:ds.slice().sort(function(a,b){return a.paid-b.paid;}).map(function(d){return d.name;}).join(" → ")};
+    }
+    var budget=extra+ds.reduce(function(s,d){return s+(d.b>0?d.min:0);},0);
+    ds.forEach(function(d){if(d.b>0){var i=d.b*d.apr/1200;d.b+=i;totalInterest+=i;}});
+    var remaining=budget;
+    ds.forEach(function(d){
+      if(d.b>0&&remaining>0){var pay=Math.min(d.min,d.b,remaining);d.b-=pay;remaining-=pay;
+        if(d.b<=0.005){d.b=0;d.paid=month;}}
+    });
+    while(remaining>0.005){
+      var active=ds.filter(function(d){return d.b>0.005;});
+      if(!active.length)break;
+      var target=active[0];
+      active.forEach(function(d){
+        if(method==="avalanche"&&d.apr>target.apr)target=d;
+        if(method==="snowball"&&d.b<target.b)target=d;
+      });
+      var pay2=Math.min(target.b,remaining);target.b-=pay2;remaining-=pay2;
+      if(target.b<=0.005){target.b=0;target.paid=month;}
+    }
+  }
+  return null;
+}
+function calc(){
+  var debts=[];
+  for(var i=1;i<=3;i++){
+    var bal=parseFloat(el("bal"+i).value),apr=parseFloat(el("apr"+i).value),min=parseFloat(el("min"+i).value);
+    var name=(el("name"+i).value||("Debt "+i)).trim()||("Debt "+i);
+    if(bal>0){
+      if(!(apr>=0)||apr>200||!(min>0)){clear("Debt "+i+": enter an interest rate between 0 and 200% and a minimum payment above zero.");return;}
+      debts.push({name:name,bal:bal,apr:apr,min:min});
+    }
+  }
+  var extra=parseFloat(el("extra").value);
+  if(!debts.length){clear("Enter at least one debt balance above zero.");return;}
+  if(!(extra>=0)){clear("Extra monthly payment cannot be negative. Enter 0 if you can only pay the minimums.");return;}
+  var av=simulate(debts,extra,"avalanche"),sn=simulate(debts,extra,"snowball");
+  var totalDebt=debts.reduce(function(s,d){return s+d.bal;},0);
+  var monthly=extra+debts.reduce(function(s,d){return s+d.min;},0);
+  el("totalDebt").textContent=inr(totalDebt);
+  el("monthly").textContent=inr(monthly);
+  if(!av||!sn){
+    ["avMonths","avInterest","avOrder","snMonths","snInterest","snOrder"].forEach(function(id){el(id).textContent="—";});
+    summary="";
+    el("status").textContent="At "+inr(monthly)+" a month these debts do not clear within 50 years — the payments barely cover the interest. Raise the extra amount, or talk to your lender about restructuring before missing payments.";
+    return;
+  }
+  el("avMonths").textContent=monthsText(av.months);
+  el("avInterest").textContent=inr(av.interest);
+  el("avOrder").textContent=av.order;
+  el("snMonths").textContent=monthsText(sn.months);
+  el("snInterest").textContent=inr(sn.interest);
+  el("snOrder").textContent=sn.order;
+  var saving=sn.interest-av.interest;
+  el("status").textContent=saving>1
+    ? "Avalanche saves about "+inr(saving)+" in interest"+(av.months<sn.months?" and clears "+(sn.months-av.months)+" month(s) sooner":"")+". Snowball clears "+sn.order.split(" → ")[0]+" first if a quick win keeps you going — that motivation costs about "+inr(saving)+"."
+    : "Both methods cost about the same here, so pick the order you will actually stick to.";
+  summary=["CyberShield Debt Payoff Calculator",
+    debts.map(function(d){return d.name+": "+inr(d.bal)+" at "+d.apr+"%/yr, minimum "+inr(d.min)+"/month";}).join("\n"),
+    "Extra every month: "+inr(extra)+" | Total paid monthly: "+inr(monthly),
+    "Avalanche (highest interest first): debt-free in "+monthsText(av.months)+", interest "+inr(av.interest)+", order "+av.order,
+    "Snowball (smallest balance first): debt-free in "+monthsText(sn.months)+", interest "+inr(sn.interest)+", order "+sn.order,
+    "Estimate only: fixed rates, monthly interest, no fees/GST. Beware upfront-fee debt-wipe scams.",
+    "Calculate free: https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/"].join("\n");
+}
+["name1","bal1","apr1","min1","name2","bal2","apr2","min2","name3","bal3","apr3","min3","extra"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("name1").value="Credit card";el("bal1").value="50000";el("apr1").value="36";el("min1").value="2500";
+  el("name2").value="Personal loan";el("bal2").value="100000";el("apr2").value="12";el("min2").value="4000";
+  el("name3").value="";el("bal3").value="0";el("apr3").value="0";el("min3").value="0";
+  el("extra").value="3000";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="debt-payoff-plan.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

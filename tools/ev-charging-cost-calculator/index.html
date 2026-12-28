@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EV Charging Cost Calculator — Units, Time &amp; Cost per km | CyberShield Tools</title>
+<meta name="description" content="Free EV charging cost calculator for electric cars and scooters in India. Enter battery size, charge %, charger power and price per unit to get units used, charging time, total cost and cost per km.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/">
+<meta property="og:title" content="EV Charging Cost Calculator — Units, Time &amp; Cost per km"><meta property="og:description" content="How many units, how much time and how many rupees to charge your EV car or scooter? Free calculator with charging losses, range added and cost per km."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield EV Charging Cost Calculator","url":"https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/","description":"Free EV charging cost calculator: units drawn, charging time, total cost, range added and cost per km for electric cars and scooters.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"EV Charging Cost Calculator","item":"https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many units does it take to charge an EV?","acceptedAnswer":{"@type":"Answer","text":"Energy into the battery = battery capacity in kWh x (target % - current %) / 100. The meter units drawn are a little higher because charging is not 100 percent efficient: units drawn = energy into battery divided by efficiency. For example a 40 kWh car charged from 20 to 80 percent takes 24 kWh into the battery and about 26.7 units from the meter at 90 percent efficiency."}},{"@type":"Question","name":"How long does EV charging take?","acceptedAnswer":{"@type":"Answer","text":"Approximate time = units drawn divided by charger power in kW. A 7 kW home charger adding 26.7 units takes about 3.8 hours. Real charging slows down above roughly 80 percent to protect the battery, so the last 20 percent on a fast charger takes much longer than the same energy lower down."}},{"@type":"Question","name":"Is home charging cheaper than public fast charging?","acceptedAnswer":{"@type":"Answer","text":"Usually yes. Home electricity in India is commonly billed per unit at your household slab rate, while public DC fast chargers charge a higher per-unit price for speed and infrastructure. Enter the price you actually pay per unit, including any session or parking fee spread over the units, for an honest comparison."}},{"@type":"Question","name":"How do I avoid EV charging payment scams?","acceptedAnswer":{"@type":"Answer","text":"Use only the charging network official app or the QR printed by the operator on the charger, and check the payee name before paying. Fraudsters paste fake QR stickers over real ones and send links to lookalike apps asking for advance UPI payment or card details. A genuine charger never needs your UPI PIN to receive a refund."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>EV Charging Cost Calculator</h1>
+<p class="lead">Enter your <b>battery size</b>, <b>current and target charge %</b>, <b>charger power</b> and <b>price per unit</b> to get <b>units drawn</b>, <b>charging time</b>, <b>total cost</b>, range added and <b>cost per km</b> for an electric car or scooter. Free, no sign-up, nothing leaves your phone.</p>
+<div class="grid">
+<section class="card">
+<label for="capacity">Battery capacity (kWh)</label><input id="capacity" type="number" min="0.5" max="200" step="0.1" value="40" inputmode="decimal">
+<label for="current">Current charge (%)</label><input id="current" type="number" min="0" max="99" step="1" value="20" inputmode="numeric">
+<label for="target">Target charge (%)</label><input id="target" type="number" min="1" max="100" step="1" value="80" inputmode="numeric">
+<label for="charger">Charger power (kW)</label><input id="charger" type="number" min="0.1" max="350" step="0.1" value="7" inputmode="decimal">
+<label for="price">Price you pay (₹ per unit / kWh)</label><input id="price" type="number" min="1" max="100" step="0.01" value="8" inputmode="decimal">
+<label for="efficiency">Charging efficiency (%)</label><input id="efficiency" type="number" min="50" max="100" step="1" value="90" inputmode="numeric">
+<label for="range">Full-charge range (km, optional)</label><input id="range" type="number" min="0" max="1000" step="1" value="320" inputmode="numeric">
+<label for="monthly">Distance you drive per month (km, optional)</label><input id="monthly" type="number" min="0" max="100000" step="1" value="1000" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: e-scooter 3 kWh</button>
+<button type="button" class="btn alt" id="dlBtn">Download summary</button></div>
+<p id="status" class="note" role="status">Home charging is usually billed at your household per-unit slab; public fast chargers cost more per unit. Enter the price you actually pay.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Charging cost</span><b id="costOut">—</b></div>
+<div class="row"><span>Units drawn from meter</span><b id="unitsOut">—</b></div>
+<div class="row"><span>Energy into battery</span><b id="energyOut">—</b></div>
+<div class="row"><span>Approx. charging time</span><b id="timeOut">—</b></div>
+<div class="row"><span>Range added</span><b id="rangeOut">—</b></div>
+<div class="row"><span>Cost per km</span><b id="costKmOut">—</b></div>
+<div class="row"><span>Monthly charging cost</span><b id="monthlyOut">—</b></div>
+<p class="note">Charging slows above about 80%, so real time to 100% is longer than this estimate. Pay only through the operator official app or its own QR — fake QR stickers on chargers are a known scam.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/mileage-calculator/">Mileage Calculator</a><a href="/tools/fuel-cost-calculator/">Fuel Cost Calculator</a><a href="/tools/electricity-cost-calculator/">Electricity Cost Calculator</a><a href="/tools/unit-converter/">Unit Converter</a><a href="/tools/solar-panel-calculator/">Solar Panel Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+var OUTS=["costOut","unitsOut","energyOut","timeOut","rangeOut","costKmOut","monthlyOut"];
+function clear(msg){OUTS.forEach(function(id){el(id).textContent="—";});summary="";el("status").textContent=msg;}
+function rs(v){return "₹"+Math.round(v).toLocaleString("en-IN");}
+function calc(){
+  var cap=parseFloat(el("capacity").value);
+  var cur=parseFloat(el("current").value);
+  var tgt=parseFloat(el("target").value);
+  var kw=parseFloat(el("charger").value);
+  var price=parseFloat(el("price").value);
+  var eff=parseFloat(el("efficiency").value);
+  var range=parseFloat(el("range").value);
+  var monthly=parseFloat(el("monthly").value);
+  if(!(cap>=0.5&&cap<=200)){clear("Enter battery capacity between 0.5 and 200 kWh.");return;}
+  if(!(cur>=0&&cur<=99)){clear("Current charge must be between 0 and 99%.");return;}
+  if(!(tgt>cur&&tgt<=100)){clear("Target charge must be above the current charge and at most 100%.");return;}
+  if(!(kw>=0.1&&kw<=350)){clear("Enter charger power between 0.1 and 350 kW.");return;}
+  if(!(price>=1&&price<=100)){clear("Enter the price you pay, between ₹1 and ₹100 per unit.");return;}
+  if(!(eff>=50&&eff<=100)){clear("Charging efficiency must be between 50 and 100%.");return;}
+  if(isNaN(range))range=0;
+  if(isNaN(monthly))monthly=0;
+  if(range<0||range>1000){clear("Full-charge range must be between 0 and 1,000 km, or leave it blank.");return;}
+  if(monthly<0||monthly>100000){clear("Monthly distance must be between 0 and 100,000 km, or leave it blank.");return;}
+  var energy=cap*(tgt-cur)/100;
+  var units=energy/(eff/100);
+  var cost=units*price;
+  var hours=units/kw;
+  var h=Math.floor(hours), m=Math.round((hours-h)*60);
+  if(m===60){h+=1;m=0;}
+  var timeText=(h>0?h+" hr ":"")+m+" min";
+  el("costOut").textContent=rs(cost);
+  el("unitsOut").textContent=units.toFixed(2)+" units";
+  el("energyOut").textContent=energy.toFixed(2)+" kWh";
+  el("timeOut").textContent=timeText;
+  var rangeText="—", costKmText="—", monthlyText="—", costKm=0;
+  if(range>0){
+    var added=range*(tgt-cur)/100;
+    rangeText=Math.round(added)+" km";
+    costKm=cost/added;
+    costKmText="₹"+costKm.toFixed(2)+" / km";
+    if(monthly>0)monthlyText=rs(costKm*monthly);
+  }
+  el("rangeOut").textContent=rangeText;
+  el("costKmOut").textContent=costKmText;
+  el("monthlyOut").textContent=monthlyText;
+  var msg="Charging a "+cap+" kWh battery from "+cur+"% to "+tgt+"% puts "+energy.toFixed(2)+" kWh into the battery, draws "+units.toFixed(2)+" units at "+eff+"% efficiency and costs "+rs(cost)+" at ₹"+price+" per unit. On a "+kw+" kW charger that is about "+timeText+(range>0?", adding about "+rangeText+" at "+costKmText+".":".");
+  el("status").textContent=msg;
+  summary=["CyberShield EV Charging Cost Calculator",msg,"Monthly charging cost: "+monthlyText,"Charging slows above about 80%, so time to 100% is longer than this estimate.","Calculate free: https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/"].join("\n");
+}
+["capacity","current","target","charger","price","efficiency","range","monthly"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("capacity").value="3";el("current").value="20";el("target").value="100";el("charger").value="1";el("price").value="8";el("efficiency").value="85";el("range").value="90";el("monthly").value="600";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your summary.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="ev-charging-cost.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Summary download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

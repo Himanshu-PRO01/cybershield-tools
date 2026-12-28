@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budget Calculator — 50/30/20 Monthly Budget Planner | CyberShield Tools</title>
+<meta name="description" content="Free monthly budget calculator for India. Enter take-home pay and your needs, wants and savings to check the 50/30/20 rule, see each gap in rupees and download your plan. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/budget-calculator/">
+<meta property="og:title" content="Budget Calculator — 50/30/20 Monthly Budget Planner"><meta property="og:description" content="Split take-home pay into needs, wants and savings, compare with what you actually spend, and see the gap in rupees. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/budget-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Budget Calculator","url":"https://cybershield-tools.pages.dev/tools/budget-calculator/","description":"Free monthly budget calculator using the 50/30/20 rule: needs, wants and savings targets, actual spending gaps and unassigned money.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Budget Calculator","item":"https://cybershield-tools.pages.dev/tools/budget-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the 50/30/20 budget rule?","acceptedAnswer":{"@type":"Answer","text":"Split take-home pay into about 50% needs (rent, groceries, bills, transport, insurance, minimum EMI payments), 30% wants (eating out, shopping, subscriptions, travel) and 20% savings and extra debt repayment (emergency fund, SIP, PPF, RD). It is a starting point, not a law: in a costly city 60/20/20 may be realistic, and this calculator lets you pick that too."}},{"@type":"Question","name":"Should I use CTC or take-home pay?","acceptedAnswer":{"@type":"Answer","text":"Use take-home pay, the amount that actually reaches your bank account after tax, PF and other deductions. Budgeting on CTC overstates what you can spend. If you only know your CTC, work out the in-hand figure first with the CTC to in-hand salary calculator."}},{"@type":"Question","name":"What if my needs are more than 50%?","acceptedAnswer":{"@type":"Answer","text":"That is common when rent or an EMI is large. Protect the savings share first and take the difference from wants, for example 60/20/20, while you work on the big fixed cost. The calculator shows the exact rupee gap so you can see which bucket has to give."}},{"@type":"Question","name":"Is this financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning aid that applies a popular rule of thumb to numbers you enter. Your rent, debts, family duties and goals may need a different split. Nothing you type is uploaded or stored. Beware budget or investment apps promising guaranteed returns for a fee; that is a common scam."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Budget Calculator (50/30/20)</h1>
+<p class="lead">Enter your <b>take-home pay</b> and what you actually spend each month — see the <b>needs / wants / savings</b> targets, each gap in rupees, and money still unassigned. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="income">Monthly take-home pay (₹, after tax and PF)</label><input id="income" type="number" min="0" step="1000" value="60000" inputmode="numeric">
+<label for="rule">Budget rule</label><select id="rule"><option value="50,30,20" selected>50/30/20 — balanced</option><option value="60,20,20">60/20/20 — high rent city</option><option value="70,20,10">70/20/10 — tight month</option></select>
+<label for="rent">Needs: rent or home-loan EMI (₹)</label><input id="rent" type="number" min="0" step="500" value="16000" inputmode="numeric">
+<label for="groceries">Needs: groceries and household (₹)</label><input id="groceries" type="number" min="0" step="500" value="9000" inputmode="numeric">
+<label for="bills">Needs: bills, transport, insurance (₹)</label><input id="bills" type="number" min="0" step="500" value="4000" inputmode="numeric">
+<label for="emi">Needs: other EMI and minimum payments (₹)</label><input id="emi" type="number" min="0" step="500" value="3000" inputmode="numeric">
+<label for="dining">Wants: eating out and entertainment (₹)</label><input id="dining" type="number" min="0" step="500" value="5000" inputmode="numeric">
+<label for="shopping">Wants: shopping and travel (₹)</label><input id="shopping" type="number" min="0" step="500" value="6000" inputmode="numeric">
+<label for="subs">Wants: subscriptions and hobbies (₹)</label><input id="subs" type="number" min="0" step="100" value="1000" inputmode="numeric">
+<label for="travel">Wants: other lifestyle spending (₹)</label><input id="travel" type="number" min="0" step="500" value="2000" inputmode="numeric">
+<label for="savings">Savings and investments (₹, SIP/PPF/RD/emergency fund)</label><input id="savings" type="number" min="0" step="500" value="10000" inputmode="numeric">
+<div><button type="button" class="btn" id="calcBtn">Calculate</button>
+<button type="button" class="btn alt" id="exampleBtn">Example: ₹40,000 take-home</button>
+<button type="button" class="btn alt" id="dlBtn">Download budget plan</button></div>
+<p id="status" class="note" role="status">Yearly bills count monthly: divide by 12. Minimum loan payments are needs; extra repayment is savings.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Your result</h2>
+<div class="row win"><span>Needs target / actual</span><b id="needsOut">—</b></div>
+<div class="row"><span>Needs gap</span><b id="needsGap">—</b></div>
+<div class="row win"><span>Wants target / actual</span><b id="wantsOut">—</b></div>
+<div class="row"><span>Wants gap</span><b id="wantsGap">—</b></div>
+<div class="row win"><span>Savings target / actual</span><b id="savingsOut">—</b></div>
+<div class="row"><span>Savings gap</span><b id="savingsGap">—</b></div>
+<div class="row"><span>Your savings rate</span><b id="savingsRate">—</b></div>
+<div class="row"><span>Money unassigned</span><b id="unassigned">—</b></div>
+<p class="note">A rule of thumb, not financial advice. Protect savings first; if needs run high, take the difference from wants. Beware apps promising guaranteed returns for a fee.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/emergency-fund-calculator/">Emergency Fund Calculator</a><a href="/tools/savings-goal-calculator/">Savings Goal Calculator</a><a href="/tools/salary-calculator-ctc-to-in-hand/">CTC to In-Hand Salary</a><a href="/tools/debt-payoff-calculator/">Debt Payoff Calculator</a><a href="/tools/net-worth-calculator/">Net Worth Calculator</a><a href="/tools/calorie-calculator/">Calorie Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var summary="";
+function el(id){return document.getElementById(id);}
+function inr(n){return (n<0?"-₹":"₹")+Math.round(Math.abs(n)).toLocaleString("en-IN");}
+function num(id){var v=parseFloat(el(id).value);return isFinite(v)?v:NaN;}
+function clear(msg){
+  ["needsOut","needsGap","wantsOut","wantsGap","savingsOut","savingsGap","savingsRate","unassigned"].forEach(function(id){el(id).textContent="—";});
+  summary="";el("status").textContent=msg;
+}
+function calc(){
+  var income=num("income");
+  var ids=["rent","groceries","bills","emi","dining","shopping","subs","travel","savings"];
+  var vals={};
+  for(var i=0;i<ids.length;i++){vals[ids[i]]=num(ids[i]);}
+  if(!(income>0)){clear("Enter your monthly take-home pay above zero — the amount that reaches your bank, not CTC.");return;}
+  for(var j=0;j<ids.length;j++){
+    if(!(vals[ids[j]]>=0)){clear("Spending amounts cannot be negative. Enter 0 for anything you do not spend on.");return;}
+  }
+  var parts=el("rule").value.split(",").map(Number);
+  var needs=vals.rent+vals.groceries+vals.bills+vals.emi;
+  var wants=vals.dining+vals.shopping+vals.subs+vals.travel;
+  var savings=vals.savings;
+  var tNeeds=income*parts[0]/100,tWants=income*parts[1]/100,tSavings=income*parts[2]/100;
+  var unassigned=income-needs-wants-savings;
+  function pct(x){return (x/income*100).toFixed(1)+"%";}
+  function gapText(actual,target,invert){
+    var g=invert?actual-target:target-actual;
+    if(Math.abs(g)<1)return "On target";
+    return g>0?inr(g)+" of room":inr(-g)+" over";
+  }
+  el("needsOut").textContent=inr(tNeeds)+" / "+inr(needs)+" ("+pct(needs)+")";
+  el("needsGap").textContent=gapText(needs,tNeeds,false);
+  el("wantsOut").textContent=inr(tWants)+" / "+inr(wants)+" ("+pct(wants)+")";
+  el("wantsGap").textContent=gapText(wants,tWants,false);
+  el("savingsOut").textContent=inr(tSavings)+" / "+inr(savings)+" ("+pct(savings)+")";
+  el("savingsGap").textContent=savings>=tSavings?inr(savings-tSavings)+" above target":inr(tSavings-savings)+" short";
+  el("savingsRate").textContent=pct(savings);
+  el("unassigned").textContent=inr(unassigned);
+  var msg;
+  if(unassigned<-0.5)msg="You are planning to spend and save "+inr(-unassigned)+" more than you take home. Cut wants first, then look at the biggest need (usually rent or an EMI).";
+  else if(savings<tSavings-0.5)msg="Savings are "+inr(tSavings-savings)+" short of the "+parts[2]+"% target. Moving unassigned money ("+inr(Math.max(unassigned,0))+") to savings on salary day closes part of the gap.";
+  else if(needs>tNeeds+0.5)msg="Savings target met, but needs run "+inr(needs-tNeeds)+" over — that is rent/EMI pressure, not willpower. The 60/20/20 rule may fit better for now.";
+  else msg="Balanced budget: needs and wants inside target and savings at or above "+parts[2]+"%. Give the unassigned "+inr(Math.max(unassigned,0))+" a job before the month starts.";
+  el("status").textContent=msg;
+  summary=["CyberShield Budget Calculator ("+parts.join("/")+")",
+    "Take-home pay: "+inr(income)+"/month",
+    "Needs: target "+inr(tNeeds)+" | actual "+inr(needs)+" ("+pct(needs)+") | "+gapText(needs,tNeeds,false),
+    "Wants: target "+inr(tWants)+" | actual "+inr(wants)+" ("+pct(wants)+") | "+gapText(wants,tWants,false),
+    "Savings: target "+inr(tSavings)+" | actual "+inr(savings)+" ("+pct(savings)+")",
+    "Unassigned: "+inr(unassigned),
+    msg,
+    "A rule of thumb, not financial advice. Beware guaranteed-return scams.",
+    "Calculate free: https://cybershield-tools.pages.dev/tools/budget-calculator/"].join("\n");
+}
+["income","rule","rent","groceries","bills","emi","dining","shopping","subs","travel","savings"].forEach(function(id){el(id).addEventListener("input",calc);el(id).addEventListener("change",calc);});
+el("calcBtn").addEventListener("click",calc);
+el("exampleBtn").addEventListener("click",function(){
+  el("income").value="40000";el("rule").value="50,30,20";
+  el("rent").value="10000";el("groceries").value="5000";el("bills").value="3000";el("emi").value="0";
+  el("dining").value="3000";el("shopping").value="3000";el("subs").value="500";el("travel").value="1500";
+  el("savings").value="12000";calc();
+});
+el("dlBtn").addEventListener("click",function(){
+  if(!summary){el("status").textContent="Calculate first, then download your budget plan.";return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="monthly-budget-plan.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  el("status").textContent="Budget plan download started.";
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>

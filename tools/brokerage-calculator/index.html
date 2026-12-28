@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brokerage Calculator India — Delivery &amp; Intraday Charges | CyberShield Tools</title>
+<meta name="description" content="Free brokerage calculator for India: brokerage, STT, exchange charges, SEBI fee, stamp duty, GST and DP charge for delivery and intraday trades, with net profit and break-even. No sign-up.">
+<link rel="canonical" href="https://cybershield-tools.pages.dev/tools/brokerage-calculator/">
+<meta property="og:title" content="Brokerage Calculator India — Delivery &amp; Intraday Charges"><meta property="og:description" content="Brokerage, STT, GST, stamp duty and DP charge on a share trade, plus net profit and break-even move. Free, no sign-up."><meta property="og:type" content="website"><meta property="og:url" content="https://cybershield-tools.pages.dev/tools/brokerage-calculator/">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"CyberShield Brokerage Calculator","url":"https://cybershield-tools.pages.dev/tools/brokerage-calculator/","description":"Estimate brokerage, STT, exchange transaction charges, SEBI fee, stamp duty, GST and DP charge on an Indian equity delivery or intraday trade, with net profit or loss and the break-even move.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cybershield-tools.pages.dev/"},{"@type":"ListItem","position":2,"name":"Brokerage Calculator","item":"https://cybershield-tools.pages.dev/tools/brokerage-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What charges apply on a delivery share trade in India?","acceptedAnswer":{"@type":"Answer","text":"Besides brokerage (many discount brokers charge Rs 0 on delivery), you pay STT 0.1% on both buy and sell, exchange transaction charges about 0.00307% of turnover on NSE, SEBI fee Rs 10 per crore, stamp duty 0.015% on the buy side, 18% GST on brokerage plus exchange and SEBI fees, and a DP charge per scrip on the day you sell. Example on this page: 100 shares bought at Rs 500 and sold at Rs 520 with zero brokerage costs about Rs 129 in total charges, so a Rs 2,000 gross profit becomes about Rs 1,871 net."}},{"@type":"Question","name":"How are intraday charges different from delivery?","acceptedAnswer":{"@type":"Answer","text":"Intraday STT is lower — 0.025% on the sell side only — and stamp duty is 0.003% on the buy side, with no DP charge. Brokerage is usually charged though: a common discount-broker plan is 0.03% or Rs 20 per executed order, whichever is lower. Edit the brokerage percent and cap above to match your broker plan."}},{"@type":"Question","name":"Why does my contract note differ slightly from this estimate?","acceptedAnswer":{"@type":"Answer","text":"Brokers round some taxes to the nearest rupee, BSE charges differ slightly from NSE, DP charges vary by broker and depository, and rates change by government and exchange circulars. Treat this as a close estimate and check your broker charges page for the exact current rates. This tool is arithmetic only, not investment advice."}}]}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7f8;color:#241016;line-height:1.55}
+header{background:#fff;border-bottom:3px solid #7a1028;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header a{color:#7a1028;text-decoration:none;font-weight:800}.pill{margin-left:auto;background:#7a1028;color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;white-space:nowrap}
+.wrap{max-width:1060px;margin:auto;padding:18px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}.lead{color:#5b3a44;font-size:1.05rem;max-width:780px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #f3d3da;border-radius:16px;padding:18px;margin:14px 0}
+.btn{display:inline-block;background:#b91c1c;color:#fff;font-weight:800;padding:13px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;min-height:48px;margin:6px 6px 6px 0}
+.btn.alt{background:#fff;color:#7a1028;border:2px solid #7a1028}
+label{display:block;font-weight:700;margin:14px 0 4px}select,input{width:100%;min-height:48px;font-size:1.05rem;padding:10px;border:1px solid #d8a7b2;border-radius:10px;background:#fff}
+.result{position:sticky;top:84px}.big{font-size:2rem;font-weight:900;color:#7a1028;line-height:1.15}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f7e3e8}.row b{text-align:right;white-space:nowrap}
+.row.win{background:#fdf2f5;border-radius:8px;padding:8px}.tag{font-size:.78rem;font-weight:800;color:#067647}
+.note{color:#5b3a44;font-size:.92rem}.err{color:#b91c1c;font-weight:700}
+.related a{display:inline-block;margin:4px 6px 4px 0;padding:9px 14px;background:#fff;border:1px solid #f3d3da;border-radius:999px;color:#7a1028;text-decoration:none;font-weight:600;min-height:44px}
+footer{max-width:1060px;margin:auto;padding:8px 18px 36px;color:#6b4a53;font-size:.92rem}footer a{color:#7a1028}
+@media(max-width:820px){.grid{display:flex;flex-direction:column}.result{position:static;width:100%}h1{font-size:1.55rem}.big{font-size:1.7rem}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8354344906960449" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<meta property="og:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CyberShield Tools — 249 free tools, no signup"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cybershield-tools.pages.dev/assets/og-image.jpg"><link rel="stylesheet" href="/assets/tools-nav.css?v=1"></head><body>
+<header><a href="/">🛡 CyberShield Tools</a><span class="pill">249 free tools</span></header>
+<main class="wrap">
+<h1>Brokerage Calculator</h1>
+<p class="lead">See the <b>full cost of a share trade</b> in India — brokerage, STT, exchange charges, stamp duty, GST and DP charge — plus your <b>net profit</b> and break-even move. Free, no sign-up, nothing uploaded.</p>
+<div class="grid">
+<section class="card">
+<label for="segment">Trade type</label>
+<select id="segment"><option value="delivery" selected>Equity delivery</option><option value="intraday">Equity intraday</option></select>
+<label for="buy">Buy price per share (₹)</label>
+<input id="buy" type="number" min="0" step="0.05" value="500">
+<label for="sell">Sell price per share (₹)</label>
+<input id="sell" type="number" min="0" step="0.05" value="520">
+<label for="qty">Quantity (shares)</label>
+<input id="qty" type="number" min="0" step="1" value="100">
+<label for="brokPct">Your broker brokerage (% per order — 0 if free delivery)</label>
+<input id="brokPct" type="number" min="0" step="0.01" value="0">
+<label for="brokCap">Brokerage cap per order (₹ — 0 for no cap)</label>
+<input id="brokCap" type="number" min="0" step="1" value="20">
+<label for="dp">DP charge on delivery sell (₹ per scrip, incl. GST)</label>
+<input id="dp" type="number" min="0" step="0.01" value="15.34">
+<div><button type="button" class="btn" id="dlBtn">Download summary</button>
+<button type="button" class="btn alt" id="example">Try intraday example</button></div>
+<p id="status" class="note" role="status">Result updates as you type.</p>
+</section>
+<aside class="result card" aria-live="polite">
+<h2 style="margin:.2em 0">Charges on this trade</h2>
+<div class="row win"><span>Total charges</span><b id="total">—</b></div>
+<div class="row"><span>Brokerage (buy + sell)</span><b id="brokerage">—</b></div>
+<div class="row"><span>STT</span><b id="stt">—</b></div>
+<div class="row"><span>Exchange + SEBI charges</span><b id="exchange">—</b></div>
+<div class="row"><span>Stamp duty (buy side)</span><b id="stamp">—</b></div>
+<div class="row"><span>GST 18% on fees</span><b id="gst">—</b></div>
+<div class="row"><span>DP charge</span><b id="dpOut">—</b></div>
+<div class="row"><span>Gross profit / loss</span><b id="gross">—</b></div>
+<div class="row"><span>Net profit / loss</span><b id="net">—</b></div>
+<div class="row"><span>Break-even move per share</span><b id="breakeven">—</b></div>
+<p class="note">Estimate with NSE equity rates: STT 0.1% both sides delivery / 0.025% sell intraday, exchange 0.00307% of turnover, SEBI ₹10 per crore, stamp duty 0.015% delivery / 0.003% intraday on buy. Rates and DP charges change and vary by broker — check your broker's charges page. Arithmetic only, not investment advice.</p>
+</aside>
+</div>
+<section class="card related"><h2>Related free tools</h2>
+<a href="/tools/stock-average-calculator/">Stock Average Calculator</a><a href="/tools/capital-gains-tax-calculator/">Capital Gains Tax Calculator</a><a href="/tools/xirr-calculator/">XIRR Calculator</a><a href="/tools/sip-calculator/">SIP Calculator</a><a href="/tools/position-size-calculator/">Position Size Calculator</a><a href="/">All 249 free tools</a>
+</section>
+</main>
+<footer><a href="/">CyberShield Tools</a> · Free tools, no sign-up · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<script>
+(function(){
+var fmt2=new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",minimumFractionDigits:2,maximumFractionDigits:2});
+var summary="";
+function val(id){return parseFloat(document.getElementById(id).value);}
+function calc(){
+  var seg=document.getElementById("segment").value;
+  var buy=val("buy"),sell=val("sell"),qty=val("qty"),pct=val("brokPct"),cap=val("brokCap"),dpIn=val("dp");
+  var status=document.getElementById("status");
+  function clear(msg){["total","brokerage","stt","exchange","stamp","gst","dpOut","gross","net","breakeven"].forEach(function(id){document.getElementById(id).textContent="—";});summary="";status.textContent=msg;}
+  if(!isFinite(buy)||!isFinite(sell)||!isFinite(qty))return clear("Fill buy price, sell price and quantity with numbers.");
+  if(buy<=0||sell<=0)return clear("Buy and sell prices must be more than 0.");
+  if(qty<=0)return clear("Quantity must be at least 1 share.");
+  if(!isFinite(pct)||pct<0||!isFinite(cap)||cap<0||!isFinite(dpIn)||dpIn<0)return clear("Brokerage percent, cap and DP charge must be 0 or more.");
+  var buyVal=buy*qty,sellVal=sell*qty,turnover=buyVal+sellVal;
+  function brok(v){var b=v*pct/100;return cap>0?Math.min(b,cap):b;}
+  var brokerage=brok(buyVal)+brok(sellVal);
+  var stt=seg==="delivery"?(buyVal+sellVal)*0.001:sellVal*0.00025;
+  var exchange=turnover*0.0000307, sebi=turnover*0.000001;
+  var stamp=buyVal*(seg==="delivery"?0.00015:0.00003);
+  var gst=0.18*(brokerage+exchange+sebi);
+  var dp=seg==="delivery"?dpIn:0;
+  var total=brokerage+stt+exchange+sebi+stamp+gst+dp;
+  var gross=(sell-buy)*qty, net=gross-total;
+  document.getElementById("total").textContent=fmt2.format(total);
+  document.getElementById("brokerage").textContent=fmt2.format(brokerage);
+  document.getElementById("stt").textContent=fmt2.format(stt);
+  document.getElementById("exchange").textContent=fmt2.format(exchange+sebi);
+  document.getElementById("stamp").textContent=fmt2.format(stamp);
+  document.getElementById("gst").textContent=fmt2.format(gst);
+  document.getElementById("dpOut").textContent=fmt2.format(dp);
+  document.getElementById("gross").textContent=(gross>=0?"+":"−")+fmt2.format(Math.abs(gross));
+  document.getElementById("net").textContent=(net>=0?"+":"−")+fmt2.format(Math.abs(net));
+  document.getElementById("breakeven").textContent=fmt2.format(total/qty)+" ("+(total/buyVal*100).toFixed(2)+"%)";
+  status.textContent="Total charges "+fmt2.format(total)+" on this "+seg+" trade. Net "+(net>=0?"profit ":"loss ")+fmt2.format(Math.abs(net))+".";
+  summary=["CyberShield Brokerage Calculator",
+    "Trade: "+seg+", "+qty+" shares, buy "+fmt2.format(buy)+", sell "+fmt2.format(sell),
+    "Brokerage: "+fmt2.format(brokerage)+" | STT: "+fmt2.format(stt)+" | Exchange+SEBI: "+fmt2.format(exchange+sebi),
+    "Stamp duty: "+fmt2.format(stamp)+" | GST: "+fmt2.format(gst)+" | DP: "+fmt2.format(dp),
+    "Total charges: "+fmt2.format(total),
+    "Gross: "+fmt2.format(gross)+" | Net: "+fmt2.format(net)+" | Break-even move: "+fmt2.format(total/qty)+" per share",
+    "Estimate only; verify current rates with your broker. https://cybershield-tools.pages.dev/tools/brokerage-calculator/"].join("\n");
+}
+["segment","buy","sell","qty","brokPct","brokCap","dp"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);document.getElementById(id).addEventListener("change",calc);});
+document.getElementById("example").addEventListener("click",function(){
+  document.getElementById("segment").value="intraday";
+  document.getElementById("buy").value="500";document.getElementById("sell").value="505";
+  document.getElementById("qty").value="200";
+  document.getElementById("brokPct").value="0.03";document.getElementById("brokCap").value="20";
+  document.getElementById("dp").value="15.34";calc();
+});
+document.getElementById("dlBtn").addEventListener("click",function(){
+  if(!summary){calc();if(!summary)return;}
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([summary],{type:"text/plain"}));
+  a.download="brokerage-charges.txt";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+});
+calc();
+})();
+</script>
+<script src="/assets/tools-nav.js?v=1" defer></script></body></html>
