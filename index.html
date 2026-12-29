@@ -5850,22 +5850,83 @@ port: 8080"></textarea></div></div><div class="btn-row"><button class="btn" type
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/js/s02.c541ef0632.js"></script>
-<script src="/assets/js/s03.0f9a5cad07.js"></script>
-<script src="/assets/js/s04.d65fb06b64.js"></script>
+<script>
+/* Lazy-load the heavy tool bundles (QR lib, PDFLib, ZIP, and the two big
+   tool packs s09/s10). They are not needed to paint the homepage, search,
+   or browse categories, so they load on first tool intent (hover/focus/
+   click on a tool card, opening a tool page, Ctrl+K) or when the browser
+   is idle after load. Direct ?tool= opens load them immediately.
+   Order is preserved with async=false. */
+(function(){
+"use strict";
+var SRC=["/assets/js/s02.c541ef0632.js","/assets/js/s03.0f9a5cad07.js","/assets/js/s04.d65fb06b64.js","/assets/js/s09.9e9d583b63.js","/assets/js/s10.924ae876d9.js"];
+var started=false;
+function load(){
+  if(started)return;started=true;
+  SRC.forEach(function(src){
+    var s=document.createElement("script");
+    s.src=src;s.async=false;
+    if(src.indexOf("s09.")>-1)s.onload=function(){
+      /* s09 wraps each card in .tool-wrap; if the search/filter cap hid a
+         card before s09 arrived, move that hidden state to the wrapper so
+         the grid looks exactly as it did before the bundle loaded. */
+      document.querySelectorAll("#toolGrid .tool-link").forEach(function(card){
+        var wrap=card.closest(".tool-wrap");
+        if(wrap&&card.style.display==="none"){wrap.style.display="none";card.style.display="";}
+      });
+    };
+    document.head.appendChild(s);
+  });
+}
+window.__csLoadToolBundles=load;
+function toolRoute(){
+  try{
+    var q=new URLSearchParams(location.search);
+    return !!(q.get("tool")||/^#\/?tool\//.test(location.hash));
+  }catch(e){return false;}
+}
+if(toolRoute()){load();return;}
+function intent(e){
+  var t=e.target;
+  if(t&&t.closest&&t.closest('a[href*="?tool="],a[href^="#"][href$="-tool"],#toolPage,.fav-btn'))load();
+}
+document.addEventListener("pointerover",intent,{passive:true});
+document.addEventListener("focusin",intent);
+document.addEventListener("click",intent,true);
+document.addEventListener("keydown",function(e){
+  if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==="k")load();
+});
+window.addEventListener("hashchange",function(){if(toolRoute())load();});
+window.addEventListener("popstate",function(){if(toolRoute())load();});
+/* Idle preload so favourites/recent/Ctrl+K appear without blocking first
+   paint. Skipped on Data Saver / very slow connections: intent still loads. */
+function idle(){
+  var c=navigator.connection||{};
+  if(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))return;
+  setTimeout(function(){
+    if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:3000});
+    else load();
+  },2000);
+}
+if(document.readyState==="complete")idle();
+else window.addEventListener("load",idle);
+})();
+</script>
+
+
 <script src="/assets/js/s05.14da032a23.js"></script>
-<script src="/assets/js/s06.17db472561.js"></script>
-<script src="/assets/js/s07.7fd960bb03.js"></script>
-<script src="/assets/js/s08.3c8dfd7c28.js"></script>
-<script src="/assets/js/s09.9e9d583b63.js"></script>
+<script src="/assets/js/s06.17db472561.js" defer></script>
+<script src="/assets/js/s07.7fd960bb03.js" defer></script>
+<script src="/assets/js/s08.3c8dfd7c28.js" defer></script>
 
-<script src="/assets/js/s10.924ae876d9.js"></script>
 
-<script src="/assets/js/s11.13502bb7f8.js"></script>
 
-<script src="/assets/js/s12.ab34926f60.js"></script>
 
-<script src="/assets/js/s13.fe10663e46.js"></script>
+<script src="/assets/js/s11.13502bb7f8.js" defer></script>
+
+<script src="/assets/js/s12.ab34926f60.js" defer></script>
+
+<script src="/assets/js/s13.fe10663e46.js" defer></script>
 
 <script>
 /* Dashboard greeting, tool count, hero search and sidebar active state.
@@ -5927,7 +5988,7 @@ Array.prototype.forEach.call(navItems,function(item){
 })();
 </script>
 
-<script src="/assets/js/scam-alert.75b4b52bd8.js"></script>
+<script src="/assets/js/scam-alert.75b4b52bd8.js" defer></script>
 <script src="/assets/js/blur-background.js" defer></script><script>
 /* Load each AdSense slot once, only when it is actually visible (never inside a tool workspace). */
 (function(){
