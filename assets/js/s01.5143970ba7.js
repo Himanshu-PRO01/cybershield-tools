@@ -36,5 +36,5 @@ window.__CS_HOME={title:document.title,
     var el=document.querySelector('meta[name="'+pair[0]+'"],meta[property="'+pair[0]+'"]');
     if(el)el.setAttribute("content",pair[1]);
   });
-  var canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=url;
+  var canon=document.querySelector('link[rel="canonical"]');/* canonical stays on the page; ?page=/?corner= are app states only */
 })();

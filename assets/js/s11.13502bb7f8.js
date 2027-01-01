@@ -86,7 +86,7 @@ function setPageMeta(slug){
   setMeta("og:url",url,true);
   setMeta("twitter:title",title);setMeta("twitter:description",info.desc);
   var canon=document.querySelector('link[rel="canonical"]');
-  if(canon)canon.href=url;
+  /* canonical stays on the page; ?page=/?corner= are app states only */
   var old=$("ipJsonLd");if(old)old.parentNode.removeChild(old);
   var ld=document.createElement("script");ld.type="application/ld+json";ld.id="ipJsonLd";
   ld.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[

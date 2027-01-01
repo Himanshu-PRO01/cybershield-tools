@@ -1,0 +1,23 @@
+# CyberShield Tools
+
+> 248 free online tools for India: scam and phishing checks, PDF and photo
+> compressors, calculators, and student/office utilities. No signup.
+> Most tools run entirely in the browser, so files and passwords stay on
+> the user's device. Results of safety checks are pattern-based estimates,
+> not a guarantee. For online fraud in India call 1930 or use
+> cybercrime.gov.in.
+
+Site: https://cybershield-tools.pages.dev/
+All tools: https://cybershield-tools.pages.dev/tools/
+Contact: rexterdev010@gmail.com
+
+## All tools (248)
+
+### {{Category name}}
+- {{Tool name}}: https://cybershield-tools.pages.dev/tools/{{slug}}/
+
+## Categories
+- {{Category name}}: https://cybershield-tools.pages.dev/tools/category/{{slug}}/
+
+## Guides
+- {{Guide title}}: https://cybershield-tools.pages.dev/guides/{{slug}}/
