@@ -220,7 +220,7 @@ const sitePages = [...new Set(nonTools)];
 if (!sitePages.includes(`${SITE}/drop/`)) sitePages.push(`${SITE}/drop/`);
 // Keep site pages first, then the 248 tool pages.
 const sitemapUrls = [
-  ...sitePages.map(u => ({ loc: u, ...(oldMeta[u] || { lastmod: date, changefreq: 'monthly', priority: u === `${SITE}/` ? '1.0' : u === `${SITE}/tools/` ? '0.9' : '0.6' }) })),
+  ...sitePages.map(u => ({ loc: u, lastmod: date, changefreq: (oldMeta[u] && oldMeta[u].changefreq) || 'monthly', priority: (oldMeta[u] && oldMeta[u].priority) || (u === `${SITE}/` ? '1.0' : u === `${SITE}/tools/` ? '0.9' : '0.6') })),
   ...tools.map(t => ({ loc: t.canonical, lastmod: date, changefreq: 'monthly', priority: '0.8' }))
 ];
 const seen = new Set();

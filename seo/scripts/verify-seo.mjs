@@ -138,6 +138,70 @@ for (const name of fs.readdirSync(jsDir)) {
   if (/canon\.href\s*=\s*url;/.test(js) && /\?page=|\?corner=|\?tool=/.test(js)) err(`assets/js/${name}: canonical still rewritten to a query URL`);
 }
 
+/* ---------- homepage metadata ---------- */
+const homeTitle = (home.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '';
+const homeDesc = (home.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '';
+const unesc = s => String(s || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'");
+const ht = unesc(homeTitle), hd = unesc(homeDesc);
+if (ht.length > 60) err(`index.html: title ${ht.length} chars (>60)`);
+if (hd.length > 160) err(`index.html: description ${hd.length} chars (>160)`);
+for (const p of ['og:title', 'twitter:title']) {
+  const v = unesc((home.match(new RegExp(`(?:property|name)="${p}" content="([^"]*)"`)) || [])[1]);
+  if (v !== ht) err(`index.html: ${p} does not match title`);
+}
+for (const p of ['og:description', 'twitter:description']) {
+  const v = unesc((home.match(new RegExp(`(?:property|name)="${p}" content="([^"]*)"`)) || [])[1]);
+  if (v !== hd) err(`index.html: ${p} does not match description`);
+}
+
+/* ---------- guides ---------- */
+const guideDir = path.join(root, 'guides');
+if (fs.existsSync(guideDir)) {
+  for (const slug of fs.readdirSync(guideDir)) {
+    const gfile = path.join(guideDir, slug, 'index.html');
+    if (!fs.existsSync(gfile)) continue;
+    const g = fs.readFileSync(gfile, 'utf8');
+    const rel = `guides/${slug}/index.html`;
+    const gt = unesc((g.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    if (gt.length > 60) err(`${rel}: title ${gt.length} chars (>60)`);
+    const gog = unesc((g.match(/<meta property="og:title" content="([^"]*)"/i) || [])[1] || '');
+    const gtw = unesc((g.match(/<meta name="twitter:title" content="([^"]*)"/i) || [])[1] || '');
+    const base = gt.replace(/\s*\|\s*CyberShield Tools$/, '');
+    if (gog !== base) err(`${rel}: og:title does not match title`);
+    if (gtw !== base) err(`${rel}: twitter:title does not match title`);
+    let article = null;
+    for (const m of g.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+      let j; try { j = JSON.parse(m[1]); } catch (e) { err(`${rel}: invalid JSON-LD: ${e.message}`); continue; }
+      const nodes = j && j['@graph'] ? j['@graph'] : [j];
+      for (const n of nodes) if (n && n['@type'] === 'Article') article = n;
+    }
+    if (!article) err(`${rel}: Article JSON-LD missing`);
+    else if (article.headline !== base) err(`${rel}: schema headline does not match title`);
+  }
+}
+
+/* ---------- referenced local images/icons ---------- */
+const missingAssets = new Set();
+const assetRe = /(?:https?:\/\/cybershield-tools\.pages\.dev)?(\/(?:assets|favicon)[A-Za-z0-9_./-]*\.(?:png|jpe?g|webp|ico|svg|gif)|assets\/[A-Za-z0-9_./-]+\.(?:png|jpe?g|webp|ico|svg|gif))/gi;
+function scanAssets(text, rel) {
+  for (const m of text.matchAll(assetRe)) {
+    const p = m[1].startsWith('/') ? m[1] : '/' + m[1];
+    if (!fs.existsSync(path.join(root, p.slice(1)))) missingAssets.add(`${p} (referenced by ${rel})`);
+  }
+}
+for (const f of ['index.html', 'site.webmanifest']) scanAssets(fs.readFileSync(path.join(root, f), 'utf8'), f);
+for (const t of tools) {
+  const rel = `tools/${t.slug}/index.html`;
+  if (fs.existsSync(path.join(root, rel))) scanAssets(fs.readFileSync(path.join(root, rel), 'utf8'), rel);
+}
+if (fs.existsSync(guideDir)) {
+  for (const slug of fs.readdirSync(guideDir)) {
+    const gfile = path.join(guideDir, slug, 'index.html');
+    if (fs.existsSync(gfile)) scanAssets(fs.readFileSync(gfile, 'utf8'), `guides/${slug}/index.html`);
+  }
+}
+for (const miss of missingAssets) err(`missing local image/icon: ${miss}`);
+
 /* ---------- sitemap ---------- */
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
@@ -151,6 +215,14 @@ for (const u of locs) {
 }
 if (!sitemap.trim().startsWith('<?xml')) err('sitemap.xml: missing XML declaration');
 if (!sitemap.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')) err('sitemap.xml: bad urlset');
+const lastmods = [...sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m => m[1]);
+if (lastmods.length !== locs.length) err('sitemap.xml: missing lastmod entries');
+const today = new Date().toISOString().slice(0, 10);
+for (const d of lastmods) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) err(`sitemap.xml: bad lastmod ${d}`);
+  else if (d > today) err(`sitemap.xml: future lastmod ${d} (today ${today})`);
+}
+if (new Set(lastmods).size > 1) err(`sitemap.xml: inconsistent lastmod values (${[...new Set(lastmods)].join(', ')})`);
 
 /* ---------- robots.txt ---------- */
 const robotsTxt = fs.readFileSync(path.join(root, 'robots.txt'), 'utf8');
