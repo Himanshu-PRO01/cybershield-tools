@@ -11,33 +11,297 @@ Site: https://cybershield-tools.pages.dev/
 All tools: https://cybershield-tools.pages.dev/tools/
 Contact: rexterdev010@gmail.com
 
-## Popular tools
-- Scam Link Checker: https://cybershield-tools.pages.dev/tools/scam-link-checker/
-- PDF Compressor: https://cybershield-tools.pages.dev/tools/pdf-compressor/
-- Photo Size Compressor: https://cybershield-tools.pages.dev/tools/image-compressor-and-resizer/
-- Safe QR Scanner: https://cybershield-tools.pages.dev/tools/qr-scanner/
-- Password Breach Checker: https://cybershield-tools.pages.dev/tools/password-breach-checker/
+## All tools (248)
+
+### Business & Finance Tools
+- Advance Tax Calculator (India): https://cybershield-tools.pages.dev/tools/advance-tax-calculator/
+- Atal Pension Yojana Calculator — APY Chart: https://cybershield-tools.pages.dev/tools/atal-pension-yojana-calculator/
+- Barcode Generator — Code 128 & EAN-13: https://cybershield-tools.pages.dev/tools/barcode-generator/
+- Break-Even Calculator: https://cybershield-tools.pages.dev/tools/break-even-calculator/
+- Brokerage Calculator: https://cybershield-tools.pages.dev/tools/brokerage-calculator/
+- Budget Calculator (50/30/20): https://cybershield-tools.pages.dev/tools/budget-calculator/
+- Capital Gains Tax Calculator — Shares & Equity Mutual Funds: https://cybershield-tools.pages.dev/tools/capital-gains-tax-calculator/
+- Commission Calculator: https://cybershield-tools.pages.dev/tools/commission-calculator/
+- Credit Card Interest & Minimum Due Calculator: https://cybershield-tools.pages.dev/tools/credit-card-interest-calculator/
+- Crypto Tax Calculator — India: https://cybershield-tools.pages.dev/tools/crypto-tax-calculator-india/
+- Debt Payoff Calculator: https://cybershield-tools.pages.dev/tools/debt-payoff-calculator/
+- Emergency Fund Calculator: https://cybershield-tools.pages.dev/tools/emergency-fund-calculator/
+- EPF Calculator — Your PF Balance at Retirement: https://cybershield-tools.pages.dev/tools/epf-calculator/
+- EPS Pension Calculator: https://cybershield-tools.pages.dev/tools/eps-pension-calculator/
+- Gold Jewellery Price Calculator (India): https://cybershield-tools.pages.dev/tools/gold-jewellery-price-calculator/
+- Home Loan Eligibility Calculator: https://cybershield-tools.pages.dev/tools/home-loan-eligibility-calculator/
+- Home Loan Prepayment Calculator: https://cybershield-tools.pages.dev/tools/home-loan-prepayment-calculator/
+- HRA Calculator — Tax-Exempt House Rent Allowance: https://cybershield-tools.pages.dev/tools/hra-calculator/
+- KVP Calculator — Money Doubles in 115 Months: https://cybershield-tools.pages.dev/tools/kvp-calculator/
+- Leave Encashment Calculator: https://cybershield-tools.pages.dev/tools/leave-encashment-calculator/
+- Lumpsum Calculator — India: https://cybershield-tools.pages.dev/tools/lumpsum-calculator/
+- Markup Calculator: https://cybershield-tools.pages.dev/tools/markup-calculator/
+- Net Worth Calculator (India): https://cybershield-tools.pages.dev/tools/net-worth-calculator/
+- NPS Calculator — Your Pension Corpus at Retirement: https://cybershield-tools.pages.dev/tools/nps-calculator/
+- NSC Calculator — 5-Year Maturity: https://cybershield-tools.pages.dev/tools/nsc-calculator/
+- Old vs New Tax Regime Calculator: https://cybershield-tools.pages.dev/tools/old-vs-new-tax-regime-calculator/
+- Position Size Calculator: https://cybershield-tools.pages.dev/tools/position-size-calculator/
+- Post Office MIS Calculator — Monthly Income Scheme: https://cybershield-tools.pages.dev/tools/post-office-mis-calculator/
+- Post Office TD Calculator — Post Office FD Interest: https://cybershield-tools.pages.dev/tools/post-office-td-calculator/
+- Profit Margin Calculator: https://cybershield-tools.pages.dev/tools/profit-margin-calculator/
+- Receipt Generator: https://cybershield-tools.pages.dev/tools/receipt-generator/
+- Rent Receipt Generator — for Your HRA Claim: https://cybershield-tools.pages.dev/tools/rent-receipt-generator/
+- Rent vs Buy Calculator: https://cybershield-tools.pages.dev/tools/rent-vs-buy-calculator/
+- Retirement Calculator — Corpus & Monthly SIP Needed: https://cybershield-tools.pages.dev/tools/retirement-calculator/
+- ROI Calculator: https://cybershield-tools.pages.dev/tools/roi-calculator/
+- Rule of 72 Calculator: https://cybershield-tools.pages.dev/tools/rule-of-72-calculator/
+- Salary Hike Calculator: https://cybershield-tools.pages.dev/tools/salary-hike-calculator/
+- Salary Slip Generator — Monthly Payslip for India: https://cybershield-tools.pages.dev/tools/salary-slip-generator/
+- SCSS Calculator — Senior Citizens Savings Scheme: https://cybershield-tools.pages.dev/tools/scss-calculator/
+- Stamp Duty Calculator: https://cybershield-tools.pages.dev/tools/stamp-duty-calculator/
+- Step-Up SIP Calculator — India: https://cybershield-tools.pages.dev/tools/step-up-sip-calculator/
+- Stock Average Calculator: https://cybershield-tools.pages.dev/tools/stock-average-calculator/
+- Sukanya Samriddhi Calculator — SSY Maturity: https://cybershield-tools.pages.dev/tools/sukanya-samriddhi-calculator/
+- SWP Calculator — India: https://cybershield-tools.pages.dev/tools/swp-calculator/
+- TDS Calculator — India FY 2025-26: https://cybershield-tools.pages.dev/tools/tds-calculator/
+- XIRR Calculator — SIP Return: https://cybershield-tools.pages.dev/tools/xirr-calculator/
+
+### Calculators
+- Average Calculator: https://cybershield-tools.pages.dev/tools/average-calculator/
+- Brick Calculator: https://cybershield-tools.pages.dev/tools/brick-calculator/
+- CAGR Calculator: https://cybershield-tools.pages.dev/tools/cagr-calculator/
+- Compound Interest Calculator: https://cybershield-tools.pages.dev/tools/compound-interest-calculator/
+- Concrete Calculator: https://cybershield-tools.pages.dev/tools/concrete-calculator/
+- Electricity Cost Calculator: https://cybershield-tools.pages.dev/tools/electricity-cost-calculator/
+- EV Charging Cost Calculator: https://cybershield-tools.pages.dev/tools/ev-charging-cost-calculator/
+- Factorial Calculator: https://cybershield-tools.pages.dev/tools/factorial-calculator/
+- FD Calculator: https://cybershield-tools.pages.dev/tools/fd-calculator/
+- Fraction Calculator: https://cybershield-tools.pages.dev/tools/fraction-calculator/
+- Fuel Cost Calculator: https://cybershield-tools.pages.dev/tools/fuel-cost-calculator/
+- GCD / LCM Calculator: https://cybershield-tools.pages.dev/tools/gcd-lcm-calculator/
+- Gratuity Calculator: https://cybershield-tools.pages.dev/tools/gratuity-calculator/
+- Income Tax Calculator — India: https://cybershield-tools.pages.dev/tools/income-tax-calculator-india/
+- Inflation Calculator: https://cybershield-tools.pages.dev/tools/inflation-calculator/
+- Land Area Converter: https://cybershield-tools.pages.dev/tools/land-area-converter/
+- Loan Calculator: https://cybershield-tools.pages.dev/tools/loan-calculator/
+- Marks Percentage Calculator: https://cybershield-tools.pages.dev/tools/marks-percentage-calculator/
+- Mileage Calculator — Real km per Litre: https://cybershield-tools.pages.dev/tools/mileage-calculator/
+- Paint Calculator: https://cybershield-tools.pages.dev/tools/paint-calculator/
+- PPF Calculator: https://cybershield-tools.pages.dev/tools/ppf-calculator/
+- Prime Number Checker: https://cybershield-tools.pages.dev/tools/prime-number-checker/
+- Quadratic Equation Solver: https://cybershield-tools.pages.dev/tools/quadratic-equation-solver/
+- Ratio Calculator: https://cybershield-tools.pages.dev/tools/ratio-calculator/
+- RD Calculator: https://cybershield-tools.pages.dev/tools/rd-calculator/
+- Salary Calculator (CTC to In-Hand): https://cybershield-tools.pages.dev/tools/salary-calculator-ctc-to-in-hand/
+- Savings Goal Calculator: https://cybershield-tools.pages.dev/tools/savings-goal-calculator/
+- Scientific Calculator: https://cybershield-tools.pages.dev/tools/scientific-calculator/
+- Simple Interest Calculator: https://cybershield-tools.pages.dev/tools/simple-interest-calculator/
+- Solar Panel Calculator: https://cybershield-tools.pages.dev/tools/solar-panel-calculator/
+- Tip Calculator: https://cybershield-tools.pages.dev/tools/tip-calculator/
+- Weighted Average Calculator: https://cybershield-tools.pages.dev/tools/weighted-average-calculator/
+
+### Company & Office Tools
+- Color Converter & Contrast: https://cybershield-tools.pages.dev/tools/color-converter-and-contrast/
 - GST Calculator: https://cybershield-tools.pages.dev/tools/gst-calculator/
+- Invoice Generator: https://cybershield-tools.pages.dev/tools/invoice-generator/
+- QR Code Generator: https://cybershield-tools.pages.dev/tools/qr-code-generator/
+
+### Design Tools
+- Border Radius Generator: https://cybershield-tools.pages.dev/tools/border-radius-generator/
+- Box Shadow Generator: https://cybershield-tools.pages.dev/tools/box-shadow-generator/
+- Color Palette Generator: https://cybershield-tools.pages.dev/tools/color-palette-generator/
+- Color Picker: https://cybershield-tools.pages.dev/tools/color-picker/
+- CSS Button Generator: https://cybershield-tools.pages.dev/tools/css-button-generator/
+- CSS Gradient Generator: https://cybershield-tools.pages.dev/tools/css-gradient-generator/
+- PX to REM Converter: https://cybershield-tools.pages.dev/tools/px-to-rem-converter/
+- Random Color Generator: https://cybershield-tools.pages.dev/tools/random-color-generator/
+
+### Developer Tools
+- Base32 Encode / Decode: https://cybershield-tools.pages.dev/tools/base32-encode-decode/
+- Base64 Encode / Decode: https://cybershield-tools.pages.dev/tools/base64-encode-decode/
+- Binary Text Converter: https://cybershield-tools.pages.dev/tools/binary-text-converter/
+- CSS Minifier: https://cybershield-tools.pages.dev/tools/css-minifier/
+- CSV ↔ JSON Converter: https://cybershield-tools.pages.dev/tools/csv-to-json-converter/
+- Hash Generator: https://cybershield-tools.pages.dev/tools/hash-generator/
+- Hex Encode / Decode: https://cybershield-tools.pages.dev/tools/hex-encode-decode/
+- HTML Formatter & Minifier: https://cybershield-tools.pages.dev/tools/html-formatter-and-minifier/
+- JSON Formatter & Validator: https://cybershield-tools.pages.dev/tools/json-formatter-and-validator/
+- JSON Minifier: https://cybershield-tools.pages.dev/tools/json-minifier/
+- JSON Validator: https://cybershield-tools.pages.dev/tools/json-validator/
+- JWT Decoder: https://cybershield-tools.pages.dev/tools/jwt-decoder/
+- Lorem Ipsum Generator: https://cybershield-tools.pages.dev/tools/lorem-ipsum-generator/
+- Morse Code Translator: https://cybershield-tools.pages.dev/tools/morse-code-translator/
+- Nano ID Generator: https://cybershield-tools.pages.dev/tools/nano-id-generator/
+- Number Base Converter: https://cybershield-tools.pages.dev/tools/number-base-converter/
+- Regex Tester: https://cybershield-tools.pages.dev/tools/regex-tester/
+- Roman Numeral Converter: https://cybershield-tools.pages.dev/tools/roman-numeral-converter/
+- ROT13 Encoder / Decoder: https://cybershield-tools.pages.dev/tools/rot13-encoder-decoder/
+- SQL Formatter: https://cybershield-tools.pages.dev/tools/sql-formatter/
+- Text Diff Checker: https://cybershield-tools.pages.dev/tools/text-diff-checker/
+- Text Toolkit: https://cybershield-tools.pages.dev/tools/text-toolkit/
+- Unix Timestamp Converter: https://cybershield-tools.pages.dev/tools/unix-timestamp-converter/
+- URL Encoder + Query Parser: https://cybershield-tools.pages.dev/tools/url-encoder-plus-query-parser/
+- URL Parser: https://cybershield-tools.pages.dev/tools/url-parser/
+- UTM Link Builder: https://cybershield-tools.pages.dev/tools/utm-link-builder/
+- UUID Generator: https://cybershield-tools.pages.dev/tools/uuid-generator/
+- XML Formatter: https://cybershield-tools.pages.dev/tools/xml-formatter/
+- YAML Formatter: https://cybershield-tools.pages.dev/tools/yaml-formatter/
+
+### File Converters
+- Audio to WAV Converter: https://cybershield-tools.pages.dev/tools/audio-to-wav-converter/
+- Batch Rename Preview: https://cybershield-tools.pages.dev/tools/batch-rename-preview/
+- File Checksum: https://cybershield-tools.pages.dev/tools/file-checksum/
+- File ↔ Base64: https://cybershield-tools.pages.dev/tools/file-to-base64/
+- File Type Detector: https://cybershield-tools.pages.dev/tools/file-type-detector/
+- Hex Viewer: https://cybershield-tools.pages.dev/tools/hex-viewer/
+- Image Converter: https://cybershield-tools.pages.dev/tools/image-converter/
+- Images to PDF: https://cybershield-tools.pages.dev/tools/images-to-pdf/
+- JSON ↔ XML Converter: https://cybershield-tools.pages.dev/tools/json-to-xml-converter/
+- JSON ↔ YAML Converter: https://cybershield-tools.pages.dev/tools/json-to-yaml-converter/
+- Markdown ↔ HTML Converter: https://cybershield-tools.pages.dev/tools/markdown-to-html-converter/
+- Metadata Remover: https://cybershield-tools.pages.dev/tools/metadata-remover/
+- PDF Merge: https://cybershield-tools.pages.dev/tools/pdf-merge/
+- PDF Split: https://cybershield-tools.pages.dev/tools/pdf-split/
+- SRT ↔ VTT Subtitles: https://cybershield-tools.pages.dev/tools/srt-to-vtt-subtitles/
+- SVG to PNG / JPG: https://cybershield-tools.pages.dev/tools/svg-to-png-jpg/
+- Text to PDF: https://cybershield-tools.pages.dev/tools/text-to-pdf/
+- ZIP Creator: https://cybershield-tools.pages.dev/tools/zip-creator/
+- ZIP Extractor: https://cybershield-tools.pages.dev/tools/zip-extractor/
+
+### Image & Photo Tools
+- Add Border to Image: https://cybershield-tools.pages.dev/tools/add-border-to-image/
+- Add Name and Date on Photo: https://cybershield-tools.pages.dev/tools/add-name-date-on-photo/
+- Add Text / Watermark: https://cybershield-tools.pages.dev/tools/add-text-watermark/
+- Blur Background: https://cybershield-tools.pages.dev/tools/blur-image/
+- Circle Crop Image: https://cybershield-tools.pages.dev/tools/circle-crop-image/
+- Color Palette Extractor: https://cybershield-tools.pages.dev/tools/color-palette-extractor/
+- Combine Photo and Signature: https://cybershield-tools.pages.dev/tools/combine-photo-and-signature/
+- Favicon Generator: https://cybershield-tools.pages.dev/tools/favicon-generator/
+- Grayscale Image: https://cybershield-tools.pages.dev/tools/grayscale-image/
+- Image Compressor & Resizer: https://cybershield-tools.pages.dev/tools/image-compressor-and-resizer/
+- Image Cropper: https://cybershield-tools.pages.dev/tools/image-cropper/
+- Image DPI Changer — 200 / 300 DPI: https://cybershield-tools.pages.dev/tools/image-dpi-changer/
+- Image Rotator / Flipper: https://cybershield-tools.pages.dev/tools/image-rotator-flipper/
+- Image to ASCII Art: https://cybershield-tools.pages.dev/tools/image-to-ascii-art/
+- Invert Image Colors: https://cybershield-tools.pages.dev/tools/invert-image-colors/
+- Meme Generator: https://cybershield-tools.pages.dev/tools/meme-generator/
+- Passport Size Photo Maker: https://cybershield-tools.pages.dev/tools/passport-photo-maker/
+- Placeholder Image Generator: https://cybershield-tools.pages.dev/tools/placeholder-image-generator/
+- Sepia Image Filter: https://cybershield-tools.pages.dev/tools/sepia-image-filter/
+- Signature Maker — Draw & Download: https://cybershield-tools.pages.dev/tools/signature-maker/
+- Signature Resizer for Exam Forms: https://cybershield-tools.pages.dev/tools/signature-resizer/
+- Thumb Impression Resizer for Exam Forms: https://cybershield-tools.pages.dev/tools/thumb-impression-resizer/
+
+### Network & DevOps Tools
+- Chmod Calculator: https://cybershield-tools.pages.dev/tools/chmod-calculator/
+- Cron Expression Explainer: https://cybershield-tools.pages.dev/tools/cron-expression-explainer/
+- HTTP Status Codes: https://cybershield-tools.pages.dev/tools/http-status-codes/
+- IPv4 Subnet / CIDR Calculator: https://cybershield-tools.pages.dev/tools/ipv4-subnet-cidr-calculator/
+
+### PDF Tools
+- Add Page Numbers to PDF: https://cybershield-tools.pages.dev/tools/add-page-numbers-to-pdf/
+- Extract Text from PDF: https://cybershield-tools.pages.dev/tools/extract-text-from-pdf/
+- PDF Compressor: https://cybershield-tools.pages.dev/tools/pdf-compressor/
+- PDF Editor: https://cybershield-tools.pages.dev/tools/pdf-editor/
+- PDF Metadata Viewer: https://cybershield-tools.pages.dev/tools/pdf-metadata-viewer/
+- PDF Page Counter + Rotate: https://cybershield-tools.pages.dev/tools/pdf-page-counter-plus-rotate/
+- PDF to Images: https://cybershield-tools.pages.dev/tools/pdf-to-images/
+
+### Security & Scam Safety Tools
+- Encrypt / Decrypt Text: https://cybershield-tools.pages.dev/tools/encrypt-decrypt-text/
+- Passphrase Generator: https://cybershield-tools.pages.dev/tools/passphrase-generator/
+- Password Breach Checker: https://cybershield-tools.pages.dev/tools/password-breach-checker/
+- Password Checker + Generator: https://cybershield-tools.pages.dev/tools/password-checker-plus-generator/
+- Phishing Message Checker: https://cybershield-tools.pages.dev/tools/phishing-message-checker/
+- PIN Generator: https://cybershield-tools.pages.dev/tools/pin-generator/
+- Safe QR Scanner: https://cybershield-tools.pages.dev/tools/qr-scanner/
+- QR / UPI Fraud Checker: https://cybershield-tools.pages.dev/tools/qr-upi-fraud-checker/
+- Random String Generator: https://cybershield-tools.pages.dev/tools/random-string-generator/
+- Scam Link Checker: https://cybershield-tools.pages.dev/tools/scam-link-checker/
+- Secret Key Generator: https://cybershield-tools.pages.dev/tools/secret-key-generator/
+- Text Redactor: https://cybershield-tools.pages.dev/tools/text-redactor/
+- Token Inspector: https://cybershield-tools.pages.dev/tools/token-inspector/
+- Website Safety Check: https://cybershield-tools.pages.dev/tools/website-security-score/
+
+### Student Tools
+- Age Calculator: https://cybershield-tools.pages.dev/tools/age-calculator/
+- Amount in Words (Cheque): https://cybershield-tools.pages.dev/tools/amount-in-words-cheque/
+- Attendance Calculator (75%): https://cybershield-tools.pages.dev/tools/attendance-calculator-75/
+- BMI Calculator: https://cybershield-tools.pages.dev/tools/bmi-calculator/
+- Body Fat Calculator — US Navy Tape Method: https://cybershield-tools.pages.dev/tools/body-fat-calculator/
+- Calorie Calculator — BMR and TDEE (India): https://cybershield-tools.pages.dev/tools/calorie-calculator/
+- Calories Burned Calculator — By Activity: https://cybershield-tools.pages.dev/tools/calories-burned-calculator/
+- CGPA to Percentage: https://cybershield-tools.pages.dev/tools/cgpa-to-percentage/
+- Citation Generator (APA / MLA): https://cybershield-tools.pages.dev/tools/citation-generator-apa-mla/
+- Coin Flip: https://cybershield-tools.pages.dev/tools/coin-flip/
+- Countdown Timer: https://cybershield-tools.pages.dev/tools/countdown-timer/
+- Date Difference Calculator: https://cybershield-tools.pages.dev/tools/date-difference-calculator/
+- Dice Roller: https://cybershield-tools.pages.dev/tools/dice-roller/
+- Discount Calculator: https://cybershield-tools.pages.dev/tools/discount-calculator/
 - EMI Calculator: https://cybershield-tools.pages.dev/tools/emi-calculator/
-- Passport Photo Maker: https://cybershield-tools.pages.dev/tools/passport-photo-maker/
+- Heart Rate Zone Calculator — Training Zones by Age: https://cybershield-tools.pages.dev/tools/heart-rate-zone-calculator/
+- Ideal Weight Calculator — Healthy Weight for Your Height: https://cybershield-tools.pages.dev/tools/ideal-weight-calculator/
+- Number to Words: https://cybershield-tools.pages.dev/tools/number-to-words/
+- One Rep Max Calculator (1RM) — Training Loads: https://cybershield-tools.pages.dev/tools/one-rep-max-calculator/
+- Ovulation Calculator — Fertile Window & Next Period: https://cybershield-tools.pages.dev/tools/ovulation-calculator/
+- Percentage Calculator: https://cybershield-tools.pages.dev/tools/percentage-calculator/
+- Percentage to CGPA: https://cybershield-tools.pages.dev/tools/percentage-to-cgpa/
+- Pomodoro Timer: https://cybershield-tools.pages.dev/tools/pomodoro-timer/
+- Pregnancy Due Date Calculator — EDD, Weeks & Trimester: https://cybershield-tools.pages.dev/tools/pregnancy-due-date-calculator/
+- Protein Calculator — How Much Protein a Day?: https://cybershield-tools.pages.dev/tools/protein-calculator/
+- Random Name Generator: https://cybershield-tools.pages.dev/tools/random-name-generator/
+- Random Number Generator: https://cybershield-tools.pages.dev/tools/random-number-generator/
+- Random Picker: https://cybershield-tools.pages.dev/tools/random-picker/
+- Reading Time Calculator: https://cybershield-tools.pages.dev/tools/reading-time-calculator/
+- Resume Builder: https://cybershield-tools.pages.dev/tools/resume-builder/
+- Running Pace Calculator — Pace per km, Speed & Race Times: https://cybershield-tools.pages.dev/tools/running-pace-calculator/
+- SIP Calculator: https://cybershield-tools.pages.dev/tools/sip-calculator/
+- Sleep Calculator — Best Bedtime & Wake-Up Time: https://cybershield-tools.pages.dev/tools/sleep-calculator/
+- Split Bill Calculator: https://cybershield-tools.pages.dev/tools/split-bill-calculator/
+- Stopwatch: https://cybershield-tools.pages.dev/tools/stopwatch/
+- Time Zone Converter: https://cybershield-tools.pages.dev/tools/time-zone-converter/
+- Typing Speed Test: https://cybershield-tools.pages.dev/tools/typing-speed-test/
+- Unit Converter: https://cybershield-tools.pages.dev/tools/unit-converter/
+- Water Intake Calculator — How Much Water a Day?: https://cybershield-tools.pages.dev/tools/water-intake-calculator/
+- Week Number Calculator: https://cybershield-tools.pages.dev/tools/week-number-calculator/
+- Working Days Calculator: https://cybershield-tools.pages.dev/tools/working-days-calculator/
+- World Clock: https://cybershield-tools.pages.dev/tools/world-clock/
+
+### Text & Social Tools
+- Bubble Text Generator: https://cybershield-tools.pages.dev/tools/bubble-text-generator/
+- Caption Formatter: https://cybershield-tools.pages.dev/tools/caption-formatter/
+- Essay Word Counter: https://cybershield-tools.pages.dev/tools/essay-word-counter/
+- Extract Email Addresses: https://cybershield-tools.pages.dev/tools/extract-email-addresses/
+- Extract URLs: https://cybershield-tools.pages.dev/tools/extract-urls/
+- Fancy Text Generator: https://cybershield-tools.pages.dev/tools/fancy-text-generator/
+- Find and Replace: https://cybershield-tools.pages.dev/tools/find-and-replace/
+- Hashtag Generator: https://cybershield-tools.pages.dev/tools/hashtag-generator/
+- Remove Duplicate Lines: https://cybershield-tools.pages.dev/tools/remove-duplicate-lines/
+- Reverse Text: https://cybershield-tools.pages.dev/tools/reverse-text/
+- Small Caps Text: https://cybershield-tools.pages.dev/tools/small-caps-text/
+- Social Character Counter: https://cybershield-tools.pages.dev/tools/social-character-counter/
+- Social Image Resizer: https://cybershield-tools.pages.dev/tools/social-image-resizer/
+- Sort Lines: https://cybershield-tools.pages.dev/tools/sort-lines/
+- Strikethrough Text: https://cybershield-tools.pages.dev/tools/strikethrough-text/
+- Thread Splitter: https://cybershield-tools.pages.dev/tools/thread-splitter/
+- Title Case Converter: https://cybershield-tools.pages.dev/tools/title-case-converter/
+- Uppercase Converter: https://cybershield-tools.pages.dev/tools/uppercase-converter/
+- Upside Down Text: https://cybershield-tools.pages.dev/tools/upside-down-text/
+- Word Counter: https://cybershield-tools.pages.dev/tools/word-counter/
+- YouTube Thumbnail Maker: https://cybershield-tools.pages.dev/tools/youtube-thumbnail-maker/
 
 ## Categories
-- Security: https://cybershield-tools.pages.dev/tools/category/security/
-- PDF Tools: https://cybershield-tools.pages.dev/tools/category/pdf-tools/
-- Image Tools: https://cybershield-tools.pages.dev/tools/category/image-tools/
+- Business & Finance Tools: https://cybershield-tools.pages.dev/tools/category/business/
 - Calculators: https://cybershield-tools.pages.dev/tools/category/calculators/
-- Student: https://cybershield-tools.pages.dev/tools/category/student/
-- Business: https://cybershield-tools.pages.dev/tools/category/business/
-- Office: https://cybershield-tools.pages.dev/tools/category/office/
-- Developer: https://cybershield-tools.pages.dev/tools/category/developer/
-- Converters: https://cybershield-tools.pages.dev/tools/category/converters/
-- Design: https://cybershield-tools.pages.dev/tools/category/design/
-- Text & Social: https://cybershield-tools.pages.dev/tools/category/social/
-- Network: https://cybershield-tools.pages.dev/tools/category/network/
+- Company & Office Tools: https://cybershield-tools.pages.dev/tools/category/office/
+- Design Tools: https://cybershield-tools.pages.dev/tools/category/design/
+- Developer Tools: https://cybershield-tools.pages.dev/tools/category/developer/
+- File Converters: https://cybershield-tools.pages.dev/tools/category/converters/
+- Image & Photo Tools: https://cybershield-tools.pages.dev/tools/category/image-tools/
+- Network & DevOps Tools: https://cybershield-tools.pages.dev/tools/category/network/
+- PDF Tools: https://cybershield-tools.pages.dev/tools/category/pdf-tools/
+- Security & Scam Safety Tools: https://cybershield-tools.pages.dev/tools/category/security/
+- Student Tools: https://cybershield-tools.pages.dev/tools/category/student/
+- Text & Social Tools: https://cybershield-tools.pages.dev/tools/category/social/
 
 ## Guides
-- How UPI fraud works: https://cybershield-tools.pages.dev/guides/how-upi-fraud-works/
 - How to spot a fake website or link: https://cybershield-tools.pages.dev/guides/how-to-spot-a-fake-website-or-link/
+- How UPI fraud works: https://cybershield-tools.pages.dev/guides/how-upi-fraud-works/
 - What to do after online fraud: https://cybershield-tools.pages.dev/guides/what-to-do-after-online-fraud/
 - 48-hour refund for frozen fraud money: https://cybershield-tools.pages.dev/guides/48-hour-refund-frozen-fraud-money/
 - Compress PDF to 100 KB for government forms: https://cybershield-tools.pages.dev/guides/compress-pdf-to-100kb-for-government-forms/

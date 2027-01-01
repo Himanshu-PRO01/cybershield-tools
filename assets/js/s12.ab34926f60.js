@@ -241,10 +241,10 @@ function setToolMeta(tool,info){
   document.title=title;
   setMeta("description",desc);
   setMeta("og:title",title,true);setMeta("og:description",desc,true);
-  setMeta("og:url","https://cybershield-tools.pages.dev/?tool="+tool.id,true);
+  /* og:url stays on the static page */
   setMeta("twitter:title",title);setMeta("twitter:description",desc);
   var canon=document.querySelector('link[rel="canonical"]');
-  if(canon)canon.href="https://cybershield-tools.pages.dev/?tool="+tool.id;
+  /* canonical stays on the static tool page; ?tool= is an app state only */
   var old=$("tpJsonLd");if(old)old.parentNode.removeChild(old);
   var ld=document.createElement("script");ld.type="application/ld+json";ld.id="tpJsonLd";
   ld.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[

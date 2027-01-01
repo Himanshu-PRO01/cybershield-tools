@@ -1,0 +1,20 @@
+{
+  "slug": "add-border-to-image",
+  "appId": "image-border-tool",
+  "pageType": "app",
+  "title": "Add Border to Image — Free Online Tool",
+  "description": "Add a colored frame around a photo. Free online tool, no sign-up — runs in your browser.",
+  "canonical": "https://cybershield-tools.pages.dev/tools/add-border-to-image/",
+  "lead": "Add a colored frame around a photo.",
+  "category": "image-tools",
+  "categoryName": "Image & Photo Tools",
+  "faq": null,
+  "howTo": {
+    "name": "How to use Add Border to Image",
+    "steps": [
+      "Tap the button above to open the tool on CyberShield Tools.",
+      "Enter or paste what you want to check or convert — nothing is uploaded, it all runs in your browser.",
+      "Read the result, copy it or download it if the tool offers that option."
+    ]
+  }
+}

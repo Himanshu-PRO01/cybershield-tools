@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /?tool=
+Disallow: /?page=
+Disallow: /?corner=
+
+Sitemap: https://cybershield-tools.pages.dev/sitemap.xml

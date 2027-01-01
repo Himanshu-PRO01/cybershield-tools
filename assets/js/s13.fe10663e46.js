@@ -33,7 +33,7 @@ function setCornerMeta(id){
   document.title=title;
   setMeta("description",desc);setMeta("og:title",title,true);setMeta("og:description",desc,true);
   setMeta("og:url",url,true);setMeta("twitter:title",title);setMeta("twitter:description",desc);
-  var canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=url;
+  var canon=document.querySelector('link[rel="canonical"]');/* canonical stays on the page; ?page=/?corner= are app states only */
 }
 function setHomeMeta(){
   var h=window.__CS_HOME;if(!h)return;

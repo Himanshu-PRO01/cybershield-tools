@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 34 site pages (home, tools, guides, categories, policy pages, /drop/) -->
+  <url><loc>https://cybershield-tools.pages.dev/</loc><lastmod>{{DATE}}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <!-- 248 tool pages: one <url> per entry in seo/tools.json -->
+  <url><loc>https://cybershield-tools.pages.dev/tools/{{slug}}/</loc><lastmod>{{DATE}}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
