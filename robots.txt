@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cybershield-tools.pages.dev/sitemap.xml
+Sitemap: https://himanshu-pro01.github.io/EngNotes.github.io/all-sites.xml
